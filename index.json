@@ -3,8 +3,8 @@
  "assets": {
   "alarm-clock": {
    "source": "github:StoryUniverseStudio/alarm-clock",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.1.1/asset.json",
    "title": "Alarm clock",
    "description": "An adjustable plug-in clock radio with glowing digits for Blender, of the kind sold from the 1980s to the 2000s.",
    "type": "model",
@@ -72,7 +72,7 @@
      "kind": "turn"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -435,8 +435,8 @@
   },
   "backpack": {
    "source": "github:StoryUniverseStudio/backpack",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.1/asset.json",
    "title": "Backpack",
    "description": "An adjustable school backpack for Blender, with padded straps, zips and a front pocket.",
    "type": "assembly",
@@ -450,7 +450,7 @@
     "student",
     "travel"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -462,10 +462,10 @@
     {
      "path": "backpack/Backpack.json",
      "name": "Backpack",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.0/Backpack.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.1/Backpack.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/backpack/releases/download/v1.1.0/Backpack.files.json",
-      "sha256": "4bdb70969207da1d9703fb55ef0e2c35a282928dd57fed0cebf0231d38d74e61",
+      "url": "https://github.com/StoryUniverseStudio/backpack/releases/download/v1.1.1/Backpack.files.json",
+      "sha256": "2f148a54d579a696b87abd49f7167898c30ebf1b69c7db5858bdd10c6e5acaa9",
       "size": 61191
      },
      "ready_made": [
@@ -483,8 +483,8 @@
   },
   "backpack-body": {
    "source": "github:StoryUniverseStudio/backpack-body",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.1.1/asset.json",
    "title": "Backpack body",
    "description": "The body, front pocket and zips of an adjustable school backpack for Blender.",
    "type": "model",
@@ -563,7 +563,7 @@
      "about": "The front of the pocket folds down"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -696,8 +696,8 @@
   },
   "ballpoint-pen": {
    "source": "github:StoryUniverseStudio/ballpoint-pen",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ballpoint-pen/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ballpoint-pen/v1.1.1/asset.json",
    "title": "Ballpoint pen",
    "description": "One adjustable stick pen for Blender, with its cap on, off or on the other end.",
    "type": "model",
@@ -747,7 +747,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ballpoint-pen/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ballpoint-pen/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -2154,8 +2154,8 @@
   },
   "cd-case": {
    "source": "github:StoryUniverseStudio/cd-case",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.1/asset.json",
    "title": "CD case",
    "description": "An adjustable CD in its jewel case for Blender, with a hinged lid, a booklet and four covers.",
    "type": "assembly",
@@ -2168,7 +2168,7 @@
     "modern",
     "music"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -2180,10 +2180,10 @@
     {
      "path": "cd-case/CD case.json",
      "name": "CD case",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.0/CD%20case.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.1/CD%20case.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/cd-case/releases/download/v1.0.0/CD.case.files.json",
-      "sha256": "44baa0c2230d3c2ec7350997104828580d091440a0141de622ae9bffb8ffa286",
+      "url": "https://github.com/StoryUniverseStudio/cd-case/releases/download/v1.0.1/CD.case.files.json",
+      "sha256": "8b19747cb5c5b678f52b9b70ec8c755b25cdfd8dae2b0df24c59960d6f30c4bd",
       "size": 24667
      },
      "ready_made": [
@@ -2197,8 +2197,8 @@
   },
   "ceiling-light": {
    "source": "github:StoryUniverseStudio/ceiling-light",
-   "version": "2.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.0/asset.json",
+   "version": "2.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.1/asset.json",
    "title": "Ceiling light",
    "description": "An adjustable fluorescent ceiling light for Blender, with real tubes, sockets and a cover that comes off.",
    "type": "assembly",
@@ -2214,7 +2214,7 @@
     "tube",
     "workshop"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -2226,10 +2226,10 @@
     {
      "path": "ceiling-light/Ceiling light.json",
      "name": "Ceiling light",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.0/Ceiling%20light.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.1/Ceiling%20light.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/ceiling-light/releases/download/v2.0.0/Ceiling.light.files.json",
-      "sha256": "1d0358ae66e9f90b20c4402d9d477cc058be44fa71ce8ad301e5416925318c56",
+      "url": "https://github.com/StoryUniverseStudio/ceiling-light/releases/download/v2.0.1/Ceiling.light.files.json",
+      "sha256": "024eb489df5419fdea91eea5eead14f7b3d8eefeecc2f8ac34dd65827a63dad0",
       "size": 28332
      },
      "ready_made": [
@@ -2243,8 +2243,8 @@
   },
   "ceiling-light-body": {
    "source": "github:StoryUniverseStudio/ceiling-light-body",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light-body/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light-body/v1.0.1/asset.json",
    "title": "Ceiling light body",
    "description": "An adjustable body for a long fluorescent ceiling light, for Blender: the tray, wiring cover, end caps and ribbed cover.",
    "type": "model",
@@ -2359,7 +2359,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light-body/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light-body/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -3153,8 +3153,8 @@
   },
   "computer-cable": {
    "source": "github:StoryUniverseStudio/computer-cable",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-cable/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-cable/v1.1.1/asset.json",
    "title": "Computer cable",
    "description": "One adjustable computer cable for Blender, with USB, monitor and round plugs, that can follow a curve.",
    "type": "model",
@@ -3209,7 +3209,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-cable/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-cable/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -3225,8 +3225,8 @@
   },
   "computer-keyboard": {
    "source": "github:StoryUniverseStudio/computer-keyboard",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-keyboard/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-keyboard/v1.1.1/asset.json",
    "title": "Computer keyboard",
    "description": "One adjustable full-size computer keyboard for Blender, with 104 separate keys.",
    "type": "model",
@@ -3263,7 +3263,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-keyboard/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-keyboard/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -3279,8 +3279,8 @@
   },
   "computer-mouse": {
    "source": "github:StoryUniverseStudio/computer-mouse",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-mouse/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-mouse/v1.1.1/asset.json",
    "title": "Computer mouse",
    "description": "One adjustable computer mouse for Blender, with two buttons and a wheel.",
    "type": "model",
@@ -3319,7 +3319,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-mouse/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-mouse/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -3335,8 +3335,8 @@
   },
   "computer-tower": {
    "source": "github:StoryUniverseStudio/computer-tower",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-tower/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-tower/v1.1.1/asset.json",
    "title": "Computer tower",
    "description": "One adjustable desktop computer tower for Blender, like those of about 2005, with a finished front and back.",
    "type": "model",
@@ -3390,7 +3390,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-tower/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-tower/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -3769,8 +3769,8 @@
   },
   "crt-monitor": {
    "source": "github:StoryUniverseStudio/crt-monitor",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/crt-monitor/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/crt-monitor/v1.1.1/asset.json",
    "title": "CRT monitor",
    "description": "One adjustable CRT monitor for Blender: a deep glass computer screen on a stand that tilts and turns.",
    "type": "model",
@@ -3843,7 +3843,7 @@
      "kind": "turn"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/crt-monitor/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/crt-monitor/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -3859,8 +3859,8 @@
   },
   "desk-lamp": {
    "source": "github:StoryUniverseStudio/desk-lamp",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/desk-lamp/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/desk-lamp/v1.1.1/asset.json",
    "title": "Desk lamp",
    "description": "One adjustable desk lamp for Blender, with a bendy neck and a cone shade.",
    "type": "model",
@@ -3924,7 +3924,7 @@
      "kind": "turn"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/desk-lamp/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/desk-lamp/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -4060,8 +4060,8 @@
   },
   "door-frame": {
    "source": "github:StoryUniverseStudio/door-frame",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/door-frame/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/door-frame/v1.1.1/asset.json",
    "title": "Door frame",
    "description": "One adjustable pressed steel door frame for Blender, that wraps round a wall.",
    "type": "model",
@@ -4100,7 +4100,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/door-frame/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/door-frame/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -4116,8 +4116,8 @@
   },
   "door-hinge": {
    "source": "github:StoryUniverseStudio/door-hinge",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/door-hinge/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/door-hinge/v1.1.1/asset.json",
    "title": "Door hinge",
    "description": "One adjustable steel door hinge for Blender, with five knuckles, a pin and countersunk screws.",
    "type": "model",
@@ -4193,7 +4193,7 @@
      "kind": "turn"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/door-hinge/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/door-hinge/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -4453,8 +4453,8 @@
   },
   "dorm-room": {
    "source": "github:StoryUniverseStudio/dorm-room",
-   "version": "2.9.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.1/asset.json",
+   "version": "2.9.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.2/asset.json",
    "title": "Dorm room",
    "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
    "type": "assembly",
@@ -4468,7 +4468,7 @@
     "room",
     "school"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4480,10 +4480,10 @@
     {
      "path": "dorm-room/Dorm room.json",
      "name": "Dorm room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.1/Dorm%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.2/Dorm%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.9.1/Dorm.room.files.json",
-      "sha256": "c154aeb643ca9864c5a41ae6504865b4f73cea526e5d6ecb4aabc7bf3f70b8d2",
+      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.9.2/Dorm.room.files.json",
+      "sha256": "730f98d9fc0f6d073a7a0e3b5caa0d6c6cbcc678f0a997e402f456ceed6a8c0b",
       "size": 195460
      },
      "ready_made": [
@@ -4828,8 +4828,8 @@
   },
   "earphones": {
    "source": "github:StoryUniverseStudio/earphones",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/earphones/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/earphones/v1.1.1/asset.json",
    "title": "Earphones",
    "description": "One adjustable pair of wired earphones for Blender, lying loose on a table.",
    "type": "model",
@@ -4881,7 +4881,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/earphones/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/earphones/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -5256,8 +5256,8 @@
   },
   "flip-phone": {
    "source": "github:StoryUniverseStudio/flip-phone",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/flip-phone/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/flip-phone/v1.1.1/asset.json",
    "title": "Flip phone",
    "description": "One adjustable flip phone for Blender, like those of about 2005, that opens and shuts.",
    "type": "model",
@@ -5316,7 +5316,7 @@
      "kind": "turn"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/flip-phone/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/flip-phone/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -5474,8 +5474,8 @@
   },
   "flush-door": {
    "source": "github:StoryUniverseStudio/flush-door",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/flush-door/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/flush-door/v1.1.1/asset.json",
    "title": "Flush door",
    "description": "One adjustable flat door for Blender, with solid edges and an optional kick plate.",
    "type": "model",
@@ -5515,7 +5515,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/flush-door/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/flush-door/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -5988,8 +5988,8 @@
   },
   "hardback-book": {
    "source": "github:StoryUniverseStudio/hardback-book",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/hardback-book/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/hardback-book/v1.1.1/asset.json",
    "title": "Hardback book",
    "description": "One adjustable modern hardback book for Blender, such as a textbook or a novel.",
    "type": "model",
@@ -6043,7 +6043,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/hardback-book/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/hardback-book/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -6123,8 +6123,8 @@
   },
   "highlighter": {
    "source": "github:StoryUniverseStudio/highlighter",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/highlighter/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/highlighter/v1.1.1/asset.json",
    "title": "Highlighter",
    "description": "One adjustable highlighter pen for Blender, with a slanted tip.",
    "type": "model",
@@ -6175,7 +6175,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/highlighter/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/highlighter/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -6767,8 +6767,8 @@
   },
   "jewel-case": {
    "source": "github:StoryUniverseStudio/jewel-case",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/jewel-case/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/jewel-case/v1.0.1/asset.json",
    "title": "Jewel case",
    "description": "The three parts of an adjustable CD jewel case for Blender: the base, the disc tray and the lid.",
    "type": "model",
@@ -6816,7 +6816,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/jewel-case/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/jewel-case/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -6936,8 +6936,8 @@
   },
   "laptop": {
    "source": "github:StoryUniverseStudio/laptop",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/laptop/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/laptop/v1.1.1/asset.json",
    "title": "Laptop",
    "description": "One adjustable laptop computer for Blender, thick and square like those of about 2005.",
    "type": "model",
@@ -6987,7 +6987,7 @@
      "about": "The screen"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/laptop/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/laptop/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -7384,8 +7384,8 @@
   },
   "lever-handle": {
    "source": "github:StoryUniverseStudio/lever-handle",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/lever-handle/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/lever-handle/v1.1.1/asset.json",
    "title": "Lever handle",
    "description": "One adjustable lever door handle for Blender, with a keyhole or a thumb turn.",
    "type": "model",
@@ -7435,7 +7435,7 @@
      "kind": "turn"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/lever-handle/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/lever-handle/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -9945,8 +9945,8 @@
   },
   "microwave": {
    "source": "github:StoryUniverseStudio/microwave",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.1/asset.json",
    "title": "Microwave",
    "description": "An adjustable compact microwave oven for Blender, with a door that opens, a glass plate that turns and a clock you can set.",
    "type": "assembly",
@@ -9962,7 +9962,7 @@
     "modern",
     "oven"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -9974,11 +9974,11 @@
     {
      "path": "microwave/Microwave.json",
      "name": "Microwave",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.0/Microwave.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.1/Microwave.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/microwave/releases/download/v1.0.0/Microwave.files.json",
-      "sha256": "8e3a0be5bffae76323ad5585a7b1e135876818502d9646b409b6dc7543ff1e7c",
-      "size": 30269
+      "url": "https://github.com/StoryUniverseStudio/microwave/releases/download/v1.0.1/Microwave.files.json",
+      "sha256": "030e232c1873eca041ac4f47ea2c7370ddf83a9daa8315a8985b84ed0eaa498b",
+      "size": 30279
      },
      "ready_made": [
       "Microwave",
@@ -9990,8 +9990,8 @@
   },
   "microwave-body": {
    "source": "github:StoryUniverseStudio/microwave-body",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-body/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-body/v1.0.1/asset.json",
    "title": "Microwave body",
    "description": "An adjustable microwave oven body for Blender: the cabinet with its cooking space, the folded metal case and the door.",
    "type": "model",
@@ -10082,7 +10082,7 @@
      "open": true
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-body/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-body/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -10098,8 +10098,8 @@
   },
   "microwave-keypad": {
    "source": "github:StoryUniverseStudio/microwave-keypad",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-keypad/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-keypad/v1.0.1/asset.json",
    "title": "Microwave keypad",
    "description": "An adjustable microwave oven control panel for Blender, with flat buttons, a dark window for the digits and a button that opens the door.",
    "type": "model",
@@ -10148,7 +10148,7 @@
      "kind": "slide"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-keypad/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-keypad/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -10240,8 +10240,8 @@
   },
   "mini-blind": {
    "source": "github:StoryUniverseStudio/mini-blind",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mini-blind/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mini-blind/v1.1.1/asset.json",
    "title": "Mini blind",
    "description": "One adjustable mini blind for Blender, with thin curved slats that tilt, lower and stack.",
    "type": "model",
@@ -10311,7 +10311,7 @@
      "about": "Every slat turns round its own middle"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mini-blind/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mini-blind/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -10745,8 +10745,8 @@
   },
   "music-player": {
    "source": "github:StoryUniverseStudio/music-player",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/music-player/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/music-player/v1.1.1/asset.json",
    "title": "Music player",
    "description": "One adjustable pocket music player for Blender, like those of about 2005, with a small colour screen.",
    "type": "model",
@@ -10786,7 +10786,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/music-player/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/music-player/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -11562,8 +11562,8 @@
   },
   "poster": {
    "source": "github:StoryUniverseStudio/poster",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/poster/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/poster/v1.1.1/asset.json",
    "title": "Poster",
    "description": "One adjustable poster for Blender, with curling corners, ripples, folds and tape.",
    "type": "model",
@@ -11616,7 +11616,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/poster/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/poster/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -11745,8 +11745,8 @@
   },
   "power-adapter": {
    "source": "github:StoryUniverseStudio/power-adapter",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/power-adapter/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/power-adapter/v1.1.1/asset.json",
    "title": "Power adapter",
    "description": "One adjustable laptop power adapter for Blender: a black brick with a socket at one end and a lead at the other.",
    "type": "model",
@@ -11786,7 +11786,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/power-adapter/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/power-adapter/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -11908,8 +11908,8 @@
   },
   "power-strip": {
    "source": "github:StoryUniverseStudio/power-strip",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/power-strip/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/power-strip/v1.1.1/asset.json",
    "title": "Power strip",
    "description": "One adjustable power strip for Blender: a row of American sockets with a red switch.",
    "type": "model",
@@ -11960,7 +11960,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/power-strip/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/power-strip/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -12218,8 +12218,8 @@
   },
   "rug": {
    "source": "github:StoryUniverseStudio/rug",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.1.1/asset.json",
    "title": "Rug",
    "description": "An adjustable pile rug for Blender, from a small mat to a shaggy rug, with five patterns and six colours.",
    "type": "assembly",
@@ -12233,7 +12233,7 @@
     "mat",
     "modern"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -12245,10 +12245,10 @@
     {
      "path": "rug/Rug.json",
      "name": "Rug",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.1.0/Rug.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.1.1/Rug.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/rug/releases/download/v1.1.0/Rug.files.json",
-      "sha256": "1899c28eba7d18119a9815c5dbd3e95520f0652471563dc213ffffe15b45546a",
+      "url": "https://github.com/StoryUniverseStudio/rug/releases/download/v1.1.1/Rug.files.json",
+      "sha256": "73dd86a8ac8615e9c76fb7d3b0f70be4ed6062121f40d75ac55016e9f300e2fc",
       "size": 31194
      },
      "ready_made": [
@@ -12264,8 +12264,8 @@
   },
   "rug-base": {
    "source": "github:StoryUniverseStudio/rug-base",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-base/v1.0.0/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-base/v1.1.0/asset.json",
    "title": "Rug base",
    "description": "The woven ground, backing and bound edge of an adjustable rug for Blender.",
    "type": "model",
@@ -12320,7 +12320,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-base/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-base/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -12336,8 +12336,8 @@
   },
   "rug-pile": {
    "source": "github:StoryUniverseStudio/rug-pile",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-pile/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-pile/v1.1.1/asset.json",
    "title": "Rug pile",
    "description": "Strands of yarn, in tufts, that grow on a rug in Blender, with solid tufts for exports.",
    "type": "model",
@@ -12351,7 +12351,7 @@
     "strands",
     "yarn"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-pile/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-pile/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -12367,8 +12367,8 @@
   },
   "rug-yarn": {
    "source": "github:StoryUniverseStudio/rug-yarn",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-yarn/v1.0.0/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-yarn/v1.1.0/asset.json",
    "title": "Rug yarn",
    "description": "Three-colour rug yarn for Blender and Cycles.",
    "type": "material",
@@ -12380,7 +12380,7 @@
     "wool",
     "yarn"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-yarn/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-yarn/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -13077,8 +13077,8 @@
   },
   "sliding-window": {
    "source": "github:StoryUniverseStudio/sliding-window",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/sliding-window/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/sliding-window/v1.1.1/asset.json",
    "title": "Sliding window",
    "description": "One adjustable aluminium window for Blender, with one pane that slides open.",
    "type": "model",
@@ -13140,7 +13140,7 @@
      "about": "The right pane"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/sliding-window/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/sliding-window/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -13260,8 +13260,8 @@
   },
   "spiral-notebook": {
    "source": "github:StoryUniverseStudio/spiral-notebook",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/spiral-notebook/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/spiral-notebook/v1.1.1/asset.json",
    "title": "Spiral notebook",
    "description": "One adjustable wire-bound notebook for Blender, with card covers.",
    "type": "model",
@@ -13313,7 +13313,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/spiral-notebook/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/spiral-notebook/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -13793,8 +13793,8 @@
   },
   "strap-adjuster": {
    "source": "github:StoryUniverseStudio/strap-adjuster",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/strap-adjuster/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/strap-adjuster/v1.0.1/asset.json",
    "title": "Strap adjuster",
    "description": "An adjustable plastic slide buckle for webbing straps, for Blender.",
    "type": "model",
@@ -13832,7 +13832,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/strap-adjuster/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/strap-adjuster/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -14598,8 +14598,8 @@
   },
   "tube-holder": {
    "source": "github:StoryUniverseStudio/tube-holder",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tube-holder/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tube-holder/v1.0.1/asset.json",
    "title": "Tube holder",
    "description": "An adjustable plastic socket for the end of a fluorescent tube, for Blender.",
    "type": "model",
@@ -14650,7 +14650,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tube-holder/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tube-holder/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -14964,8 +14964,8 @@
   },
   "wall-plate": {
    "source": "github:StoryUniverseStudio/wall-plate",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/wall-plate/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/wall-plate/v1.1.1/asset.json",
    "title": "Wall plate",
    "description": "One adjustable wall plate for Blender, with two American sockets or a light switch.",
    "type": "model",
@@ -15004,7 +15004,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/wall-plate/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/wall-plate/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -16387,8 +16387,8 @@
   },
   "zipper": {
    "source": "github:StoryUniverseStudio/zipper",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.1.1/asset.json",
    "title": "Zipper",
    "description": "An adjustable coil zipper for Blender, with working sliders, that can follow a curve.",
    "type": "model",
@@ -16439,7 +16439,7 @@
      "about": "The two sides part"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
