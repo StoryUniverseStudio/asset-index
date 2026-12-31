@@ -1,6 +1,88 @@
 {
  "index": 1,
  "assets": {
+  "alarm-clock": {
+   "source": "github:StoryUniverseStudio/alarm-clock",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.0.0/asset.json",
+   "title": "Alarm clock",
+   "description": "An adjustable plug-in clock radio with glowing digits for Blender, of the kind sold from the 1980s to the 2000s.",
+   "type": "model",
+   "tags": [
+    "1980s",
+    "1990s",
+    "2000s",
+    "alarm",
+    "bedroom",
+    "clock",
+    "dorm",
+    "electronics",
+    "modern",
+    "radio"
+   ],
+   "presets": [
+    {
+     "id": "clock-radio",
+     "name": "Clock radio",
+     "offer": {
+      "kind": "node_group",
+      "name": "Alarm clock"
+     },
+     "settings": {}
+    },
+    {
+     "id": "large-clock-radio",
+     "name": "Large clock radio",
+     "offer": {
+      "kind": "node_group",
+      "name": "Alarm clock"
+     },
+     "settings": {
+      "Width": 0.23,
+      "Digit height": 0.03,
+      "Seed": 2
+     }
+    },
+    {
+     "id": "small-alarm-clock",
+     "name": "Small alarm clock",
+     "offer": {
+      "kind": "node_group",
+      "name": "Alarm clock"
+     },
+     "settings": {
+      "Width": 0.15,
+      "Depth": 0.09,
+      "Height": 0.06,
+      "Radio": false,
+      "Seed": 3
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Alarm clock"
+     },
+     "setting": "Dial",
+     "kind": "turn"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Alarm clock",
+     "file": "Alarm clock.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Alarm clock",
+     "file": "Alarm clock.blend"
+    }
+   ]
+  },
   "ash": {
    "source": "github:StoryUniverseStudio/ash",
    "version": "1.0.2",
@@ -921,6 +1003,54 @@
      "kind": "material",
      "name": "Red book cover",
      "file": "Book cover.blend"
+    }
+   ]
+  },
+  "bookcase": {
+   "source": "github:StoryUniverseStudio/bookcase",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/bookcase/v1.0.0/asset.json",
+   "title": "Bookcase",
+   "description": "An adjustable bookcase for Blender, in laminate or oak, with shelves that move on pins.",
+   "type": "assembly",
+   "tags": [
+    "2000s",
+    "bookcase",
+    "college",
+    "dorm",
+    "furniture",
+    "laminate",
+    "modern",
+    "oak",
+    "office",
+    "shelf",
+    "storage"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/bookcase/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Bookcase",
+     "file": "Bookcase.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "bookcase/Bookcase.json",
+     "name": "Bookcase",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/bookcase/v1.0.0/Bookcase.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/bookcase/releases/download/v1.0.0/Bookcase.files.json",
+      "sha256": "ae8c80854efa44cf6f4ca855f4395d9f03251ec7b19bcdfc2fbe284852a09741",
+      "size": 27185
+     },
+     "ready_made": [
+      "Bookcase",
+      "Bookcase low",
+      "Bookcase tall",
+      "Bookcase white",
+      "Bookcase oak"
+     ]
     }
    ]
   },
@@ -4133,8 +4263,8 @@
   },
   "face-detail": {
    "source": "github:StoryUniverseStudio/face-detail",
-   "version": "1.3.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/face-detail/v1.3.0/asset.json",
+   "version": "1.4.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/face-detail/v1.4.0/asset.json",
    "title": "Face detail",
    "description": "A Blender effect that adds wrinkles, folds and lip creases to a human face as real shape.",
    "type": "effect",
@@ -4147,7 +4277,7 @@
     "skin",
     "wrinkle"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/face-detail/v1.3.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/face-detail/v1.4.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -4587,6 +4717,51 @@
      "kind": "object",
      "name": "Forked stake",
      "file": "Forked stake.blend"
+    }
+   ]
+  },
+  "framed-mirror": {
+   "source": "github:StoryUniverseStudio/framed-mirror",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/framed-mirror/v1.0.0/asset.json",
+   "title": "Framed mirror",
+   "description": "An adjustable framed mirror for Blender, to hang over a door, screw to a wall or lean somewhere.",
+   "type": "assembly",
+   "tags": [
+    "2000s",
+    "bathroom",
+    "bedroom",
+    "door",
+    "dorm",
+    "frame",
+    "glass",
+    "mirror",
+    "modern"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/framed-mirror/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Framed mirror",
+     "file": "Framed mirror.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "framed-mirror/Framed mirror.json",
+     "name": "Framed mirror",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/framed-mirror/v1.0.0/Framed%20mirror.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/framed-mirror/releases/download/v1.0.0/Framed.mirror.files.json",
+      "sha256": "c38c47c0330fdee46fb42cac6ef411c2ccfd2ee48bc4467fc5fd3bd078a30b12",
+      "size": 32940
+     },
+     "ready_made": [
+      "Door mirror",
+      "Wall mirror small",
+      "Wall mirror bevelled",
+      "Old mirror"
+     ]
     }
    ]
   },
@@ -5121,15 +5296,16 @@
   },
   "human-body": {
    "source": "github:StoryUniverseStudio/human-body",
-   "version": "1.4.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.4.0/asset.json",
+   "version": "1.5.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.5.0/asset.json",
    "title": "Human body",
-   "description": "An adjustable body for Blender, from age 2 to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.",
+   "description": "An adjustable body for Blender, from birth to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.",
    "type": "model",
    "tags": [
     "adult",
     "anatomy",
     "ancestry",
+    "baby",
     "body",
     "build",
     "character",
@@ -5139,7 +5315,7 @@
     "human",
     "person"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.4.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.5.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -5190,13 +5366,14 @@
   },
   "human-head": {
    "source": "github:StoryUniverseStudio/human-head",
-   "version": "1.4.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.4.0/asset.json",
+   "version": "1.5.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.5.0/asset.json",
    "title": "Human head",
-   "description": "An adjustable person for Blender, from age 2 to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
+   "description": "An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
    "type": "assembly",
    "tags": [
     "adult",
+    "baby",
     "body",
     "bust",
     "character",
@@ -5207,7 +5384,7 @@
     "person",
     "portrait"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.4.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.5.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -5219,11 +5396,11 @@
     {
      "path": "human-head/Human head.json",
      "name": "Human head",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.4.0/Human%20head.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.5.0/Human%20head.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.4.0/Human.head.files.json",
-      "sha256": "618342f633426d137c5d69ea1fd9fa0780be49b311fed78404e5fcd1472ca666",
-      "size": 13352
+      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.5.0/Human.head.files.json",
+      "sha256": "36fb5feb5eb6fdfb01484130325eaea5cc090a737b2519e1128c827417e0e808",
+      "size": 13357
      },
      "ready_made": [
       "Human head"
@@ -5774,6 +5951,53 @@
      "kind": "material",
      "name": "White thread",
      "file": "Tooled leather.blend"
+    }
+   ]
+  },
+  "led-display": {
+   "source": "github:StoryUniverseStudio/led-display",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/led-display/v1.0.0/asset.json",
+   "title": "LED display",
+   "description": "Glowing red, green and blue digits for Blender and Cycles, with materials for unlit digits and the dark window over them.",
+   "type": "material",
+   "tags": [
+    "clock",
+    "digits",
+    "display",
+    "electronics",
+    "emission",
+    "led",
+    "light",
+    "modern",
+    "procedural"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/led-display/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Blue digits",
+     "file": "LED display.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Display window",
+     "file": "LED display.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Green digits",
+     "file": "LED display.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Red digits",
+     "file": "LED display.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Unlit digits",
+     "file": "LED display.blend"
     }
    ]
   },
@@ -8451,6 +8675,99 @@
       "Mini fridge woodgrain",
       "Mini fridge cube"
      ]
+    }
+   ]
+  },
+  "mirror-glass": {
+   "source": "github:StoryUniverseStudio/mirror-glass",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mirror-glass/v1.0.0/asset.json",
+   "title": "Mirror glass",
+   "description": "Mirror glass for Blender and Cycles, clean or old and spotted, with materials for its bare edge and painted back.",
+   "type": "material",
+   "tags": [
+    "glass",
+    "mirror",
+    "modern",
+    "old",
+    "procedural",
+    "reflective",
+    "silver"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mirror-glass/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Glass edge",
+     "file": "Mirror glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Mirror backing",
+     "file": "Mirror glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Mirror glass",
+     "file": "Mirror glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Old mirror glass",
+     "file": "Mirror glass.blend"
+    }
+   ]
+  },
+  "mirror-pane": {
+   "source": "github:StoryUniverseStudio/mirror-pane",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mirror-pane/v1.0.0/asset.json",
+   "title": "Mirror pane",
+   "description": "One adjustable sheet of mirror glass for Blender, with a plain or bevelled edge.",
+   "type": "model",
+   "tags": [
+    "bathroom",
+    "bedroom",
+    "glass",
+    "mirror",
+    "modern"
+   ],
+   "presets": [
+    {
+     "id": "door-mirror-pane",
+     "name": "Door mirror pane",
+     "offer": {
+      "kind": "node_group",
+      "name": "Mirror pane"
+     },
+     "settings": {}
+    },
+    {
+     "id": "bevelled-pane",
+     "name": "Bevelled pane",
+     "offer": {
+      "kind": "node_group",
+      "name": "Mirror pane"
+     },
+     "settings": {
+      "Width": 0.54,
+      "Height": 0.84,
+      "Thickness": 0.005,
+      "Bevel": 0.025
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mirror-pane/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Mirror pane",
+     "file": "Mirror pane.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Mirror pane",
+     "file": "Mirror pane.blend"
     }
    ]
   },
@@ -11734,13 +12051,14 @@
   },
   "teeth": {
    "source": "github:StoryUniverseStudio/teeth",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/teeth/v1.1.0/asset.json",
+   "version": "1.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/teeth/v1.2.0/asset.json",
    "title": "Teeth",
    "description": "Upper and lower human teeth and gums for Blender, with milk teeth for children, which follow the shape of the mouth and jaw.",
    "type": "model",
    "tags": [
     "anatomy",
+    "baby",
     "character",
     "child",
     "gum",
@@ -11748,7 +12066,7 @@
     "mouth",
     "tooth"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/teeth/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/teeth/v1.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -11904,8 +12222,8 @@
   },
   "tongue": {
    "source": "github:StoryUniverseStudio/tongue",
-   "version": "1.2.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tongue/v1.2.0/asset.json",
+   "version": "1.3.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tongue/v1.3.0/asset.json",
    "title": "Tongue",
    "description": "A human tongue for Blender, which follows the shape of the mouth and jaw.",
    "type": "model",
@@ -11916,7 +12234,7 @@
     "mouth",
     "tongue"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tongue/v1.2.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tongue/v1.3.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
