@@ -435,8 +435,8 @@
   },
   "backpack": {
    "source": "github:StoryUniverseStudio/backpack",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.0.0/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.0/asset.json",
    "title": "Backpack",
    "description": "An adjustable school backpack for Blender, with padded straps, zips and a front pocket.",
    "type": "assembly",
@@ -450,7 +450,7 @@
     "student",
     "travel"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -462,25 +462,29 @@
     {
      "path": "backpack/Backpack.json",
      "name": "Backpack",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.0.0/Backpack.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.1.0/Backpack.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/backpack/releases/download/v1.0.0/Backpack.files.json",
-      "sha256": "4176c41ac8a7e5c53cd1457ece0baba45b9e4b62124f1a48802b682f625ac7ee",
-      "size": 32666
+      "url": "https://github.com/StoryUniverseStudio/backpack/releases/download/v1.1.0/Backpack.files.json",
+      "sha256": "4bdb70969207da1d9703fb55ef0e2c35a282928dd57fed0cebf0231d38d74e61",
+      "size": 61191
      },
      "ready_made": [
       "Backpack",
       "Backpack black plain",
       "Backpack red",
-      "Backpack small green"
+      "Backpack small green",
+      "Backpack open",
+      "Backpack red on its back",
+      "Backpack grey on its front",
+      "Backpack hanging"
      ]
     }
    ]
   },
   "backpack-body": {
    "source": "github:StoryUniverseStudio/backpack-body",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.0.0/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.1.0/asset.json",
    "title": "Backpack body",
    "description": "The body, front pocket and zips of an adjustable school backpack for Blender.",
    "type": "model",
@@ -539,7 +543,27 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.0.0/images/thumbnail.jpg",
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Backpack body"
+     },
+     "setting": "Main open",
+     "kind": "shape",
+     "about": "The front folds down"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Backpack body"
+     },
+     "setting": "Pocket open",
+     "kind": "shape",
+     "about": "The front of the pocket folds down"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -2662,8 +2686,8 @@
   },
   "coated-fabric": {
    "source": "github:StoryUniverseStudio/coated-fabric",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/coated-fabric/v1.1.0/asset.json",
+   "version": "1.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/coated-fabric/v1.2.0/asset.json",
    "title": "Coated fabric",
    "description": "Coated nylon and vinyl for Blender and Cycles, as used on mattresses, mats, seats and backpacks.",
    "type": "material",
@@ -2677,8 +2701,13 @@
     "nylon",
     "vinyl"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/coated-fabric/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/coated-fabric/v1.2.0/images/thumbnail.jpg",
    "offers": [
+    {
+     "kind": "material",
+     "name": "Black lining",
+     "file": "Coated fabric.blend"
+    },
     {
      "kind": "material",
      "name": "Black pack cloth",
@@ -2717,6 +2746,11 @@
     {
      "kind": "material",
      "name": "Grey coated nylon",
+     "file": "Coated fabric.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Grey lining",
      "file": "Coated fabric.blend"
     },
     {
@@ -4419,8 +4453,8 @@
   },
   "dorm-room": {
    "source": "github:StoryUniverseStudio/dorm-room",
-   "version": "2.7.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.7.0/asset.json",
+   "version": "2.8.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.8.0/asset.json",
    "title": "Dorm room",
    "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
    "type": "assembly",
@@ -4434,7 +4468,7 @@
     "room",
     "school"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.7.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.8.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4446,10 +4480,10 @@
     {
      "path": "dorm-room/Dorm room.json",
      "name": "Dorm room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.7.0/Dorm%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.8.0/Dorm%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.7.0/Dorm.room.files.json",
-      "sha256": "f109f0449541926bf798af36e97d66d56825715a7ecd7bcaf061851a9e705e4f",
+      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.8.0/Dorm.room.files.json",
+      "sha256": "6b256e8ee8609c08c91b1f056ee6d204ae95241709ad45f9fe9eaa68420cb68a",
       "size": 195460
      },
      "ready_made": [
@@ -7020,8 +7054,8 @@
   },
   "leather-strap": {
    "source": "github:StoryUniverseStudio/leather-strap",
-   "version": "1.3.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/leather-strap/v1.3.0/asset.json",
+   "version": "1.4.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/leather-strap/v1.4.0/asset.json",
    "title": "Leather strap",
    "description": "An adjustable leather strap for Blender that follows any curve: belts, stirrup straps, reins and bag straps.",
    "type": "model",
@@ -7114,7 +7148,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/leather-strap/v1.3.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/leather-strap/v1.4.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -16351,8 +16385,8 @@
   },
   "zipper": {
    "source": "github:StoryUniverseStudio/zipper",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.0.0/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.1.0/asset.json",
    "title": "Zipper",
    "description": "An adjustable coil zipper for Blender, with working sliders, that can follow a curve.",
    "type": "model",
@@ -16392,7 +16426,18 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.0.0/images/thumbnail.jpg",
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Zipper"
+     },
+     "setting": "Open",
+     "kind": "shape",
+     "about": "The two sides part"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
