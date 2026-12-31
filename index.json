@@ -1916,11 +1916,11 @@
   },
   "ceiling-light": {
    "source": "github:StoryUniverseStudio/ceiling-light",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v1.1.0/asset.json",
+   "version": "2.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.0/asset.json",
    "title": "Ceiling light",
-   "description": "One adjustable fluorescent ceiling light for Blender, with a cover that wraps round the tubes.",
-   "type": "model",
+   "description": "An adjustable fluorescent ceiling light for Blender, with real tubes, sockets and a cover that comes off.",
+   "type": "assembly",
    "tags": [
     "ceiling",
     "dorm",
@@ -1929,57 +1929,166 @@
     "light",
     "modern",
     "office",
-    "school"
+    "school",
+    "tube",
+    "workshop"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Ceiling light",
+     "file": "Ceiling light.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "ceiling-light/Ceiling light.json",
+     "name": "Ceiling light",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v2.0.0/Ceiling%20light.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/ceiling-light/releases/download/v2.0.0/Ceiling.light.files.json",
+      "sha256": "1d0358ae66e9f90b20c4402d9d477cc058be44fa71ce8ad301e5416925318c56",
+      "size": 28332
+     },
+     "ready_made": [
+      "Ceiling light",
+      "Ceiling light small",
+      "Ceiling light four tubes",
+      "Ceiling light bare"
+     ]
+    }
+   ]
+  },
+  "ceiling-light-body": {
+   "source": "github:StoryUniverseStudio/ceiling-light-body",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light-body/v1.0.0/asset.json",
+   "title": "Ceiling light body",
+   "description": "An adjustable body for a long fluorescent ceiling light, for Blender: the tray, wiring cover, end caps and ribbed cover.",
+   "type": "model",
+   "tags": [
+    "ceiling",
+    "cover",
+    "diffuser",
+    "fluorescent",
+    "light",
+    "lighting",
+    "modern",
+    "office",
+    "school",
+    "tray"
    ],
    "presets": [
     {
-     "id": "light-1220",
-     "name": "Light 1220",
+     "id": "light-tray-1240",
+     "name": "Light tray 1240",
      "offer": {
       "kind": "node_group",
-      "name": "Ceiling light"
+      "name": "Ceiling light body"
+     },
+     "settings": {}
+    },
+    {
+     "id": "light-wiring-cover-1240",
+     "name": "Light wiring cover 1240",
+     "offer": {
+      "kind": "node_group",
+      "name": "Ceiling light body"
      },
      "settings": {
-      "Seed": 1
+      "Part": "Wiring cover"
      }
     },
     {
-     "id": "light-610",
-     "name": "Light 610",
+     "id": "light-end-caps-1240",
+     "name": "Light end caps 1240",
      "offer": {
       "kind": "node_group",
-      "name": "Ceiling light"
+      "name": "Ceiling light body"
      },
      "settings": {
-      "Seed": 2,
-      "Length": 0.61
+      "Part": "Ends"
      }
     },
     {
-     "id": "light-1220-wide",
-     "name": "Light 1220 wide",
+     "id": "light-cover-1240",
+     "name": "Light cover 1240",
      "offer": {
       "kind": "node_group",
-      "name": "Ceiling light"
+      "name": "Ceiling light body"
      },
      "settings": {
-      "Seed": 3,
+      "Part": "Cover"
+     }
+    },
+    {
+     "id": "light-tray-1240-wide",
+     "name": "Light tray 1240 wide",
+     "offer": {
+      "kind": "node_group",
+      "name": "Ceiling light body"
+     },
+     "settings": {
       "Width": 0.4,
-      "Depth": 0.095
+      "Depth": 0.095,
+      "Seed": 2
+     }
+    },
+    {
+     "id": "light-wiring-cover-1240-wide",
+     "name": "Light wiring cover 1240 wide",
+     "offer": {
+      "kind": "node_group",
+      "name": "Ceiling light body"
+     },
+     "settings": {
+      "Part": "Wiring cover",
+      "Width": 0.4,
+      "Depth": 0.095,
+      "Seed": 2
+     }
+    },
+    {
+     "id": "light-end-caps-1240-wide",
+     "name": "Light end caps 1240 wide",
+     "offer": {
+      "kind": "node_group",
+      "name": "Ceiling light body"
+     },
+     "settings": {
+      "Part": "Ends",
+      "Width": 0.4,
+      "Depth": 0.095,
+      "Seed": 2
+     }
+    },
+    {
+     "id": "light-cover-1240-wide",
+     "name": "Light cover 1240 wide",
+     "offer": {
+      "kind": "node_group",
+      "name": "Ceiling light body"
+     },
+     "settings": {
+      "Part": "Cover",
+      "Width": 0.4,
+      "Depth": 0.095,
+      "Seed": 2
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ceiling-light-body/v1.0.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
-     "name": "Ceiling light",
-     "file": "Ceiling light.blend"
+     "name": "Ceiling light body",
+     "file": "Ceiling light body.blend"
     },
     {
      "kind": "object",
-     "name": "Ceiling light",
-     "file": "Ceiling light.blend"
+     "name": "Ceiling light body",
+     "file": "Ceiling light body.blend"
     }
    ]
   },
@@ -3889,8 +3998,8 @@
   },
   "dorm-room": {
    "source": "github:StoryUniverseStudio/dorm-room",
-   "version": "2.5.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.5.0/asset.json",
+   "version": "2.6.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.6.0/asset.json",
    "title": "Dorm room",
    "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
    "type": "assembly",
@@ -3904,7 +4013,7 @@
     "room",
     "school"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.5.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.6.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -3916,11 +4025,11 @@
     {
      "path": "dorm-room/Dorm room.json",
      "name": "Dorm room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.5.0/Dorm%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.6.0/Dorm%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.5.0/Dorm.room.files.json",
-      "sha256": "da878009f0caaee8c599a6eb0c461d1f1e4c95c8074b1780fb8862ad77060faa",
-      "size": 154833
+      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.6.0/Dorm.room.files.json",
+      "sha256": "5e5094519a64110d31c583cb0854e9dc947525e307dec25e2c98a0514f714264",
+      "size": 161049
      },
      "ready_made": [
       "Dorm room",
@@ -4674,6 +4783,148 @@
      "kind": "object",
      "name": "Flip phone",
      "file": "Flip phone.blend"
+    }
+   ]
+  },
+  "fluorescent-glass": {
+   "source": "github:StoryUniverseStudio/fluorescent-glass",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/fluorescent-glass/v1.0.0/asset.json",
+   "title": "Fluorescent glass",
+   "description": "Materials for fluorescent tubes in Blender and Cycles: cool white, warm white and daylight, new and worn, lit and unlit.",
+   "type": "material",
+   "tags": [
+    "bulb",
+    "emission",
+    "fluorescent",
+    "glass",
+    "lamp",
+    "light",
+    "lighting",
+    "tube"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/fluorescent-glass/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Lit cool white tube",
+     "file": "Fluorescent glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Lit daylight tube",
+     "file": "Fluorescent glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Lit warm white tube",
+     "file": "Fluorescent glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Lit worn cool white tube",
+     "file": "Fluorescent glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Lit worn daylight tube",
+     "file": "Fluorescent glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Lit worn warm white tube",
+     "file": "Fluorescent glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Unlit tube",
+     "file": "Fluorescent glass.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Unlit worn tube",
+     "file": "Fluorescent glass.blend"
+    }
+   ]
+  },
+  "fluorescent-tube": {
+   "source": "github:StoryUniverseStudio/fluorescent-tube",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/fluorescent-tube/v1.0.0/asset.json",
+   "title": "Fluorescent tube",
+   "description": "An adjustable straight fluorescent tube for Blender, with metal caps and pins.",
+   "type": "model",
+   "tags": [
+    "bulb",
+    "fluorescent",
+    "lamp",
+    "light",
+    "lighting",
+    "modern",
+    "office",
+    "school",
+    "tube"
+   ],
+   "presets": [
+    {
+     "id": "t8-tube-1200",
+     "name": "T8 tube 1200",
+     "offer": {
+      "kind": "node_group",
+      "name": "Fluorescent tube"
+     },
+     "settings": {}
+    },
+    {
+     "id": "t12-tube-1200",
+     "name": "T12 tube 1200",
+     "offer": {
+      "kind": "node_group",
+      "name": "Fluorescent tube"
+     },
+     "settings": {
+      "Diameter": 0.0381,
+      "Seed": 2
+     }
+    },
+    {
+     "id": "t8-tube-600",
+     "name": "T8 tube 600",
+     "offer": {
+      "kind": "node_group",
+      "name": "Fluorescent tube"
+     },
+     "settings": {
+      "Length": 0.5898,
+      "Seed": 3
+     }
+    },
+    {
+     "id": "t5-tube-1150",
+     "name": "T5 tube 1150",
+     "offer": {
+      "kind": "node_group",
+      "name": "Fluorescent tube"
+     },
+     "settings": {
+      "Length": 1.149,
+      "Diameter": 0.016,
+      "Pin spacing": 0.00475,
+      "Seed": 4
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/fluorescent-tube/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Fluorescent tube",
+     "file": "Fluorescent tube.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Fluorescent tube",
+     "file": "Fluorescent tube.blend"
     }
    ]
   },
@@ -6591,8 +6842,8 @@
   },
   "light-cover": {
    "source": "github:StoryUniverseStudio/light-cover",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/light-cover/v1.0.1/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/light-cover/v1.1.0/asset.json",
    "title": "Light cover",
    "description": "Glowing covers and bulbs for Blender and Cycles, lit and unlit.",
    "type": "material",
@@ -6604,8 +6855,13 @@
     "light",
     "modern"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/light-cover/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/light-cover/v1.1.0/images/thumbnail.jpg",
    "offers": [
+    {
+     "kind": "material",
+     "name": "Clear light diffuser",
+     "file": "Light cover.blend"
+    },
     {
      "kind": "material",
      "name": "Lit light cover",
@@ -6614,6 +6870,11 @@
     {
      "kind": "material",
      "name": "Lit warm bulb",
+     "file": "Light cover.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Milky light diffuser",
      "file": "Light cover.blend"
     },
     {
@@ -13308,6 +13569,74 @@
      "kind": "object",
      "name": "Tool handle",
      "file": "Tool handle.blend"
+    }
+   ]
+  },
+  "tube-holder": {
+   "source": "github:StoryUniverseStudio/tube-holder",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tube-holder/v1.0.0/asset.json",
+   "title": "Tube holder",
+   "description": "An adjustable plastic socket for the end of a fluorescent tube, for Blender.",
+   "type": "model",
+   "tags": [
+    "fitting",
+    "fluorescent",
+    "lamp",
+    "light",
+    "lighting",
+    "modern",
+    "plastic",
+    "socket"
+   ],
+   "presets": [
+    {
+     "id": "tube-holder-t8",
+     "name": "Tube holder T8",
+     "offer": {
+      "kind": "node_group",
+      "name": "Tube holder"
+     },
+     "settings": {}
+    },
+    {
+     "id": "tube-holder-t12",
+     "name": "Tube holder T12",
+     "offer": {
+      "kind": "node_group",
+      "name": "Tube holder"
+     },
+     "settings": {
+      "Height": 0.02705,
+      "Seed": 2
+     }
+    },
+    {
+     "id": "tube-holder-t5",
+     "name": "Tube holder T5",
+     "offer": {
+      "kind": "node_group",
+      "name": "Tube holder"
+     },
+     "settings": {
+      "Height": 0.016,
+      "Width": 0.016,
+      "Pin spacing": 0.00475,
+      "Seed": 3
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tube-holder/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Tube holder",
+     "file": "Tube holder.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Tube holder",
+     "file": "Tube holder.blend"
     }
    ]
   },
