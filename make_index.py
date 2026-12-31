@@ -1,0 +1,78 @@
+"""Makes index.json from what is published on GitHub. Nothing is read from this computer's own copies.
+    python3 make_index.py [--check]      Needs the gh command, signed in to any account, and Python 3.9 or later.
+--check makes the index again and says what differs, without changing the file."""
+import hashlib, json, re, subprocess, sys, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+ORG = 'StoryUniverseStudio'
+NOT_ASSETS = {'asset-format', 'asset-authoring', 'asset-index'}
+KEEP = 'title', 'description', 'type', 'tags', 'presets', 'movement', 'provides', 'needs'
+
+
+def ask(query, **values):
+    a = ['gh', 'api', 'graphql', '-f', 'query=' + query]
+    for k, v in values.items(): a += ['-f', f'{k}={v}']
+    return json.loads(subprocess.run(a, capture_output=True, text=True, check=True).stdout)['data']
+
+
+def get(url):   # signed out, as anyone else would
+    with urllib.request.urlopen(url, timeout=60) as r: return r.read()
+
+
+def raw(repo, version, path): return f'https://raw.githubusercontent.com/{ORG}/{repo}/v{version}/{urllib.parse.quote(path)}'
+
+
+def repositories():   # each public repository, and its newest version
+    out, after = {}, ''
+    while True:
+        d = ask('query($org:String!){organization(login:$org){repositories(first:50,privacy:PUBLIC,orderBy:{field:NAME,direction:ASC}%s){pageInfo{hasNextPage endCursor} nodes{name refs(refPrefix:"refs/tags/",first:100){nodes{name}}}}}}' % (f',after:"{after}"' if after else ''), org=ORG)['organization']['repositories']
+        for n in d['nodes']:
+            v = [tuple(map(int, t['name'][1:].split('.'))) for t in n['refs']['nodes'] if re.fullmatch(r'v\d+\.\d+\.\d+', t['name'])]
+            if v and n['name'] not in NOT_ASSETS: out[n['name']] = '.'.join(map(str, max(v)))
+        if not d['pageInfo']['hasNextPage']: return out
+        after = d['pageInfo']['endCursor']
+
+
+def lists(repo, version, recipes):   # which attached file list belongs to which recipe. The list itself has to name the recipe, so nothing rests on how GitHub changes file names
+    d = ask('query($org:String!,$repo:String!,$tag:String!){repository(owner:$org,name:$repo){release(tagName:$tag){releaseAssets(first:100){nodes{name downloadUrl size}}}}}', org=ORG, repo=repo, tag='v' + version)['repository']['release']
+    plain = lambda s: re.sub('[^a-z0-9]', '', s.lower()); out = {}
+    for a in d['releaseAssets']['nodes'] if d else []:
+        if not a['name'].endswith('.files.json'): continue
+        b = get(a['downloadUrl']); named = {r['file'] for t in json.loads(b)['targets'] for r in t['recipes']}
+        for r in recipes:
+            if plain(r[:-5]) == plain(a['name'][:-11]) and f'{repo}/{r}' in named: out[r] = {'url': a['downloadUrl'], 'sha256': hashlib.sha256(b).hexdigest(), 'size': len(b)}
+    return out
+
+
+def entry(item):
+    repo, version = item
+    try: a = json.loads(get(raw(repo, version, 'asset.json')))
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return repo, None, []
+        raise
+    bad = [] if a['version'] == version else [f'{repo}: asset.json says {a["version"]}, but the tag is v{version}']
+    e = {'source': f'github:{ORG}/{repo}', 'version': version, 'asset': raw(repo, version, 'asset.json'), **{k: a[k] for k in KEEP if k in a}}
+    if a.get('thumbnail'): e['thumbnail'] = raw(repo, version, a['thumbnail'])
+    offers = [{k: o[k] for k in ('kind', 'name', 'file') if k in o} for o in a.get('interface', {}).get('offers', [])]
+    if offers: e['offers'] = offers
+    if a.get('recipes'):
+        found = lists(repo, version, a['recipes']); e['recipes'] = []
+        for r in a['recipes']:
+            if r not in found: bad.append(f'{repo}: {r} has no file list in the release')
+            data = json.loads(get(raw(repo, version, r)))
+            e['recipes'].append({'path': f'{repo}/{r}', 'name': data['name'], 'url': raw(repo, version, r), **({'file_list': found[r]} if r in found else {}), 'ready_made': [m['name'] for m in data.get('ready_made', [])]})
+    return repo, e, bad
+
+
+def make():
+    with ThreadPoolExecutor(12) as p: got = list(p.map(entry, repositories().items()))
+    bad = [b for _, _, x in got for b in x]
+    if bad: sys.exit('Not written:\n' + '\n'.join('  - ' + b for b in bad))
+    return {'index': 1, 'assets': {r: e for r, e, _ in sorted(got, key=lambda g: g[0]) if e}}
+
+
+if __name__ == '__main__':
+    new = make(); f = Path(__file__).with_name('index.json'); old = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {'assets': {}}
+    changed = sorted(r for r in {*new['assets'], *old['assets']} if new['assets'].get(r) != old['assets'].get(r))
+    if '--check' in sys.argv: sys.exit(f'Out of date: {", ".join(changed)}' if changed else 'Up to date')
+    f.write_text(json.dumps(new, indent=1, ensure_ascii=False) + '\n', encoding='utf-8'); print(len(new['assets']), 'assets,', sum(len(e.get('recipes', ())) for e in new['assets'].values()), 'recipes,', len(changed), 'changed')
