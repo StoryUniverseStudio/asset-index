@@ -3,8 +3,8 @@
  "assets": {
   "alarm-clock": {
    "source": "github:StoryUniverseStudio/alarm-clock",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.0.1/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.1.0/asset.json",
    "title": "Alarm clock",
    "description": "An adjustable plug-in clock radio with glowing digits for Blender, of the kind sold from the 1980s to the 2000s.",
    "type": "model",
@@ -72,7 +72,7 @@
      "kind": "turn"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -3421,6 +3421,76 @@
      "kind": "object",
      "name": "Desk lamp",
      "file": "Desk lamp.blend"
+    }
+   ]
+  },
+  "digit-display": {
+   "source": "github:StoryUniverseStudio/digit-display",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/digit-display/v1.0.0/asset.json",
+   "title": "Digit display",
+   "description": "Four adjustable seven-bar digits with two dots between them for Blender, as on clocks and ovens.",
+   "type": "model",
+   "tags": [
+    "clock",
+    "digits",
+    "display",
+    "electronics",
+    "led",
+    "numbers",
+    "seven-segment",
+    "time"
+   ],
+   "presets": [
+    {
+     "id": "microwave-digits",
+     "name": "Microwave digits",
+     "offer": {
+      "kind": "node_group",
+      "name": "Digit display"
+     },
+     "settings": {
+      "Digit height": 0.0145
+     },
+     "open": true
+    },
+    {
+     "id": "clock-radio-digits",
+     "name": "Clock radio digits",
+     "offer": {
+      "kind": "node_group",
+      "name": "Digit display"
+     },
+     "settings": {
+      "Left number": 7,
+      "Digit height": 0.023
+     },
+     "open": true
+    },
+    {
+     "id": "large-clock-digits",
+     "name": "Large clock digits",
+     "offer": {
+      "kind": "node_group",
+      "name": "Digit display"
+     },
+     "settings": {
+      "Digit height": 0.05
+     },
+     "open": true
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/digit-display/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Digit display",
+     "file": "Digit display.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Digit display",
+     "file": "Digit display.blend"
     }
    ]
   },
@@ -8971,6 +9041,301 @@
     }
    ]
   },
+  "microwave": {
+   "source": "github:StoryUniverseStudio/microwave",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.0/asset.json",
+   "title": "Microwave",
+   "description": "An adjustable compact microwave oven for Blender, with a door that opens, a glass plate that turns and a clock you can set.",
+   "type": "assembly",
+   "tags": [
+    "2000s",
+    "appliance",
+    "college",
+    "cooking",
+    "dorm",
+    "electronics",
+    "kitchen",
+    "microwave",
+    "modern",
+    "oven"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Microwave",
+     "file": "Microwave.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "microwave/Microwave.json",
+     "name": "Microwave",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave/v1.0.0/Microwave.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/microwave/releases/download/v1.0.0/Microwave.files.json",
+      "sha256": "8e3a0be5bffae76323ad5585a7b1e135876818502d9646b409b6dc7543ff1e7c",
+      "size": 30269
+     },
+     "ready_made": [
+      "Microwave",
+      "Microwave black",
+      "Microwave large"
+     ]
+    }
+   ]
+  },
+  "microwave-body": {
+   "source": "github:StoryUniverseStudio/microwave-body",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-body/v1.0.0/asset.json",
+   "title": "Microwave body",
+   "description": "An adjustable microwave oven body for Blender: the cabinet with its cooking space, the folded metal case and the door.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "appliance",
+    "dorm",
+    "kitchen",
+    "metal",
+    "microwave",
+    "modern",
+    "oven"
+   ],
+   "presets": [
+    {
+     "id": "microwave-cabinet",
+     "name": "Microwave cabinet",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave body"
+     },
+     "settings": {}
+    },
+    {
+     "id": "microwave-case",
+     "name": "Microwave case",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave body"
+     },
+     "settings": {
+      "Part": "Case"
+     }
+    },
+    {
+     "id": "microwave-door",
+     "name": "Microwave door",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave body"
+     },
+     "settings": {
+      "Part": "Door"
+     },
+     "open": true
+    },
+    {
+     "id": "large-microwave-cabinet",
+     "name": "Large microwave cabinet",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave body"
+     },
+     "settings": {
+      "Part": "Cabinet",
+      "Width": 0.52,
+      "Depth": 0.42,
+      "Height": 0.31
+     }
+    },
+    {
+     "id": "large-microwave-case",
+     "name": "Large microwave case",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave body"
+     },
+     "settings": {
+      "Part": "Case",
+      "Width": 0.52,
+      "Depth": 0.42,
+      "Height": 0.31
+     }
+    },
+    {
+     "id": "large-microwave-door",
+     "name": "Large microwave door",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave body"
+     },
+     "settings": {
+      "Part": "Door",
+      "Width": 0.52,
+      "Depth": 0.42,
+      "Height": 0.31
+     },
+     "open": true
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-body/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Microwave body",
+     "file": "Microwave body.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Microwave body",
+     "file": "Microwave body.blend"
+    }
+   ]
+  },
+  "microwave-keypad": {
+   "source": "github:StoryUniverseStudio/microwave-keypad",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-keypad/v1.0.0/asset.json",
+   "title": "Microwave keypad",
+   "description": "An adjustable microwave oven control panel for Blender, with flat buttons, a dark window for the digits and a button that opens the door.",
+   "type": "model",
+   "tags": [
+    "appliance",
+    "buttons",
+    "electronics",
+    "keypad",
+    "kitchen",
+    "microwave",
+    "modern",
+    "panel"
+   ],
+   "presets": [
+    {
+     "id": "microwave-keypad",
+     "name": "Microwave keypad",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave keypad"
+     },
+     "settings": {},
+     "open": true
+    },
+    {
+     "id": "large-microwave-keypad",
+     "name": "Large microwave keypad",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave keypad"
+     },
+     "settings": {
+      "Width": 0.13,
+      "Height": 0.3
+     },
+     "open": true
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave keypad"
+     },
+     "setting": "Button pushed",
+     "kind": "slide"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-keypad/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Microwave keypad",
+     "file": "Microwave keypad.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Microwave keypad",
+     "file": "Microwave keypad.blend"
+    }
+   ]
+  },
+  "microwave-turntable": {
+   "source": "github:StoryUniverseStudio/microwave-turntable",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-turntable/v1.0.0/asset.json",
+   "title": "Microwave turntable",
+   "description": "An adjustable microwave oven turntable for Blender: a glass plate, and the ring on wheels under it.",
+   "type": "model",
+   "tags": [
+    "appliance",
+    "glass",
+    "kitchen",
+    "microwave",
+    "modern",
+    "plate",
+    "turntable",
+    "wheels"
+   ],
+   "presets": [
+    {
+     "id": "glass-plate",
+     "name": "Glass plate",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave turntable"
+     },
+     "settings": {}
+    },
+    {
+     "id": "plate-ring",
+     "name": "Plate ring",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave turntable"
+     },
+     "settings": {
+      "Part": "Ring"
+     }
+    },
+    {
+     "id": "large-glass-plate",
+     "name": "Large glass plate",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave turntable"
+     },
+     "settings": {
+      "Diameter": 0.315
+     }
+    },
+    {
+     "id": "large-plate-ring",
+     "name": "Large plate ring",
+     "offer": {
+      "kind": "node_group",
+      "name": "Microwave turntable"
+     },
+     "settings": {
+      "Part": "Ring",
+      "Diameter": 0.315
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/microwave-turntable/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Microwave turntable",
+     "file": "Microwave turntable.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Microwave turntable",
+     "file": "Microwave turntable.blend"
+    }
+   ]
+  },
   "mini-blind": {
    "source": "github:StoryUniverseStudio/mini-blind",
    "version": "1.1.0",
@@ -9907,6 +10272,44 @@
      "kind": "object",
      "name": "Pencil",
      "file": "Pencil.blend"
+    }
+   ]
+  },
+  "perforated-metal": {
+   "source": "github:StoryUniverseStudio/perforated-metal",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/perforated-metal/v1.0.0/asset.json",
+   "title": "Perforated metal",
+   "description": "Thin metal sheet full of small round holes that you can see through, for Blender and Cycles.",
+   "type": "material",
+   "tags": [
+    "appliance",
+    "grille",
+    "holes",
+    "kitchen",
+    "mesh",
+    "metal",
+    "microwave",
+    "perforated",
+    "procedural",
+    "screen"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/perforated-metal/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Black perforated metal",
+     "file": "Perforated metal.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Steel perforated metal",
+     "file": "Perforated metal.blend"
+    },
+    {
+     "kind": "material",
+     "name": "White perforated metal",
+     "file": "Perforated metal.blend"
     }
    ]
   },
