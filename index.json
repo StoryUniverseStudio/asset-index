@@ -86,6 +86,40 @@
     }
    ]
   },
+  "aluminium": {
+   "source": "github:StoryUniverseStudio/aluminium",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/aluminium/v1.0.0/asset.json",
+   "title": "Aluminium",
+   "description": "Bare aluminium for Blender and Cycles: bright, brushed and dull.",
+   "type": "material",
+   "tags": [
+    "aluminium",
+    "brushed",
+    "can",
+    "foil",
+    "metal",
+    "modern"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/aluminium/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Bright aluminium",
+     "file": "Aluminium.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Brushed aluminium",
+     "file": "Aluminium.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Dull aluminium",
+     "file": "Aluminium.blend"
+    }
+   ]
+  },
   "ash": {
    "source": "github:StoryUniverseStudio/ash",
    "version": "1.0.2",
@@ -396,6 +430,126 @@
      "kind": "object",
      "name": "Axe head",
      "file": "Axe head.blend"
+    }
+   ]
+  },
+  "backpack": {
+   "source": "github:StoryUniverseStudio/backpack",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.0.0/asset.json",
+   "title": "Backpack",
+   "description": "An adjustable school backpack for Blender, with padded straps, zips and a front pocket.",
+   "type": "assembly",
+   "tags": [
+    "2000s",
+    "bag",
+    "dorm",
+    "fabric",
+    "modern",
+    "school",
+    "student",
+    "travel"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Backpack",
+     "file": "Backpack.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "backpack/Backpack.json",
+     "name": "Backpack",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack/v1.0.0/Backpack.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/backpack/releases/download/v1.0.0/Backpack.files.json",
+      "sha256": "4176c41ac8a7e5c53cd1457ece0baba45b9e4b62124f1a48802b682f625ac7ee",
+      "size": 32666
+     },
+     "ready_made": [
+      "Backpack",
+      "Backpack black plain",
+      "Backpack red",
+      "Backpack small green"
+     ]
+    }
+   ]
+  },
+  "backpack-body": {
+   "source": "github:StoryUniverseStudio/backpack-body",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.0.0/asset.json",
+   "title": "Backpack body",
+   "description": "The body, front pocket and zips of an adjustable school backpack for Blender.",
+   "type": "model",
+   "tags": [
+    "backpack",
+    "bag",
+    "fabric",
+    "modern",
+    "pocket",
+    "school",
+    "zip"
+   ],
+   "presets": [
+    {
+     "id": "backpack-main",
+     "name": "Backpack main",
+     "offer": {
+      "kind": "node_group",
+      "name": "Backpack body"
+     },
+     "settings": {
+      "Part": "Main"
+     }
+    },
+    {
+     "id": "backpack-pocket",
+     "name": "Backpack pocket",
+     "offer": {
+      "kind": "node_group",
+      "name": "Backpack body"
+     },
+     "settings": {
+      "Part": "Pocket"
+     }
+    },
+    {
+     "id": "backpack-main-zip",
+     "name": "Backpack main zip",
+     "offer": {
+      "kind": "node_group",
+      "name": "Backpack body"
+     },
+     "settings": {
+      "Part": "Main zip"
+     }
+    },
+    {
+     "id": "backpack-pocket-zip",
+     "name": "Backpack pocket zip",
+     "offer": {
+      "kind": "node_group",
+      "name": "Backpack body"
+     },
+     "settings": {
+      "Part": "Pocket zip"
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/backpack-body/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Backpack body",
+     "file": "Backpack body.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Backpack body",
+     "file": "Backpack body.blend"
     }
    ]
   },
@@ -1654,6 +1808,66 @@
     }
    ]
   },
+  "can-print": {
+   "source": "github:StoryUniverseStudio/can-print",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/can-print/v1.0.0/asset.json",
+   "title": "Can print",
+   "description": "Made-up drink can designs for Blender and Cycles, printed over bare metal.",
+   "type": "material",
+   "tags": [
+    "beverage",
+    "can",
+    "drink",
+    "label",
+    "modern",
+    "print",
+    "soda"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/can-print/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Cola can print",
+     "file": "Can print.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Dark can lettering",
+     "file": "Can print.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Diet cola can print",
+     "file": "Can print.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Grape can print",
+     "file": "Can print.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Lemon-lime can print",
+     "file": "Can print.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Orange can print",
+     "file": "Can print.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Root beer can print",
+     "file": "Can print.blend"
+    },
+    {
+     "kind": "material",
+     "name": "White can lettering",
+     "file": "Can print.blend"
+    }
+   ]
+  },
   "candle": {
    "source": "github:StoryUniverseStudio/candle",
    "version": "1.1.0",
@@ -1911,6 +2125,49 @@
      "kind": "material",
      "name": "Cast iron",
      "file": "Cast iron.blend"
+    }
+   ]
+  },
+  "cd-case": {
+   "source": "github:StoryUniverseStudio/cd-case",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.0/asset.json",
+   "title": "CD case",
+   "description": "An adjustable CD in its jewel case for Blender, with a hinged lid, a booklet and four covers.",
+   "type": "assembly",
+   "tags": [
+    "2000s",
+    "album",
+    "cd",
+    "disc",
+    "dorm",
+    "modern",
+    "music"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "CD case",
+     "file": "CD case.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "cd-case/CD case.json",
+     "name": "CD case",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.0/CD%20case.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/cd-case/releases/download/v1.0.0/CD.case.files.json",
+      "sha256": "44baa0c2230d3c2ec7350997104828580d091440a0141de622ae9bffb8ffa286",
+      "size": 24667
+     },
+     "ready_made": [
+      "CD case",
+      "CD case open",
+      "CD case hills",
+      "CD case blocks worn"
+     ]
     }
    ]
   },
@@ -2201,6 +2458,40 @@
     }
    ]
   },
+  "clear-plastic": {
+   "source": "github:StoryUniverseStudio/clear-plastic",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clear-plastic/v1.0.0/asset.json",
+   "title": "Clear plastic",
+   "description": "Clear hard plastic for Blender and Cycles, new, scratched and smoky.",
+   "type": "material",
+   "tags": [
+    "acrylic",
+    "clear",
+    "modern",
+    "plastic",
+    "polystyrene",
+    "transparent"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clear-plastic/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Clear plastic",
+     "file": "Clear plastic.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Scratched clear plastic",
+     "file": "Clear plastic.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Smoky clear plastic",
+     "file": "Clear plastic.blend"
+    }
+   ]
+  },
   "cloth-bag": {
    "source": "github:StoryUniverseStudio/cloth-bag",
    "version": "1.0.0",
@@ -2371,12 +2662,14 @@
   },
   "coated-fabric": {
    "source": "github:StoryUniverseStudio/coated-fabric",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/coated-fabric/v1.0.1/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/coated-fabric/v1.1.0/asset.json",
    "title": "Coated fabric",
-   "description": "Wipe-clean coated nylon and vinyl for Blender and Cycles, as used on mattresses, mats and seats.",
+   "description": "Coated nylon and vinyl for Blender and Cycles, as used on mattresses, mats, seats and backpacks.",
    "type": "material",
    "tags": [
+    "backpack",
+    "bag",
     "fabric",
     "furniture",
     "mattress",
@@ -2384,8 +2677,13 @@
     "nylon",
     "vinyl"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/coated-fabric/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/coated-fabric/v1.1.0/images/thumbnail.jpg",
    "offers": [
+    {
+     "kind": "material",
+     "name": "Black pack cloth",
+     "file": "Coated fabric.blend"
+    },
     {
      "kind": "material",
      "name": "Black vinyl",
@@ -2413,12 +2711,32 @@
     },
     {
      "kind": "material",
+     "name": "Green pack cloth",
+     "file": "Coated fabric.blend"
+    },
+    {
+     "kind": "material",
      "name": "Grey coated nylon",
      "file": "Coated fabric.blend"
     },
     {
      "kind": "material",
+     "name": "Grey pack cloth",
+     "file": "Coated fabric.blend"
+    },
+    {
+     "kind": "material",
      "name": "Navy coated nylon",
+     "file": "Coated fabric.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Navy pack cloth",
+     "file": "Coated fabric.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Red pack cloth",
      "file": "Coated fabric.blend"
     }
    ]
@@ -2673,6 +2991,59 @@
      "kind": "object",
      "name": "Spanish dollar",
      "file": "Coin.blend"
+    }
+   ]
+  },
+  "compact-disc": {
+   "source": "github:StoryUniverseStudio/compact-disc",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/compact-disc/v1.0.0/asset.json",
+   "title": "Compact disc",
+   "description": "An adjustable compact disc for Blender, with a clear hub and a data side that splits light into colours.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "cd",
+    "computer",
+    "disc",
+    "dvd",
+    "modern",
+    "music"
+   ],
+   "presets": [
+    {
+     "id": "compact-disc-120",
+     "name": "Compact disc 120",
+     "offer": {
+      "kind": "node_group",
+      "name": "Compact disc"
+     },
+     "settings": {}
+    },
+    {
+     "id": "compact-disc-80",
+     "name": "Compact disc 80",
+     "offer": {
+      "kind": "node_group",
+      "name": "Compact disc"
+     },
+     "settings": {
+      "Diameter": 0.08,
+      "Seed": 2
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/compact-disc/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Compact disc",
+     "file": "Compact disc.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Compact disc",
+     "file": "Compact disc.blend"
     }
    ]
   },
@@ -3603,6 +3974,56 @@
     }
    ]
   },
+  "disc-surface": {
+   "source": "github:StoryUniverseStudio/disc-surface",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/disc-surface/v1.0.0/asset.json",
+   "title": "Disc surface",
+   "description": "The shiny data side and the label side of CDs and DVDs, for Blender and Cycles.",
+   "type": "material",
+   "tags": [
+    "2000s",
+    "cd",
+    "diffraction",
+    "disc",
+    "dvd",
+    "modern",
+    "rainbow"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/disc-surface/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Blue recordable disc",
+     "file": "Disc surface.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Pressed disc",
+     "file": "Disc surface.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Recordable disc",
+     "file": "Disc surface.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Scratched disc",
+     "file": "Disc surface.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Silver disc label",
+     "file": "Disc surface.blend"
+    },
+    {
+     "kind": "material",
+     "name": "White disc label",
+     "file": "Disc surface.blend"
+    }
+   ]
+  },
   "door-frame": {
    "source": "github:StoryUniverseStudio/door-frame",
    "version": "1.1.0",
@@ -3998,8 +4419,8 @@
   },
   "dorm-room": {
    "source": "github:StoryUniverseStudio/dorm-room",
-   "version": "2.6.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.6.0/asset.json",
+   "version": "2.7.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.7.0/asset.json",
    "title": "Dorm room",
    "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
    "type": "assembly",
@@ -4013,7 +4434,7 @@
     "room",
     "school"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.6.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.7.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4025,11 +4446,11 @@
     {
      "path": "dorm-room/Dorm room.json",
      "name": "Dorm room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.6.0/Dorm%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.7.0/Dorm%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.6.0/Dorm.room.files.json",
-      "sha256": "5e5094519a64110d31c583cb0854e9dc947525e307dec25e2c98a0514f714264",
-      "size": 161049
+      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.7.0/Dorm.room.files.json",
+      "sha256": "f109f0449541926bf798af36e97d66d56825715a7ecd7bcaf061851a9e705e4f",
+      "size": 195460
      },
      "ready_made": [
       "Dorm room",
@@ -4279,6 +4700,95 @@
      "kind": "object",
      "name": "Drawer slide",
      "file": "Drawer slide.blend"
+    }
+   ]
+  },
+  "drink-can": {
+   "source": "github:StoryUniverseStudio/drink-can",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/drink-can/v1.0.0/asset.json",
+   "title": "Drink can",
+   "description": "An adjustable aluminium drink can for Blender, open or closed, with your own words on it.",
+   "type": "model",
+   "tags": [
+    "aluminium",
+    "beverage",
+    "can",
+    "dorm",
+    "drink",
+    "kitchen",
+    "metal",
+    "modern",
+    "soda"
+   ],
+   "presets": [
+    {
+     "id": "drink-can-355",
+     "name": "Drink can 355",
+     "offer": {
+      "kind": "node_group",
+      "name": "Drink can"
+     },
+     "settings": {},
+     "open": true
+    },
+    {
+     "id": "drink-can-355-open",
+     "name": "Drink can 355 open",
+     "offer": {
+      "kind": "node_group",
+      "name": "Drink can"
+     },
+     "settings": {
+      "Open": true,
+      "Tab lift": 0.12,
+      "Seed": 2
+     },
+     "open": true
+    },
+    {
+     "id": "drink-can-355-crushed",
+     "name": "Drink can 355 crushed",
+     "offer": {
+      "kind": "node_group",
+      "name": "Drink can"
+     },
+     "settings": {
+      "Open": true,
+      "Tab lift": 0.12,
+      "Dents": 1.0,
+      "Seed": 3
+     },
+     "open": true
+    },
+    {
+     "id": "drink-can-250-slim",
+     "name": "Drink can 250 slim",
+     "offer": {
+      "kind": "node_group",
+      "name": "Drink can"
+     },
+     "settings": {
+      "Diameter": 0.053,
+      "Height": 0.134,
+      "Lid diameter": 0.0495,
+      "Small words": "8.4 FL OZ (250 mL)",
+      "Seed": 4
+     },
+     "open": true
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/drink-can/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Drink can",
+     "file": "Drink can.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Drink can",
+     "file": "Drink can.blend"
     }
    ]
   },
@@ -6218,6 +6728,71 @@
      "ready_made": [
       "Inkwell"
      ]
+    }
+   ]
+  },
+  "jewel-case": {
+   "source": "github:StoryUniverseStudio/jewel-case",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/jewel-case/v1.0.0/asset.json",
+   "title": "Jewel case",
+   "description": "The three parts of an adjustable CD jewel case for Blender: the base, the disc tray and the lid.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "box",
+    "case",
+    "cd",
+    "modern",
+    "music",
+    "plastic"
+   ],
+   "presets": [
+    {
+     "id": "jewel-case-base",
+     "name": "Jewel case base",
+     "offer": {
+      "kind": "node_group",
+      "name": "Jewel case"
+     },
+     "settings": {}
+    },
+    {
+     "id": "jewel-case-tray",
+     "name": "Jewel case tray",
+     "offer": {
+      "kind": "node_group",
+      "name": "Jewel case"
+     },
+     "settings": {
+      "Part": "Tray",
+      "Seed": 2
+     }
+    },
+    {
+     "id": "jewel-case-lid",
+     "name": "Jewel case lid",
+     "offer": {
+      "kind": "node_group",
+      "name": "Jewel case"
+     },
+     "settings": {
+      "Part": "Lid",
+      "Seed": 4
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/jewel-case/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Jewel case",
+     "file": "Jewel case.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Jewel case",
+     "file": "Jewel case.blend"
     }
    ]
   },
@@ -10191,6 +10766,61 @@
     }
    ]
   },
+  "nylon-webbing": {
+   "source": "github:StoryUniverseStudio/nylon-webbing",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/nylon-webbing/v1.0.0/asset.json",
+   "title": "Nylon webbing",
+   "description": "Woven nylon webbing and zip tape for Blender and Cycles.",
+   "type": "material",
+   "tags": [
+    "bag",
+    "fabric",
+    "modern",
+    "nylon",
+    "strap",
+    "tape",
+    "webbing"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/nylon-webbing/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Black webbing",
+     "file": "Nylon webbing.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Black zip tape",
+     "file": "Nylon webbing.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Green webbing",
+     "file": "Nylon webbing.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Grey webbing",
+     "file": "Nylon webbing.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Grey zip tape",
+     "file": "Nylon webbing.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Navy webbing",
+     "file": "Nylon webbing.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Red webbing",
+     "file": "Nylon webbing.blend"
+    }
+   ]
+  },
   "oilskin-roll": {
    "source": "github:StoryUniverseStudio/oilskin-roll",
    "version": "1.1.0",
@@ -10245,6 +10875,62 @@
      "kind": "object",
      "name": "Oilskin roll",
      "file": "Oilskin roll.blend"
+    }
+   ]
+  },
+  "padded-strap": {
+   "source": "github:StoryUniverseStudio/padded-strap",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/padded-strap/v1.0.0/asset.json",
+   "title": "Padded strap",
+   "description": "An adjustable padded strap for Blender, with bound and stitched edges, that can follow a curve.",
+   "type": "model",
+   "tags": [
+    "backpack",
+    "bag",
+    "fabric",
+    "modern",
+    "padding",
+    "strap",
+    "webbing"
+   ],
+   "presets": [
+    {
+     "id": "padded-strap-400",
+     "name": "Padded strap 400",
+     "offer": {
+      "kind": "node_group",
+      "name": "Padded strap"
+     },
+     "settings": {}
+    },
+    {
+     "id": "padded-strap-900-straight",
+     "name": "Padded strap 900 straight",
+     "offer": {
+      "kind": "node_group",
+      "name": "Padded strap"
+     },
+     "settings": {
+      "Length": 0.9,
+      "Width": 0.05,
+      "End width": 0.05,
+      "Sway": 0.0,
+      "Seed": 2
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/padded-strap/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Padded strap",
+     "file": "Padded strap.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Padded strap",
+     "file": "Padded strap.blend"
     }
    ]
   },
@@ -10912,10 +11598,10 @@
   },
   "poster-art": {
    "source": "github:StoryUniverseStudio/poster-art",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/poster-art/v1.0.1/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/poster-art/v1.1.0/asset.json",
    "title": "Poster art",
-   "description": "Four abstract printed pictures for Blender and Cycles, drawn from sums with no image files.",
+   "description": "Abstract printed pictures for Blender and Cycles, as posters and as square covers, drawn from sums with no image files.",
    "type": "material",
    "tags": [
     "abstract",
@@ -10925,11 +11611,21 @@
     "picture",
     "poster"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/poster-art/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/poster-art/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
+     "name": "Blocks cover",
+     "file": "Poster art.blend"
+    },
+    {
+     "kind": "material",
      "name": "Blocks poster",
+     "file": "Poster art.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Hills cover",
      "file": "Poster art.blend"
     },
     {
@@ -10939,7 +11635,17 @@
     },
     {
      "kind": "material",
+     "name": "Rings cover",
+     "file": "Poster art.blend"
+    },
+    {
+     "kind": "material",
      "name": "Rings poster",
+     "file": "Poster art.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Sunset cover",
      "file": "Poster art.blend"
     },
     {
@@ -11473,6 +12179,202 @@
      "kind": "object",
      "name": "Rope",
      "file": "Rope.blend"
+    }
+   ]
+  },
+  "rug": {
+   "source": "github:StoryUniverseStudio/rug",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.0.0/asset.json",
+   "title": "Rug",
+   "description": "An adjustable pile rug for Blender, from a small mat to a shaggy rug, with five patterns and six colours.",
+   "type": "assembly",
+   "tags": [
+    "bedroom",
+    "carpet",
+    "dorm",
+    "floor",
+    "home",
+    "interior",
+    "mat",
+    "modern"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Rug",
+     "file": "Rug.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "rug/Rug.json",
+     "name": "Rug",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/rug/v1.0.0/Rug.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/rug/releases/download/v1.0.0/Rug.files.json",
+      "sha256": "db8ffd1d1f7bc23df0e6745c40ae2f270e6df092a47d7ee8d7d48756aefb3c7d",
+      "size": 21575
+     },
+     "ready_made": [
+      "Rug",
+      "Rug round diamonds",
+      "Rug shaggy",
+      "Rug mat stripes"
+     ]
+    }
+   ]
+  },
+  "rug-base": {
+   "source": "github:StoryUniverseStudio/rug-base",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-base/v1.0.0/asset.json",
+   "title": "Rug base",
+   "description": "The woven ground, backing and bound edge of an adjustable rug for Blender.",
+   "type": "model",
+   "tags": [
+    "bedroom",
+    "carpet",
+    "fabric",
+    "floor",
+    "home",
+    "mat",
+    "modern",
+    "rug"
+   ],
+   "presets": [
+    {
+     "id": "rug-base-1830",
+     "name": "Rug base 1830",
+     "offer": {
+      "kind": "node_group",
+      "name": "Rug base"
+     },
+     "settings": {}
+    },
+    {
+     "id": "rug-base-900",
+     "name": "Rug base 900",
+     "offer": {
+      "kind": "node_group",
+      "name": "Rug base"
+     },
+     "settings": {
+      "Pattern": "Stripes",
+      "Length": 0.9,
+      "Width": 0.6,
+      "Border": 0.07,
+      "Seed": 2
+     }
+    },
+    {
+     "id": "rug-base-round-1200",
+     "name": "Rug base round 1200",
+     "offer": {
+      "kind": "node_group",
+      "name": "Rug base"
+     },
+     "settings": {
+      "Pattern": "Diamonds",
+      "Length": 1.2,
+      "Width": 1.2,
+      "Round": true,
+      "Seed": 3
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-base/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Rug base",
+     "file": "Rug base.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Rug base",
+     "file": "Rug base.blend"
+    }
+   ]
+  },
+  "rug-pile": {
+   "source": "github:StoryUniverseStudio/rug-pile",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-pile/v1.0.0/asset.json",
+   "title": "Rug pile",
+   "description": "Real strands of yarn, in tufts, that grow on a rug in Blender.",
+   "type": "model",
+   "tags": [
+    "carpet",
+    "curves",
+    "floor",
+    "hair",
+    "pile",
+    "rug",
+    "strands",
+    "yarn"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-pile/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Rug pile",
+     "file": "Rug pile.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Rug pile",
+     "file": "Rug pile.blend"
+    }
+   ]
+  },
+  "rug-yarn": {
+   "source": "github:StoryUniverseStudio/rug-yarn",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-yarn/v1.0.0/asset.json",
+   "title": "Rug yarn",
+   "description": "Three-colour rug yarn for Blender and Cycles.",
+   "type": "material",
+   "tags": [
+    "carpet",
+    "fabric",
+    "pile",
+    "rug",
+    "wool",
+    "yarn"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/rug-yarn/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Bright rug yarn",
+     "file": "Rug yarn.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Green rug yarn",
+     "file": "Rug yarn.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Grey rug yarn",
+     "file": "Rug yarn.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Natural rug yarn",
+     "file": "Rug yarn.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Navy rug yarn",
+     "file": "Rug yarn.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Red rug yarn",
+     "file": "Rug yarn.blend"
     }
    ]
   },
@@ -12850,6 +13752,61 @@
      "kind": "material",
      "name": "Grey stoneware",
      "file": "Stoneware.blend"
+    }
+   ]
+  },
+  "strap-adjuster": {
+   "source": "github:StoryUniverseStudio/strap-adjuster",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/strap-adjuster/v1.0.0/asset.json",
+   "title": "Strap adjuster",
+   "description": "An adjustable plastic slide buckle for webbing straps, for Blender.",
+   "type": "model",
+   "tags": [
+    "backpack",
+    "bag",
+    "buckle",
+    "fastener",
+    "modern",
+    "plastic",
+    "strap",
+    "webbing"
+   ],
+   "presets": [
+    {
+     "id": "strap-adjuster-25",
+     "name": "Strap adjuster 25",
+     "offer": {
+      "kind": "node_group",
+      "name": "Strap adjuster"
+     },
+     "settings": {}
+    },
+    {
+     "id": "strap-adjuster-38",
+     "name": "Strap adjuster 38",
+     "offer": {
+      "kind": "node_group",
+      "name": "Strap adjuster"
+     },
+     "settings": {
+      "Strap width": 0.038,
+      "Length": 0.038,
+      "Seed": 2
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/strap-adjuster/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Strap adjuster",
+     "file": "Strap adjuster.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Strap adjuster",
+     "file": "Strap adjuster.blend"
     }
    ]
   },
@@ -15389,6 +16346,63 @@
      "kind": "material",
      "name": "Zinc-plated steel",
      "file": "Zinc-plated steel.blend"
+    }
+   ]
+  },
+  "zipper": {
+   "source": "github:StoryUniverseStudio/zipper",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.0.0/asset.json",
+   "title": "Zipper",
+   "description": "An adjustable coil zipper for Blender, with working sliders, that can follow a curve.",
+   "type": "model",
+   "tags": [
+    "bag",
+    "clothing",
+    "coil",
+    "fastener",
+    "modern",
+    "sewing",
+    "zip"
+   ],
+   "presets": [
+    {
+     "id": "zipper-200",
+     "name": "Zipper 200",
+     "offer": {
+      "kind": "node_group",
+      "name": "Zipper"
+     },
+     "settings": {
+      "Sliders": 1
+     }
+    },
+    {
+     "id": "zipper-500-two-sliders",
+     "name": "Zipper 500 two sliders",
+     "offer": {
+      "kind": "node_group",
+      "name": "Zipper"
+     },
+     "settings": {
+      "Length": 0.5,
+      "Slider 1": 0.45,
+      "Slider 2": 0.55,
+      "Seed": 2
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/zipper/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Zipper",
+     "file": "Zipper.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Zipper",
+     "file": "Zipper.blend"
     }
    ]
   }
