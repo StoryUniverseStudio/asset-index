@@ -5529,6 +5529,31 @@
     }
    ]
   },
+  "foot-detail": {
+   "source": "github:StoryUniverseStudio/foot-detail",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/foot-detail/v1.0.0/asset.json",
+   "title": "Foot detail",
+   "description": "A Blender effect that adds nails, folds, tendons and veins to human feet as real shape.",
+   "type": "effect",
+   "tags": [
+    "character",
+    "foot",
+    "human",
+    "nail",
+    "skin",
+    "toe",
+    "vein"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/foot-detail/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Foot detail",
+     "file": "Foot detail.blend"
+    }
+   ]
+  },
   "forged-iron": {
    "source": "github:StoryUniverseStudio/forged-iron",
    "version": "1.1.4",
@@ -5986,6 +6011,32 @@
     }
    ]
   },
+  "hand-detail": {
+   "source": "github:StoryUniverseStudio/hand-detail",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/hand-detail/v1.0.0/asset.json",
+   "title": "Hand detail",
+   "description": "A Blender effect that adds nails, knuckle folds, palm lines, tendons and veins to human hands as real shape.",
+   "type": "effect",
+   "tags": [
+    "character",
+    "finger",
+    "hand",
+    "human",
+    "nail",
+    "palm",
+    "skin",
+    "vein"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/hand-detail/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Hand detail",
+     "file": "Hand detail.blend"
+    }
+   ]
+  },
   "hardback-book": {
    "source": "github:StoryUniverseStudio/hardback-book",
    "version": "1.1.1",
@@ -6220,8 +6271,8 @@
   },
   "human-body": {
    "source": "github:StoryUniverseStudio/human-body",
-   "version": "1.6.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.1/asset.json",
+   "version": "1.6.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.2/asset.json",
    "title": "Human body",
    "description": "An adjustable body for Blender, from birth to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.",
    "type": "model",
@@ -6547,7 +6598,7 @@
      "file": "specification/hm08-fit-1.json"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -6656,10 +6707,56 @@
     }
    ]
   },
+  "human-figure": {
+   "source": "github:StoryUniverseStudio/human-figure",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.0.0/asset.json",
+   "title": "Human figure",
+   "description": "An adjustable, poseable person for Blender, from birth to 100. Age, height, build, ancestry, face, expression and pose can all be changed.",
+   "type": "assembly",
+   "tags": [
+    "adult",
+    "animation",
+    "baby",
+    "body",
+    "character",
+    "child",
+    "hand",
+    "human",
+    "person",
+    "pose",
+    "rig",
+    "skeleton"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Human figure",
+     "file": "Human figure.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "human-figure/Human figure.json",
+     "name": "Human figure",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.0.0/Human%20figure.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.0.0/Human.figure.files.json",
+      "sha256": "8513216f463c07b5499605ea4079222d02c5242e7ce2530266e415911a562fcd",
+      "size": 30610
+     },
+     "ready_made": [
+      "Human figure standing",
+      "Human figure sitting"
+     ]
+    }
+   ]
+  },
   "human-head": {
    "source": "github:StoryUniverseStudio/human-head",
-   "version": "1.8.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.1/asset.json",
+   "version": "1.8.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.2/asset.json",
    "title": "Human head",
    "description": "An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
    "type": "assembly",
@@ -6676,7 +6773,7 @@
     "person",
     "portrait"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -6688,15 +6785,77 @@
     {
      "path": "human-head/Human head.json",
      "name": "Human head",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.1/Human%20head.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.2/Human%20head.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.8.1/Human.head.files.json",
-      "sha256": "d3a8e8e2e31320673c8f28694e21e9603a95e34f3e9bcb70ef435e07ad668b75",
-      "size": 15148
+      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.8.2/Human.head.files.json",
+      "sha256": "2b4a2a9db0b0cff6accfd5693d66974a04e2f86f685b91b78d7d4ba6ebfc6fba",
+      "size": 15152
      },
      "ready_made": [
       "Human head"
      ]
+    }
+   ]
+  },
+  "human-rig": {
+   "source": "github:StoryUniverseStudio/human-rig",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-rig/v1.0.0/asset.json",
+   "title": "Human rig",
+   "description": "A skeleton for the Human body, with fingers, toes and joints that follow any age, height and build.",
+   "type": "model",
+   "tags": [
+    "animation",
+    "armature",
+    "bone",
+    "character",
+    "hand",
+    "human",
+    "pose",
+    "rig",
+    "skeleton"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-rig/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Body joints",
+     "file": "Human rig.blend"
+    },
+    {
+     "kind": "node_group",
+     "name": "Body motion",
+     "file": "Human rig.blend"
+    },
+    {
+     "kind": "node_group",
+     "name": "Body shape",
+     "file": "Human rig.blend"
+    },
+    {
+     "kind": "node_group",
+     "name": "Follow the body",
+     "file": "Human rig.blend"
+    },
+    {
+     "kind": "node_group",
+     "name": "Same shape",
+     "file": "Human rig.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Human rig",
+     "file": "Human rig.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Human rig joints",
+     "file": "Human rig.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Human rig motion",
+     "file": "Human rig.blend"
     }
    ]
   },
@@ -7958,8 +8117,8 @@
   },
   "loose-hair": {
    "source": "github:StoryUniverseStudio/loose-hair",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.1.0/asset.json",
+   "version": "1.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.2.0/asset.json",
    "title": "Loose hair",
    "description": "Loose hair for Blender, strand by strand, from a tight afro to long and straight. It rests on the head and shoulders, and fits any head shape.",
    "type": "model",
@@ -7979,7 +8138,7 @@
     "ringlets",
     "waves"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -10800,6 +10959,29 @@
     }
    ]
   },
+  "nail": {
+   "source": "github:StoryUniverseStudio/nail",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/nail/v1.0.0/asset.json",
+   "title": "Nail",
+   "description": "A fingernail and toenail material for Blender and Cycles.",
+   "type": "material",
+   "tags": [
+    "character",
+    "finger",
+    "human",
+    "nail",
+    "toe"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/nail/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Nail",
+     "file": "Nail.blend"
+    }
+   ]
+  },
   "nylon-webbing": {
    "source": "github:StoryUniverseStudio/nylon-webbing",
    "version": "1.0.0",
@@ -13054,8 +13236,8 @@
   },
   "skin": {
    "source": "github:StoryUniverseStudio/skin",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/skin/v1.0.1/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/skin/v1.1.0/asset.json",
    "title": "Skin",
    "description": "Human skin for Blender and Cycles in any tone, with pores, fine lines and blemishes.",
    "type": "material",
@@ -13066,7 +13248,7 @@
     "pore",
     "skin"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/skin/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/skin/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -14203,8 +14385,8 @@
   },
   "tied-hair": {
    "source": "github:StoryUniverseStudio/tied-hair",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tied-hair/v1.0.0/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tied-hair/v1.1.0/asset.json",
    "title": "Tied hair",
    "description": "Tied-back hair for Blender, strand by strand: a ponytail, a braid or a bun, one or two of them, at any height. It fits any head shape.",
    "type": "model",
@@ -14221,7 +14403,7 @@
     "ponytail",
     "topknot"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tied-hair/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tied-hair/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
