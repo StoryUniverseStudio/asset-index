@@ -6114,8 +6114,8 @@
   },
   "human-head": {
    "source": "github:StoryUniverseStudio/human-head",
-   "version": "1.7.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.7.0/asset.json",
+   "version": "1.8.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.0/asset.json",
    "title": "Human head",
    "description": "An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
    "type": "assembly",
@@ -6132,7 +6132,7 @@
     "person",
     "portrait"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.7.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -6144,11 +6144,11 @@
     {
      "path": "human-head/Human head.json",
      "name": "Human head",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.7.0/Human%20head.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.0/Human%20head.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.7.0/Human.head.files.json",
-      "sha256": "dc36f2500c86f03c5f4aed891495a298f8273b08bb7a751ac5d546fbffaa70ad",
-      "size": 14256
+      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.8.0/Human.head.files.json",
+      "sha256": "73f1c2c4c1b8f0b973a915caa927c7e65b24372096aba3e67a1840dbd1e0ab7f",
+      "size": 15148
      },
      "ready_made": [
       "Human head"
@@ -7349,14 +7349,15 @@
   },
   "loose-hair": {
    "source": "github:StoryUniverseStudio/loose-hair",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.0.0/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.1.0/asset.json",
    "title": "Loose hair",
    "description": "Loose hair for Blender, strand by strand, from a tight afro to long and straight. It rests on the head and shoulders, and fits any head shape.",
    "type": "model",
    "tags": [
     "afro",
     "bob",
+    "box-braids",
     "character",
     "coils",
     "curly",
@@ -7364,11 +7365,12 @@
     "hairstyle",
     "head",
     "human",
+    "locs",
     "long-hair",
     "ringlets",
     "waves"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -13203,6 +13205,35 @@
      "kind": "object",
      "name": "Milk teeth",
      "file": "Milk teeth.blend"
+    }
+   ]
+  },
+  "tied-hair": {
+   "source": "github:StoryUniverseStudio/tied-hair",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tied-hair/v1.0.0/asset.json",
+   "title": "Tied hair",
+   "description": "Tied-back hair for Blender, strand by strand: a ponytail, a braid or a bun, one or two of them, at any height. It fits any head shape.",
+   "type": "model",
+   "tags": [
+    "braid",
+    "bun",
+    "character",
+    "hair",
+    "hairstyle",
+    "head",
+    "human",
+    "pigtails",
+    "plait",
+    "ponytail",
+    "topknot"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tied-hair/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Tied hair",
+     "file": "Tied hair.blend"
     }
    ]
   },
