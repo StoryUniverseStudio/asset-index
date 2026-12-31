@@ -2154,8 +2154,8 @@
   },
   "cd-case": {
    "source": "github:StoryUniverseStudio/cd-case",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.1/asset.json",
+   "version": "1.0.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.2/asset.json",
    "title": "CD case",
    "description": "An adjustable CD in its jewel case for Blender, with a hinged lid, a booklet and four covers.",
    "type": "assembly",
@@ -2168,7 +2168,7 @@
     "modern",
     "music"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -2180,10 +2180,10 @@
     {
      "path": "cd-case/CD case.json",
      "name": "CD case",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.1/CD%20case.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/cd-case/v1.0.2/CD%20case.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/cd-case/releases/download/v1.0.1/CD.case.files.json",
-      "sha256": "8b19747cb5c5b678f52b9b70ec8c755b25cdfd8dae2b0df24c59960d6f30c4bd",
+      "url": "https://github.com/StoryUniverseStudio/cd-case/releases/download/v1.0.2/CD.case.files.json",
+      "sha256": "a70b01c7c339042a731e077782ae6dc7b946806a783fd37c9499c7761a0a9df1",
       "size": 24667
      },
      "ready_made": [
@@ -3153,13 +3153,14 @@
   },
   "computer-cable": {
    "source": "github:StoryUniverseStudio/computer-cable",
-   "version": "1.1.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-cable/v1.1.1/asset.json",
+   "version": "1.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-cable/v1.2.0/asset.json",
    "title": "Computer cable",
-   "description": "One adjustable computer cable for Blender, with USB, monitor and round plugs, that can follow a curve.",
+   "description": "One adjustable computer cable for Blender, with USB, monitor, round and headphone-style plugs, that can follow a curve.",
    "type": "model",
    "tags": [
     "2000s",
+    "audio",
     "cable",
     "computer",
     "electronics",
@@ -3207,9 +3208,38 @@
       "End": "Round",
       "Length": 1.5
      }
+    },
+    {
+     "id": "printer-cable-1500",
+     "name": "Printer cable 1500",
+     "offer": {
+      "kind": "node_group",
+      "name": "Computer cable"
+     },
+     "settings": {
+      "Seed": 4,
+      "Start": "USB",
+      "End": "USB square",
+      "Length": 1.5
+     }
+    },
+    {
+     "id": "audio-lead-1500",
+     "name": "Audio lead 1500",
+     "offer": {
+      "kind": "node_group",
+      "name": "Computer cable"
+     },
+     "settings": {
+      "Seed": 5,
+      "Start": "Audio",
+      "End": "Audio",
+      "Length": 1.5,
+      "Thickness": 0.0028
+     }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-cable/v1.1.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/computer-cable/v1.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -3938,6 +3968,48 @@
     }
    ]
   },
+  "desktop-speakers": {
+   "source": "github:StoryUniverseStudio/desktop-speakers",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/desktop-speakers/v1.0.0/asset.json",
+   "title": "Desktop speakers",
+   "description": "An adjustable pair of small computer speakers for Blender, with removable grilles, moving cones and knobs that turn.",
+   "type": "assembly",
+   "tags": [
+    "2000s",
+    "audio",
+    "computer",
+    "desk",
+    "electronics",
+    "music",
+    "speaker"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/desktop-speakers/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Desktop speakers",
+     "file": "Desktop speakers.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "desktop-speakers/Desktop speakers.json",
+     "name": "Desktop speakers",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/desktop-speakers/v1.0.0/Desktop%20speakers.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/desktop-speakers/releases/download/v1.0.0/Desktop.speakers.files.json",
+      "sha256": "ff9169ea05bbd6f4fbce45b658aa5f7c6d4583f02851dd1c154fdbb878e843ea",
+      "size": 26126
+     },
+     "ready_made": [
+      "Desktop speakers",
+      "Desktop speakers silver",
+      "Desktop speakers without grilles"
+     ]
+    }
+   ]
+  },
   "digit-display": {
    "source": "github:StoryUniverseStudio/digit-display",
    "version": "1.0.0",
@@ -4453,8 +4525,8 @@
   },
   "dorm-room": {
    "source": "github:StoryUniverseStudio/dorm-room",
-   "version": "2.9.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.2/asset.json",
+   "version": "2.10.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.0/asset.json",
    "title": "Dorm room",
    "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
    "type": "assembly",
@@ -4468,7 +4540,7 @@
     "room",
     "school"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4480,11 +4552,11 @@
     {
      "path": "dorm-room/Dorm room.json",
      "name": "Dorm room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.9.2/Dorm%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.0/Dorm%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.9.2/Dorm.room.files.json",
-      "sha256": "730f98d9fc0f6d073a7a0e3b5caa0d6c6cbcc678f0a997e402f456ceed6a8c0b",
-      "size": 195460
+      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.10.0/Dorm.room.files.json",
+      "sha256": "2e5e4b630dbb23b55aea21b64836a94cb555de8aac957739f6b946ea669205a4",
+      "size": 228519
      },
      "ready_made": [
       "Dorm room",
@@ -5526,6 +5598,55 @@
      "kind": "object",
      "name": "Flush door",
      "file": "Flush door.blend"
+    }
+   ]
+  },
+  "foam-rubber": {
+   "source": "github:StoryUniverseStudio/foam-rubber",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/foam-rubber/v1.0.0/asset.json",
+   "title": "Foam rubber",
+   "description": "Dense foam rubber for Blender and Cycles, bare or faced with thin cloth, for mouse mats, pads and soft parts.",
+   "type": "material",
+   "tags": [
+    "cloth",
+    "foam",
+    "modern",
+    "neoprene",
+    "padding",
+    "rubber"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/foam-rubber/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "material",
+     "name": "Black cloth on foam",
+     "file": "Foam rubber.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Black foam rubber",
+     "file": "Foam rubber.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Blue foam rubber",
+     "file": "Foam rubber.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Grey cloth on foam",
+     "file": "Foam rubber.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Grey foam rubber",
+     "file": "Foam rubber.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Navy cloth on foam",
+     "file": "Foam rubber.blend"
     }
    ]
   },
@@ -6856,6 +6977,48 @@
      "kind": "object",
      "name": "Human rig motion",
      "file": "Human rig.blend"
+    }
+   ]
+  },
+  "ink-cartridge": {
+   "source": "github:StoryUniverseStudio/ink-cartridge",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/ink-cartridge/v1.0.0/asset.json",
+   "title": "Ink cartridge",
+   "description": "One adjustable ink cartridge for Blender, for the inside of an inkjet printer.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "cartridge",
+    "computer",
+    "electronics",
+    "ink",
+    "printer"
+   ],
+   "presets": [
+    {
+     "id": "ink-cartridge",
+     "name": "Ink cartridge",
+     "offer": {
+      "kind": "node_group",
+      "name": "Ink cartridge"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/ink-cartridge/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Ink cartridge",
+     "file": "Ink cartridge.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Ink cartridge",
+     "file": "Ink cartridge.blend"
     }
    ]
   },
@@ -10626,8 +10789,8 @@
   },
   "modern-paper": {
    "source": "github:StoryUniverseStudio/modern-paper",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/modern-paper/v1.0.1/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/modern-paper/v1.1.0/asset.json",
    "title": "Modern paper",
    "description": "Modern paper and card for Blender and Cycles, including the page edges of a closed book.",
    "type": "material",
@@ -10639,7 +10802,7 @@
     "paper",
     "stationery"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/modern-paper/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/modern-paper/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -10663,6 +10826,11 @@
     },
     {
      "kind": "material",
+     "name": "Pink note paper",
+     "file": "Modern paper.blend"
+    },
+    {
+     "kind": "material",
      "name": "Red card",
      "file": "Modern paper.blend"
     },
@@ -10679,6 +10847,11 @@
     {
      "kind": "material",
      "name": "Yellow card",
+     "file": "Modern paper.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Yellow note paper",
      "file": "Modern paper.blend"
     },
     {
@@ -10794,6 +10967,85 @@
      "kind": "object",
      "name": "Mortar block",
      "file": "Mortar block.blend"
+    }
+   ]
+  },
+  "mouse-mat": {
+   "source": "github:StoryUniverseStudio/mouse-mat",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mouse-mat/v1.0.0/asset.json",
+   "title": "Mouse mat",
+   "description": "One adjustable mouse mat for Blender, rectangular or round, that can lie flat or curl at a corner.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "computer",
+    "desk",
+    "mouse",
+    "office",
+    "stationery"
+   ],
+   "presets": [
+    {
+     "id": "mouse-mat",
+     "name": "Mouse mat",
+     "offer": {
+      "kind": "node_group",
+      "name": "Mouse mat"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "mouse-mat-curled",
+     "name": "Mouse mat curled",
+     "offer": {
+      "kind": "node_group",
+      "name": "Mouse mat"
+     },
+     "settings": {
+      "Seed": 2,
+      "Curl": 0.5,
+      "Waves": 0.5
+     }
+    },
+    {
+     "id": "mouse-mat-round",
+     "name": "Mouse mat round",
+     "offer": {
+      "kind": "node_group",
+      "name": "Mouse mat"
+     },
+     "settings": {
+      "Seed": 3,
+      "Shape": "Round",
+      "Width": 0.2
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Mouse mat"
+     },
+     "setting": "Curl",
+     "kind": "shape",
+     "about": "The front right corner lifts"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mouse-mat/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Mouse mat",
+     "file": "Mouse mat.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Mouse mat",
+     "file": "Mouse mat.blend"
     }
    ]
   },
@@ -11232,6 +11484,86 @@
      "kind": "node_group",
      "name": "Painted side",
      "file": "Painted side.blend"
+    }
+   ]
+  },
+  "paper-clip": {
+   "source": "github:StoryUniverseStudio/paper-clip",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/paper-clip/v1.0.0/asset.json",
+   "title": "Paper clip",
+   "description": "One adjustable wire paper clip for Blender.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "clip",
+    "desk",
+    "metal",
+    "office",
+    "stationery",
+    "wire"
+   ],
+   "presets": [
+    {
+     "id": "paper-clip-32",
+     "name": "Paper clip 32",
+     "offer": {
+      "kind": "node_group",
+      "name": "Paper clip"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "paper-clip-50",
+     "name": "Paper clip 50",
+     "offer": {
+      "kind": "node_group",
+      "name": "Paper clip"
+     },
+     "settings": {
+      "Seed": 2,
+      "Length": 0.05,
+      "Width": 0.0105,
+      "Thickness": 0.0012
+     }
+    },
+    {
+     "id": "paper-clip-bent",
+     "name": "Paper clip bent",
+     "offer": {
+      "kind": "node_group",
+      "name": "Paper clip"
+     },
+     "settings": {
+      "Seed": 3,
+      "Opened": 0.7
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Paper clip"
+     },
+     "setting": "Opened",
+     "kind": "shape",
+     "about": "The inner loop bends up"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/paper-clip/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Paper clip",
+     "file": "Paper clip.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Paper clip",
+     "file": "Paper clip.blend"
     }
    ]
   },
@@ -12156,6 +12488,158 @@
     }
    ]
   },
+  "printer": {
+   "source": "github:StoryUniverseStudio/printer",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/printer/v1.0.0/asset.json",
+   "title": "Printer",
+   "description": "An adjustable inkjet printer for Blender, with a lid that opens to show working parts, folding trays, and paper going in and coming out.",
+   "type": "assembly",
+   "tags": [
+    "2000s",
+    "computer",
+    "electronics",
+    "home",
+    "inkjet",
+    "office",
+    "paper",
+    "printer"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/printer/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "collection",
+     "name": "Printer",
+     "file": "Printer.blend"
+    }
+   ],
+   "recipes": [
+    {
+     "path": "printer/Printer.json",
+     "name": "Printer",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/printer/v1.0.0/Printer.json",
+     "file_list": {
+      "url": "https://github.com/StoryUniverseStudio/printer/releases/download/v1.0.0/Printer.files.json",
+      "sha256": "85648dc3cc0b74209cb20c3e89ee00f0ad9e2c2a8c322f2fed089fa4d100c2d9",
+      "size": 42887
+     },
+     "ready_made": [
+      "Printer",
+      "Printer folded",
+      "Printer open",
+      "Printer printing"
+     ]
+    }
+   ]
+  },
+  "printer-body": {
+   "source": "github:StoryUniverseStudio/printer-body",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/printer-body/v1.0.0/asset.json",
+   "title": "Printer body",
+   "description": "The adjustable body of an inkjet printer for Blender, with a modelled inside. Its lid, paper support, output tray and carriage are separate parts.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "computer",
+    "electronics",
+    "inkjet",
+    "office",
+    "printer"
+   ],
+   "presets": [
+    {
+     "id": "printer-case",
+     "name": "Printer case",
+     "offer": {
+      "kind": "node_group",
+      "name": "Printer body"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "printer-lid",
+     "name": "Printer lid",
+     "offer": {
+      "kind": "node_group",
+      "name": "Printer body"
+     },
+     "settings": {
+      "Seed": 2,
+      "Part": "Lid"
+     }
+    },
+    {
+     "id": "printer-paper-support",
+     "name": "Printer paper support",
+     "offer": {
+      "kind": "node_group",
+      "name": "Printer body"
+     },
+     "settings": {
+      "Seed": 3,
+      "Part": "Paper support"
+     }
+    },
+    {
+     "id": "printer-output-tray",
+     "name": "Printer output tray",
+     "offer": {
+      "kind": "node_group",
+      "name": "Printer body"
+     },
+     "settings": {
+      "Seed": 4,
+      "Part": "Output tray"
+     }
+    },
+    {
+     "id": "printer-carriage",
+     "name": "Printer carriage",
+     "offer": {
+      "kind": "node_group",
+      "name": "Printer body"
+     },
+     "settings": {
+      "Seed": 5,
+      "Part": "Carriage"
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Printer body"
+     },
+     "setting": "Pulled out",
+     "kind": "slide"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Printer body"
+     },
+     "setting": "Carriage position",
+     "kind": "slide"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/printer-body/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Printer body",
+     "file": "Printer body.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Printer body",
+     "file": "Printer body.blend"
+    }
+   ]
+  },
   "quill": {
    "source": "github:StoryUniverseStudio/quill",
    "version": "1.1.0",
@@ -13040,6 +13524,83 @@
     }
    ]
   },
+  "scissors": {
+   "source": "github:StoryUniverseStudio/scissors",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/scissors/v1.0.0/asset.json",
+   "title": "Scissors",
+   "description": "One adjustable pair of household scissors for Blender, with steel blades that open and close.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "blades",
+    "cutting",
+    "desk",
+    "office",
+    "scissors",
+    "stationery"
+   ],
+   "presets": [
+    {
+     "id": "scissors-200",
+     "name": "Scissors 200",
+     "offer": {
+      "kind": "node_group",
+      "name": "Scissors"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "scissors-200-open",
+     "name": "Scissors 200 open",
+     "offer": {
+      "kind": "node_group",
+      "name": "Scissors"
+     },
+     "settings": {
+      "Seed": 2,
+      "Open": 0.8
+     }
+    },
+    {
+     "id": "scissors-130",
+     "name": "Scissors 130",
+     "offer": {
+      "kind": "node_group",
+      "name": "Scissors"
+     },
+     "settings": {
+      "Seed": 3,
+      "Length": 0.13
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Scissors"
+     },
+     "setting": "Open",
+     "kind": "turn"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/scissors/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Scissors",
+     "file": "Scissors.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Scissors",
+     "file": "Scissors.blend"
+    }
+   ]
+  },
   "screen": {
    "source": "github:StoryUniverseStudio/screen",
    "version": "1.0.1",
@@ -13440,6 +14001,164 @@
     }
    ]
   },
+  "speaker-body": {
+   "source": "github:StoryUniverseStudio/speaker-body",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/speaker-body/v1.0.0/asset.json",
+   "title": "Speaker body",
+   "description": "The adjustable cabinet of a small desktop speaker for Blender, with its grille and knobs as separate parts.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "audio",
+    "cabinet",
+    "computer",
+    "electronics",
+    "music",
+    "speaker"
+   ],
+   "presets": [
+    {
+     "id": "speaker-cabinet",
+     "name": "Speaker cabinet",
+     "offer": {
+      "kind": "node_group",
+      "name": "Speaker body"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "speaker-cabinet-two",
+     "name": "Speaker cabinet two",
+     "offer": {
+      "kind": "node_group",
+      "name": "Speaker body"
+     },
+     "settings": {
+      "Seed": 2,
+      "Second driver size": 0.036,
+      "Controls": false
+     }
+    },
+    {
+     "id": "speaker-grille",
+     "name": "Speaker grille",
+     "offer": {
+      "kind": "node_group",
+      "name": "Speaker body"
+     },
+     "settings": {
+      "Seed": 3,
+      "Part": "Grille"
+     },
+     "open": true
+    },
+    {
+     "id": "speaker-knob",
+     "name": "Speaker knob",
+     "offer": {
+      "kind": "node_group",
+      "name": "Speaker body"
+     },
+     "settings": {
+      "Seed": 4,
+      "Part": "Knob"
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/speaker-body/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Speaker body",
+     "file": "Speaker body.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Speaker body",
+     "file": "Speaker body.blend"
+    }
+   ]
+  },
+  "speaker-driver": {
+   "source": "github:StoryUniverseStudio/speaker-driver",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/speaker-driver/v1.0.0/asset.json",
+   "title": "Speaker driver",
+   "description": "One adjustable speaker driver for Blender: the round cone that makes the sound, with its frame and magnet.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "audio",
+    "driver",
+    "electronics",
+    "music",
+    "speaker"
+   ],
+   "presets": [
+    {
+     "id": "speaker-driver-64",
+     "name": "Speaker driver 64",
+     "offer": {
+      "kind": "node_group",
+      "name": "Speaker driver"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "speaker-driver-36",
+     "name": "Speaker driver 36",
+     "offer": {
+      "kind": "node_group",
+      "name": "Speaker driver"
+     },
+     "settings": {
+      "Seed": 2,
+      "Size": 0.036
+     }
+    },
+    {
+     "id": "speaker-driver-165",
+     "name": "Speaker driver 165",
+     "offer": {
+      "kind": "node_group",
+      "name": "Speaker driver"
+     },
+     "settings": {
+      "Seed": 3,
+      "Size": 0.165
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Speaker driver"
+     },
+     "setting": "Cone moved",
+     "kind": "shape",
+     "about": "The cone moves and its surround bends"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/speaker-driver/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Speaker driver",
+     "file": "Speaker driver.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Speaker driver",
+     "file": "Speaker driver.blend"
+    }
+   ]
+  },
   "spiral-notebook": {
    "source": "github:StoryUniverseStudio/spiral-notebook",
    "version": "1.1.1",
@@ -13605,6 +14324,91 @@
     }
    ]
   },
+  "stapler": {
+   "source": "github:StoryUniverseStudio/stapler",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/stapler/v1.0.0/asset.json",
+   "title": "Stapler",
+   "description": "One adjustable desk stapler for Blender, which presses down and opens for loading.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "desk",
+    "metal",
+    "office",
+    "stapler",
+    "stationery"
+   ],
+   "presets": [
+    {
+     "id": "stapler",
+     "name": "Stapler",
+     "offer": {
+      "kind": "node_group",
+      "name": "Stapler"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "stapler-loading",
+     "name": "Stapler loading",
+     "offer": {
+      "kind": "node_group",
+      "name": "Stapler"
+     },
+     "settings": {
+      "Seed": 2,
+      "Top open": 1.3,
+      "Staples left": 0.4
+     }
+    },
+    {
+     "id": "stapler-small",
+     "name": "Stapler small",
+     "offer": {
+      "kind": "node_group",
+      "name": "Stapler"
+     },
+     "settings": {
+      "Seed": 3,
+      "Length": 0.115
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Stapler"
+     },
+     "setting": "Raised",
+     "kind": "turn"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Stapler"
+     },
+     "setting": "Top open",
+     "kind": "turn"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/stapler/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Stapler",
+     "file": "Stapler.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Stapler",
+     "file": "Stapler.blend"
+    }
+   ]
+  },
   "steel": {
    "source": "github:StoryUniverseStudio/steel",
    "version": "1.0.2",
@@ -13655,6 +14459,86 @@
      "kind": "object",
      "name": "Steel angle",
      "file": "Steel angle.blend"
+    }
+   ]
+  },
+  "sticky-notes": {
+   "source": "github:StoryUniverseStudio/sticky-notes",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/sticky-notes/v1.0.0/asset.json",
+   "title": "Sticky notes",
+   "description": "One adjustable pad of sticky notes for Blender, from a full block to a single curling note.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "desk",
+    "note",
+    "office",
+    "paper",
+    "stationery"
+   ],
+   "presets": [
+    {
+     "id": "sticky-notes-90",
+     "name": "Sticky notes 90",
+     "offer": {
+      "kind": "node_group",
+      "name": "Sticky notes"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "sticky-notes-15",
+     "name": "Sticky notes 15",
+     "offer": {
+      "kind": "node_group",
+      "name": "Sticky notes"
+     },
+     "settings": {
+      "Seed": 2,
+      "Sheets": 15,
+      "Curl": 0.6,
+      "Untidy": 0.6
+     }
+    },
+    {
+     "id": "sticky-note",
+     "name": "Sticky note",
+     "offer": {
+      "kind": "node_group",
+      "name": "Sticky notes"
+     },
+     "settings": {
+      "Seed": 3,
+      "Sheets": 1,
+      "Curl": 0.7
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Sticky notes"
+     },
+     "setting": "Curl",
+     "kind": "shape",
+     "about": "The top sheets lift"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/sticky-notes/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Sticky notes",
+     "file": "Sticky notes.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Sticky notes",
+     "file": "Sticky notes.blend"
     }
    ]
   },
@@ -14344,6 +15228,92 @@
      "kind": "material",
      "name": "Wick",
      "file": "Tallow.blend"
+    }
+   ]
+  },
+  "tape-dispenser": {
+   "source": "github:StoryUniverseStudio/tape-dispenser",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tape-dispenser/v1.0.0/asset.json",
+   "title": "Tape dispenser",
+   "description": "One adjustable desk tape dispenser for Blender, with a roll of clear tape that runs down.",
+   "type": "model",
+   "tags": [
+    "2000s",
+    "desk",
+    "dispenser",
+    "office",
+    "stationery",
+    "tape"
+   ],
+   "presets": [
+    {
+     "id": "tape-dispenser",
+     "name": "Tape dispenser",
+     "offer": {
+      "kind": "node_group",
+      "name": "Tape dispenser"
+     },
+     "settings": {
+      "Seed": 1
+     }
+    },
+    {
+     "id": "tape-dispenser-low",
+     "name": "Tape dispenser low",
+     "offer": {
+      "kind": "node_group",
+      "name": "Tape dispenser"
+     },
+     "settings": {
+      "Seed": 2,
+      "Tape left": 0.15,
+      "Pulled out": 0.012
+     }
+    },
+    {
+     "id": "tape-dispenser-wide",
+     "name": "Tape dispenser wide",
+     "offer": {
+      "kind": "node_group",
+      "name": "Tape dispenser"
+     },
+     "settings": {
+      "Seed": 3,
+      "Tape width": 0.025,
+      "Length": 0.165
+     }
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Tape dispenser"
+     },
+     "setting": "Roll turned",
+     "kind": "turn"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Tape dispenser"
+     },
+     "setting": "Pulled out",
+     "kind": "slide"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tape-dispenser/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Tape dispenser",
+     "file": "Tape dispenser.blend"
+    },
+    {
+     "kind": "object",
+     "name": "Tape dispenser",
+     "file": "Tape dispenser.blend"
     }
    ]
   },
