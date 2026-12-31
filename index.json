@@ -4174,8 +4174,8 @@
   },
   "eye-materials": {
    "source": "github:StoryUniverseStudio/eye-materials",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/eye-materials/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/eye-materials/v1.0.1/asset.json",
    "title": "Eye materials",
    "description": "The white, iris, cornea and tears of a human eye, for Blender and Cycles.",
    "type": "material",
@@ -4187,7 +4187,7 @@
     "iris",
     "tear"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/eye-materials/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/eye-materials/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -4218,8 +4218,8 @@
   },
   "eyebrow": {
    "source": "github:StoryUniverseStudio/eyebrow",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/eyebrow/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/eyebrow/v1.0.1/asset.json",
    "title": "Eyebrow",
    "description": "Adjustable human eyebrows for Blender, made of real hairs that follow the face.",
    "type": "model",
@@ -4231,7 +4231,7 @@
     "hair",
     "human"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/eyebrow/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/eyebrow/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -4242,8 +4242,8 @@
   },
   "eyelash": {
    "source": "github:StoryUniverseStudio/eyelash",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/eyelash/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/eyelash/v1.0.1/asset.json",
    "title": "Eyelash",
    "description": "Adjustable human eyelashes for Blender, made of real hairs that move with the lids.",
    "type": "model",
@@ -4255,7 +4255,7 @@
     "hair",
     "human"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/eyelash/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/eyelash/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -4266,8 +4266,8 @@
   },
   "face-detail": {
    "source": "github:StoryUniverseStudio/face-detail",
-   "version": "1.4.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/face-detail/v1.4.0/asset.json",
+   "version": "1.4.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/face-detail/v1.4.1/asset.json",
    "title": "Face detail",
    "description": "A Blender effect that adds wrinkles, folds and lip creases to a human face as real shape.",
    "type": "effect",
@@ -4280,7 +4280,63 @@
     "skin",
     "wrinkle"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/face-detail/v1.4.0/images/thumbnail.jpg",
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Face detail"
+     },
+     "setting": "Smile left",
+     "kind": "shape",
+     "about": "The skin creases"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Face detail"
+     },
+     "setting": "Smile right",
+     "kind": "shape",
+     "about": "The skin creases"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Face detail"
+     },
+     "setting": "Brow up left",
+     "kind": "shape",
+     "about": "The skin creases"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Face detail"
+     },
+     "setting": "Brow up right",
+     "kind": "shape",
+     "about": "The skin creases"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Face detail"
+     },
+     "setting": "Frown",
+     "kind": "shape",
+     "about": "The skin creases"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Face detail"
+     },
+     "setting": "Worry",
+     "kind": "shape",
+     "about": "The skin creases"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/face-detail/v1.4.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -5044,8 +5100,8 @@
   },
   "hair": {
    "source": "github:StoryUniverseStudio/hair",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/hair/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/hair/v1.0.1/asset.json",
    "title": "Hair",
    "description": "Human hair for Blender and Cycles, for eyebrows, eyelashes and heads.",
    "type": "material",
@@ -5056,7 +5112,7 @@
     "hair",
     "human"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/hair/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/hair/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -5299,8 +5355,8 @@
   },
   "human-body": {
    "source": "github:StoryUniverseStudio/human-body",
-   "version": "1.5.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.5.0/asset.json",
+   "version": "1.6.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.0/asset.json",
    "title": "Human body",
    "description": "An adjustable body for Blender, from birth to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.",
    "type": "model",
@@ -5318,7 +5374,315 @@
     "human",
     "person"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.5.0/images/thumbnail.jpg",
+   "presets": [
+    {
+     "id": "newborn",
+     "name": "Newborn",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Age": 0,
+      "Eye diameter": 0.017,
+      "Cornea width": 0.01
+     },
+     "open": true
+    },
+    {
+     "id": "one-year-old",
+     "name": "One-year-old",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Age": 1,
+      "Eye diameter": 0.02
+     },
+     "open": true
+    },
+    {
+     "id": "child-aged-5",
+     "name": "Child aged 5",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Age": 5,
+      "Eye diameter": 0.02206
+     },
+     "open": true
+    },
+    {
+     "id": "child-aged-10",
+     "name": "Child aged 10",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Age": 10,
+      "Eye diameter": 0.02331
+     },
+     "open": true
+    },
+    {
+     "id": "teenager",
+     "name": "Teenager",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Age": 15,
+      "Eye diameter": 0.02395
+     },
+     "open": true
+    },
+    {
+     "id": "woman",
+     "name": "Woman",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {},
+     "open": true
+    },
+    {
+     "id": "man",
+     "name": "Man",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Sex": 1
+     },
+     "open": true
+    },
+    {
+     "id": "tall-man",
+     "name": "Tall man",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Sex": 1,
+      "Stature": 0.32411
+     },
+     "open": true
+    },
+    {
+     "id": "short-woman",
+     "name": "Short woman",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Stature": -0.25429
+     },
+     "open": true
+    },
+    {
+     "id": "old-woman",
+     "name": "Old woman",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Age": 80
+     },
+     "open": true
+    },
+    {
+     "id": "old-man",
+     "name": "Old man",
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Sex": 1,
+      "Age": 80
+     },
+     "open": true
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Blink left",
+     "kind": "shape",
+     "about": "The lids slide over the eye"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Blink right",
+     "kind": "shape",
+     "about": "The lids slide over the eye"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Smile left",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Smile right",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Brow up left",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Brow up right",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Frown",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Worry",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Lips apart",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Jaw open",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Pucker",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Funnel",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Wide lips",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Press lips",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Lower lip in",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Look left",
+     "kind": "shape",
+     "about": "The lids follow the eye. The eye itself is a separate part"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "setting": "Look up",
+     "kind": "shape",
+     "about": "The lids follow the eye. The eye itself is a separate part"
+    }
+   ],
+   "provides": [
+    {
+     "specification": "github:StoryUniverseStudio/human-body/hm08-fit",
+     "version": 1,
+     "offer": {
+      "kind": "node_group",
+      "name": "Human body"
+     },
+     "settings": {
+      "Fitting mesh": true
+     },
+     "file": "specification/hm08-fit-1.json"
+    },
+    {
+     "specification": "github:StoryUniverseStudio/human-body/hm08-fit",
+     "version": 1,
+     "offer": {
+      "kind": "object",
+      "name": "Human body"
+     },
+     "settings": {
+      "Fitting mesh": true
+     },
+     "file": "specification/hm08-fit-1.json"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -5334,8 +5698,8 @@
   },
   "human-eye": {
    "source": "github:StoryUniverseStudio/human-eye",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-eye/v1.1.0/asset.json",
+   "version": "1.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-eye/v1.2.0/asset.json",
    "title": "Human eye",
    "description": "An adjustable human eye for Blender, with a real iris and cornea, and the line of tears along the lower lid.",
    "type": "model",
@@ -5348,7 +5712,67 @@
     "iris",
     "tear"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-eye/v1.1.0/images/thumbnail.jpg",
+   "presets": [
+    {
+     "id": "adult-eye",
+     "name": "Adult eye",
+     "offer": {
+      "kind": "node_group",
+      "name": "Human eye"
+     },
+     "settings": {},
+     "open": true
+    },
+    {
+     "id": "newborn-eye",
+     "name": "Newborn eye",
+     "offer": {
+      "kind": "node_group",
+      "name": "Human eye"
+     },
+     "settings": {
+      "Diameter": 0.017,
+      "Cornea width": 0.01
+     },
+     "open": true
+    },
+    {
+     "id": "wide-pupil",
+     "name": "Wide pupil",
+     "offer": {
+      "kind": "node_group",
+      "name": "Human eye"
+     },
+     "settings": {
+      "Pupil": 0.007
+     },
+     "open": true
+    },
+    {
+     "id": "small-pupil",
+     "name": "Small pupil",
+     "offer": {
+      "kind": "node_group",
+      "name": "Human eye"
+     },
+     "settings": {
+      "Pupil": 0.002
+     },
+     "open": true
+    }
+   ],
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Human eye"
+     },
+     "setting": "Pupil",
+     "kind": "shape",
+     "about": "It opens in the dark"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-eye/v1.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -5369,8 +5793,8 @@
   },
   "human-head": {
    "source": "github:StoryUniverseStudio/human-head",
-   "version": "1.5.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.5.0/asset.json",
+   "version": "1.6.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.6.0/asset.json",
    "title": "Human head",
    "description": "An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
    "type": "assembly",
@@ -5387,7 +5811,7 @@
     "person",
     "portrait"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.5.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.6.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -5399,10 +5823,10 @@
     {
      "path": "human-head/Human head.json",
      "name": "Human head",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.5.0/Human%20head.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.6.0/Human%20head.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.5.0/Human.head.files.json",
-      "sha256": "36fb5feb5eb6fdfb01484130325eaea5cc090a737b2519e1128c827417e0e808",
+      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.6.0/Human.head.files.json",
+      "sha256": "4489f9b11de3ec209b9c5ce1ea73cb7a42fe36fe6f33ffcb459bf972ac15e76b",
       "size": 13357
      },
      "ready_made": [
@@ -8949,8 +9373,8 @@
   },
   "mouth-tissue": {
    "source": "github:StoryUniverseStudio/mouth-tissue",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mouth-tissue/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mouth-tissue/v1.0.1/asset.json",
    "title": "Mouth tissue",
    "description": "Enamel, gums and tongue for Blender and Cycles.",
    "type": "material",
@@ -8963,7 +9387,7 @@
     "tongue",
     "tooth"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mouth-tissue/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mouth-tissue/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -10935,8 +11359,8 @@
   },
   "short-hair": {
    "source": "github:StoryUniverseStudio/short-hair",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/short-hair/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/short-hair/v1.0.1/asset.json",
    "title": "Short hair",
    "description": "A head of short hair for Blender, strand by strand. Its length, volume, hairline and comb direction can be changed, and it fits any head shape.",
    "type": "model",
@@ -10949,7 +11373,7 @@
     "human",
     "scalp"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/short-hair/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/short-hair/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -10996,8 +11420,8 @@
   },
   "skin": {
    "source": "github:StoryUniverseStudio/skin",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/skin/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/skin/v1.0.1/asset.json",
    "title": "Skin",
    "description": "Human skin for Blender and Cycles in any tone, with pores, fine lines and blemishes.",
    "type": "material",
@@ -11008,7 +11432,7 @@
     "pore",
     "skin"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/skin/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/skin/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -12054,8 +12478,8 @@
   },
   "teeth": {
    "source": "github:StoryUniverseStudio/teeth",
-   "version": "1.2.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/teeth/v1.2.0/asset.json",
+   "version": "1.2.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/teeth/v1.2.1/asset.json",
    "title": "Teeth",
    "description": "Upper and lower human teeth and gums for Blender, with milk teeth for children, which follow the shape of the mouth and jaw.",
    "type": "model",
@@ -12069,7 +12493,7 @@
     "mouth",
     "tooth"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/teeth/v1.2.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/teeth/v1.2.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -12225,8 +12649,8 @@
   },
   "tongue": {
    "source": "github:StoryUniverseStudio/tongue",
-   "version": "1.3.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tongue/v1.3.0/asset.json",
+   "version": "1.3.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/tongue/v1.3.1/asset.json",
    "title": "Tongue",
    "description": "A human tongue for Blender, which follows the shape of the mouth and jaw.",
    "type": "model",
@@ -12237,7 +12661,25 @@
     "mouth",
     "tongue"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tongue/v1.3.0/images/thumbnail.jpg",
+   "movement": [
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Tongue"
+     },
+     "setting": "Tongue up",
+     "kind": "shape"
+    },
+    {
+     "offer": {
+      "kind": "node_group",
+      "name": "Tongue"
+     },
+     "setting": "Tongue out",
+     "kind": "shape"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/tongue/v1.3.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
