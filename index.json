@@ -3,8 +3,8 @@
  "assets": {
   "alarm-clock": {
    "source": "github:StoryUniverseStudio/alarm-clock",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.0.1/asset.json",
    "title": "Alarm clock",
    "description": "An adjustable plug-in clock radio with glowing digits for Blender, of the kind sold from the 1980s to the 2000s.",
    "type": "model",
@@ -28,7 +28,8 @@
       "kind": "node_group",
       "name": "Alarm clock"
      },
-     "settings": {}
+     "settings": {},
+     "open": true
     },
     {
      "id": "large-clock-radio",
@@ -41,7 +42,8 @@
       "Width": 0.23,
       "Digit height": 0.03,
       "Seed": 2
-     }
+     },
+     "open": true
     },
     {
      "id": "small-alarm-clock",
@@ -56,7 +58,8 @@
       "Height": 0.06,
       "Radio": false,
       "Seed": 3
-     }
+     },
+     "open": true
     }
    ],
    "movement": [
@@ -69,7 +72,7 @@
      "kind": "turn"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/alarm-clock/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
