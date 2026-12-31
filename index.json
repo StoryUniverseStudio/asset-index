@@ -5676,8 +5676,8 @@
   },
   "human-body": {
    "source": "github:StoryUniverseStudio/human-body",
-   "version": "1.6.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.0/asset.json",
+   "version": "1.6.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.1/asset.json",
    "title": "Human body",
    "description": "An adjustable body for Blender, from birth to 100: sex, age, height, build, ancestry, face shape, expressions and eyelids that close.",
    "type": "model",
@@ -6003,7 +6003,7 @@
      "file": "specification/hm08-fit-1.json"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -6114,8 +6114,8 @@
   },
   "human-head": {
    "source": "github:StoryUniverseStudio/human-head",
-   "version": "1.8.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.0/asset.json",
+   "version": "1.8.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.1/asset.json",
    "title": "Human head",
    "description": "An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
    "type": "assembly",
@@ -6132,7 +6132,7 @@
     "person",
     "portrait"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -6144,10 +6144,10 @@
     {
      "path": "human-head/Human head.json",
      "name": "Human head",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.0/Human%20head.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.8.1/Human%20head.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.8.0/Human.head.files.json",
-      "sha256": "73f1c2c4c1b8f0b973a915caa927c7e65b24372096aba3e67a1840dbd1e0ab7f",
+      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.8.1/Human.head.files.json",
+      "sha256": "d3a8e8e2e31320673c8f28694e21e9603a95e34f3e9bcb70ef435e07ad668b75",
       "size": 15148
      },
      "ready_made": [
