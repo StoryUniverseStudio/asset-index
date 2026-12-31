@@ -3889,8 +3889,8 @@
   },
   "dorm-room": {
    "source": "github:StoryUniverseStudio/dorm-room",
-   "version": "2.4.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.4.0/asset.json",
+   "version": "2.5.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.5.0/asset.json",
    "title": "Dorm room",
    "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
    "type": "assembly",
@@ -3904,7 +3904,7 @@
     "room",
     "school"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.4.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.5.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -3916,11 +3916,11 @@
     {
      "path": "dorm-room/Dorm room.json",
      "name": "Dorm room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.4.0/Dorm%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.5.0/Dorm%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.4.0/Dorm.room.files.json",
-      "sha256": "93ab4c6aa061429ff4f47d5db9a11083bf1e8d7b545d71eb657a24708f10afd3",
-      "size": 145639
+      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.5.0/Dorm.room.files.json",
+      "sha256": "da878009f0caaee8c599a6eb0c461d1f1e4c95c8074b1780fb8862ad77060faa",
+      "size": 154833
      },
      "ready_made": [
       "Dorm room",
@@ -5863,8 +5863,8 @@
   },
   "human-head": {
    "source": "github:StoryUniverseStudio/human-head",
-   "version": "1.6.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.6.0/asset.json",
+   "version": "1.7.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.7.0/asset.json",
    "title": "Human head",
    "description": "An adjustable person for Blender, from birth to 100, with a detailed head and a full body. Age, height, build, ancestry, face and expression can all be changed.",
    "type": "assembly",
@@ -5881,7 +5881,7 @@
     "person",
     "portrait"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.6.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.7.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -5893,11 +5893,11 @@
     {
      "path": "human-head/Human head.json",
      "name": "Human head",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.6.0/Human%20head.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-head/v1.7.0/Human%20head.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.6.0/Human.head.files.json",
-      "sha256": "4489f9b11de3ec209b9c5ce1ea73cb7a42fe36fe6f33ffcb459bf972ac15e76b",
-      "size": 13357
+      "url": "https://github.com/StoryUniverseStudio/human-head/releases/download/v1.7.0/Human.head.files.json",
+      "sha256": "dc36f2500c86f03c5f4aed891495a298f8273b08bb7a751ac5d546fbffaa70ad",
+      "size": 14256
      },
      "ready_made": [
       "Human head"
@@ -7083,6 +7083,36 @@
      "kind": "object",
      "name": "Log",
      "file": "Log.blend"
+    }
+   ]
+  },
+  "loose-hair": {
+   "source": "github:StoryUniverseStudio/loose-hair",
+   "version": "1.0.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.0.0/asset.json",
+   "title": "Loose hair",
+   "description": "Loose hair for Blender, strand by strand, from a tight afro to long and straight. It rests on the head and shoulders, and fits any head shape.",
+   "type": "model",
+   "tags": [
+    "afro",
+    "bob",
+    "character",
+    "coils",
+    "curly",
+    "hair",
+    "hairstyle",
+    "head",
+    "human",
+    "long-hair",
+    "ringlets",
+    "waves"
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/loose-hair/v1.0.0/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "node_group",
+     "name": "Loose hair",
+     "file": "Loose hair.blend"
     }
    ]
   },
