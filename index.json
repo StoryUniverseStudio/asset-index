@@ -6830,8 +6830,8 @@
   },
   "human-figure": {
    "source": "github:StoryUniverseStudio/human-figure",
-   "version": "1.2.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.2.0/asset.json",
+   "version": "1.3.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.3.0/asset.json",
    "title": "Human figure",
    "description": "An adjustable, poseable person for Blender, from birth to 100. Age, height, build, ancestry, face, expression and pose can all be changed.",
    "type": "assembly",
@@ -6849,7 +6849,7 @@
     "rig",
     "skeleton"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.2.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.3.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -6861,10 +6861,10 @@
     {
      "path": "human-figure/Human figure.json",
      "name": "Human figure",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.2.0/Human%20figure.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.3.0/Human%20figure.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.2.0/Human.figure.files.json",
-      "sha256": "74be7ed9b0faec6efed1830290d68890693517eb445e32390a4cce7c37ea72a6",
+      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.3.0/Human.figure.files.json",
+      "sha256": "75bfe158d1fbe838ef6868dac15183f74fe250d36882d9d7cecd815d1ff8ed30",
       "size": 32043
      },
      "ready_made": [
