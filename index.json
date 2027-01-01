@@ -4525,8 +4525,8 @@
   },
   "dorm-room": {
    "source": "github:StoryUniverseStudio/dorm-room",
-   "version": "2.10.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.0/asset.json",
+   "version": "2.10.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.1/asset.json",
    "title": "Dorm room",
    "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
    "type": "assembly",
@@ -4540,7 +4540,7 @@
     "room",
     "school"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4552,10 +4552,10 @@
     {
      "path": "dorm-room/Dorm room.json",
      "name": "Dorm room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.0/Dorm%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.1/Dorm%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.10.0/Dorm.room.files.json",
-      "sha256": "2e5e4b630dbb23b55aea21b64836a94cb555de8aac957739f6b946ea669205a4",
+      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.10.1/Dorm.room.files.json",
+      "sha256": "729808157a72f4aac0fe14643b6e0663efbdb70637094a4937eaf2926e5effb2",
       "size": 228519
      },
      "ready_made": [
@@ -8391,8 +8391,8 @@
   },
   "map-table": {
    "source": "github:StoryUniverseStudio/map-table",
-   "version": "2.1.3",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.3/asset.json",
+   "version": "2.1.4",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.4/asset.json",
    "title": "Map table",
    "description": "A surveyor's table for Blender, laid out with maps, pens, ink and a candle, with two Windsor chairs, in the American style of about 1800.",
    "type": "assembly",
@@ -8407,7 +8407,7 @@
     "table",
     "writing"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.3/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.4/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -8419,10 +8419,10 @@
     {
      "path": "map-table/Map table.json",
      "name": "Map table",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.3/Map%20table.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.4/Map%20table.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/map-table/releases/download/v2.1.3/Map.table.files.json",
-      "sha256": "03db58a5420ed7fbc61fb1f33dac1bdab998a6d335a1a18a845d68bdc29f48f7",
+      "url": "https://github.com/StoryUniverseStudio/map-table/releases/download/v2.1.4/Map.table.files.json",
+      "sha256": "283d82b13ebbd4db30b63b529512958b6fb15ad50fce56abb3672d24f88a248a",
       "size": 44438
      },
      "ready_made": [
