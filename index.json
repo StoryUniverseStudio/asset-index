@@ -7350,17 +7350,17 @@
   },
   "leather": {
    "source": "github:StoryUniverseStudio/leather",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/leather/v1.0.1/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/leather/v1.1.0/asset.json",
    "title": "Leather",
-   "description": "Worn brown leather for Blender and Cycles, in two colours.",
+   "description": "Worn leather for Blender and Cycles, in any colour.",
    "type": "material",
    "tags": [
     "animal-hide",
     "leather",
     "worn"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/leather/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/leather/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -7370,6 +7370,11 @@
     {
      "kind": "material",
      "name": "Leather",
+     "file": "Leather.blend"
+    },
+    {
+     "kind": "material",
+     "name": "Shoe leather",
      "file": "Leather.blend"
     }
    ]
