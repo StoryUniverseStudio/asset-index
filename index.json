@@ -12723,8 +12723,8 @@
   },
   "riding-saddle": {
    "source": "github:StoryUniverseStudio/riding-saddle",
-   "version": "2.0.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/riding-saddle/v2.0.2/asset.json",
+   "version": "2.0.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/riding-saddle/v2.0.3/asset.json",
    "title": "Riding saddle",
    "description": "A complete English saddle for Blender, as ridden in the 1700s and early 1800s, on a horse and on the ground.",
    "type": "assembly",
@@ -12737,7 +12737,7 @@
     "saddlery",
     "travel"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/riding-saddle/v2.0.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/riding-saddle/v2.0.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -12754,10 +12754,10 @@
     {
      "path": "riding-saddle/Riding saddle, on a horse.json",
      "name": "Riding saddle, on a horse",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/riding-saddle/v2.0.2/Riding%20saddle%2C%20on%20a%20horse.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/riding-saddle/v2.0.3/Riding%20saddle%2C%20on%20a%20horse.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/riding-saddle/releases/download/v2.0.2/Riding.saddle.on.a.horse.files.json",
-      "sha256": "c8d0e588663f4373a538329e4958f0d2d59afae4aca62819fe80304fc1a3acd5",
+      "url": "https://github.com/StoryUniverseStudio/riding-saddle/releases/download/v2.0.3/Riding.saddle.on.a.horse.files.json",
+      "sha256": "8b86a2756c1ba70b84a5c44fbbe28fc4128f791c28d69a13399ddac215cd4d53",
       "size": 23338
      },
      "ready_made": [
@@ -12767,10 +12767,10 @@
     {
      "path": "riding-saddle/Riding saddle, on the ground.json",
      "name": "Riding saddle, on the ground",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/riding-saddle/v2.0.2/Riding%20saddle%2C%20on%20the%20ground.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/riding-saddle/v2.0.3/Riding%20saddle%2C%20on%20the%20ground.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/riding-saddle/releases/download/v2.0.2/Riding.saddle.on.the.ground.files.json",
-      "sha256": "69c6997c9b620b8ed358d49a00c268f979a33d930e84d5cec92ae7cf0357956c",
+      "url": "https://github.com/StoryUniverseStudio/riding-saddle/releases/download/v2.0.3/Riding.saddle.on.the.ground.files.json",
+      "sha256": "639a83f9206ab480f3bd874a638197a965c8a4d3166b65eac3dac22c62efeab2",
       "size": 23359
      },
      "ready_made": [
@@ -13253,8 +13253,8 @@
   },
   "saddlebags": {
    "source": "github:StoryUniverseStudio/saddlebags",
-   "version": "2.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.1/asset.json",
+   "version": "2.0.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.2/asset.json",
    "title": "Saddlebags",
    "description": "A pair of leather saddlebags for Blender, as carried in the late 1700s and early 1800s, on a horse and on the ground.",
    "type": "assembly",
@@ -13268,7 +13268,7 @@
     "saddlery",
     "travel"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -13305,10 +13305,10 @@
     {
      "path": "saddlebags/Full saddlebags, on a horse.json",
      "name": "Full saddlebags, on a horse",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.1/Full%20saddlebags%2C%20on%20a%20horse.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.2/Full%20saddlebags%2C%20on%20a%20horse.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.1/Full.saddlebags.on.a.horse.files.json",
-      "sha256": "0977100c586e7c2ebaf5b718b7472307bc462c7fc0f611c77dbc12e560523602",
+      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.2/Full.saddlebags.on.a.horse.files.json",
+      "sha256": "d67e403f87bd52c4726ada360fad242c80ce5a7f1446067d9c29dd7733b2c558",
       "size": 17512
      },
      "ready_made": [
@@ -13318,10 +13318,10 @@
     {
      "path": "saddlebags/Full saddlebags, on the ground.json",
      "name": "Full saddlebags, on the ground",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.1/Full%20saddlebags%2C%20on%20the%20ground.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.2/Full%20saddlebags%2C%20on%20the%20ground.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.1/Full.saddlebags.on.the.ground.files.json",
-      "sha256": "7e92ee5c3431f1063e5f1b56dae932149d53fb8d36c8d62bf182e36599c0a820",
+      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.2/Full.saddlebags.on.the.ground.files.json",
+      "sha256": "0c3aaf8e75335db168495f14147bac7b7eba46fb48e971a1264d1a114602c359",
       "size": 17533
      },
      "ready_made": [
@@ -13331,10 +13331,10 @@
     {
      "path": "saddlebags/Half-empty saddlebags, on a horse.json",
      "name": "Half-empty saddlebags, on a horse",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.1/Half-empty%20saddlebags%2C%20on%20a%20horse.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.2/Half-empty%20saddlebags%2C%20on%20a%20horse.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.1/Half-empty.saddlebags.on.a.horse.files.json",
-      "sha256": "1d11c3b6f388d5be1ddf98aaff8492e4fb623f9cf9fbf999ddb0e3cab5c94d7b",
+      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.2/Half-empty.saddlebags.on.a.horse.files.json",
+      "sha256": "57e0961d627cf92093f6a1a43d850d12e06da97163ba119b14e65b84a4b11474",
       "size": 17554
      },
      "ready_made": [
@@ -13344,10 +13344,10 @@
     {
      "path": "saddlebags/Half-empty saddlebags, on the ground.json",
      "name": "Half-empty saddlebags, on the ground",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.1/Half-empty%20saddlebags%2C%20on%20the%20ground.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.2/Half-empty%20saddlebags%2C%20on%20the%20ground.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.1/Half-empty.saddlebags.on.the.ground.files.json",
-      "sha256": "cce754f98b08b158bf6cf14c19848b04c655f205545c22e115952f0a953952e7",
+      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.2/Half-empty.saddlebags.on.the.ground.files.json",
+      "sha256": "ab5a74a6c197b42a4ecb036566a3c1bf89a8d3fa8ae3a63ae2b4c6109b3f71e0",
       "size": 17575
      },
      "ready_made": [
@@ -13357,10 +13357,10 @@
     {
      "path": "saddlebags/Open saddlebags, on a horse.json",
      "name": "Open saddlebags, on a horse",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.1/Open%20saddlebags%2C%20on%20a%20horse.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.2/Open%20saddlebags%2C%20on%20a%20horse.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.1/Open.saddlebags.on.a.horse.files.json",
-      "sha256": "fe827d29fd61d8339a6a80e22fbfe37bc0d10162eb290279f8387e057ed70520",
+      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.2/Open.saddlebags.on.a.horse.files.json",
+      "sha256": "c0ac6b7c4385016cdd9d723f7522b9739e0185172822153d304884cdc16a09c1",
       "size": 17512
      },
      "ready_made": [
@@ -13370,10 +13370,10 @@
     {
      "path": "saddlebags/Open saddlebags, on the ground.json",
      "name": "Open saddlebags, on the ground",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.1/Open%20saddlebags%2C%20on%20the%20ground.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/saddlebags/v2.0.2/Open%20saddlebags%2C%20on%20the%20ground.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.1/Open.saddlebags.on.the.ground.files.json",
-      "sha256": "82a32bdd23c224a66466f80c42607df3c66d604302a78b513cf7fe5066c4b104",
+      "url": "https://github.com/StoryUniverseStudio/saddlebags/releases/download/v2.0.2/Open.saddlebags.on.the.ground.files.json",
+      "sha256": "65fc31a0b53b6a44fb981207452a6291b9c07fa5b442819d8096233dd88ec565",
       "size": 17533
      },
      "ready_made": [
@@ -16359,8 +16359,8 @@
   },
   "western-riding-saddle": {
    "source": "github:StoryUniverseStudio/western-riding-saddle",
-   "version": "2.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/western-riding-saddle/v2.0.1/asset.json",
+   "version": "2.0.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/western-riding-saddle/v2.0.2/asset.json",
    "title": "Western riding saddle",
    "description": "A complete, well-used western saddle for Blender, with silver conchos, tassels, stirrups and a rolled oilskin coat.",
    "type": "assembly",
@@ -16374,7 +16374,7 @@
     "travel",
     "western"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/western-riding-saddle/v2.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/western-riding-saddle/v2.0.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -16386,10 +16386,10 @@
     {
      "path": "western-riding-saddle/Western riding saddle, on a horse.json",
      "name": "Western riding saddle, on a horse",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/western-riding-saddle/v2.0.1/Western%20riding%20saddle%2C%20on%20a%20horse.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/western-riding-saddle/v2.0.2/Western%20riding%20saddle%2C%20on%20a%20horse.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/western-riding-saddle/releases/download/v2.0.1/Western.riding.saddle.on.a.horse.files.json",
-      "sha256": "809b64d210a23cb0fea3d87cfe2ea355b503336d7ce73b76082ee740c9ba7964",
+      "url": "https://github.com/StoryUniverseStudio/western-riding-saddle/releases/download/v2.0.2/Western.riding.saddle.on.a.horse.files.json",
+      "sha256": "96eebda70e6cfc1446564138f8c6711b2094a2270d54001daef558e56864b7e3",
       "size": 18907
      },
      "ready_made": [
