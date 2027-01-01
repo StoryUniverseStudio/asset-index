@@ -4388,8 +4388,8 @@
   },
   "dorm-chair": {
    "source": "github:StoryUniverseStudio/dorm-chair",
-   "version": "2.1.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-chair/v2.1.1/asset.json",
+   "version": "2.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-chair/v2.2.0/asset.json",
    "title": "Dorm chair",
    "description": "An adjustable university dorm chair for Blender, in oak with padded or wooden seats, that rocks back on its runners.",
    "type": "assembly",
@@ -4404,7 +4404,7 @@
     "oak",
     "upholstery"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-chair/v2.1.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-chair/v2.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4416,10 +4416,10 @@
     {
      "path": "dorm-chair/Dorm chair.json",
      "name": "Dorm chair",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-chair/v2.1.1/Dorm%20chair.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-chair/v2.2.0/Dorm%20chair.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-chair/releases/download/v2.1.1/Dorm.chair.files.json",
-      "sha256": "7e02785feca46e8bbe503e14040777327435444da06e92ecd1f8fd72fd08c51e",
+      "url": "https://github.com/StoryUniverseStudio/dorm-chair/releases/download/v2.2.0/Dorm.chair.files.json",
+      "sha256": "8d69135a6e4f7dc378503676354f06fbeebf78fc5b2ea3094df8eb91503974c9",
       "size": 11553
      },
      "ready_made": [
@@ -4432,8 +4432,8 @@
   },
   "dorm-desk": {
    "source": "github:StoryUniverseStudio/dorm-desk",
-   "version": "2.1.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-desk/v2.1.2/asset.json",
+   "version": "2.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-desk/v2.2.0/asset.json",
    "title": "Dorm desk",
    "description": "An adjustable university dorm desk for Blender, in oak with a laminate top and drawers that open.",
    "type": "assembly",
@@ -4448,7 +4448,7 @@
     "modern",
     "oak"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-desk/v2.1.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-desk/v2.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4460,10 +4460,10 @@
     {
      "path": "dorm-desk/Dorm desk.json",
      "name": "Dorm desk",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-desk/v2.1.2/Dorm%20desk.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-desk/v2.2.0/Dorm%20desk.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-desk/releases/download/v2.1.2/Dorm.desk.files.json",
-      "sha256": "0f724ced99a707f8c2cab2b05f5427e825152fd647eca1f4800d3056b7fa5598",
+      "url": "https://github.com/StoryUniverseStudio/dorm-desk/releases/download/v2.2.0/Dorm.desk.files.json",
+      "sha256": "ce49c213fc95df5b564813f0db025e082a306b0cf4f304a07adb7374456cc07f",
       "size": 24867
      },
      "ready_made": [
@@ -6830,8 +6830,8 @@
   },
   "human-figure": {
    "source": "github:StoryUniverseStudio/human-figure",
-   "version": "1.3.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.3.0/asset.json",
+   "version": "1.4.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.4.0/asset.json",
    "title": "Human figure",
    "description": "An adjustable, poseable person for Blender, from birth to 100. Age, height, build, ancestry, face, expression and pose can all be changed.",
    "type": "assembly",
@@ -6849,7 +6849,7 @@
     "rig",
     "skeleton"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.3.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.4.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -6861,10 +6861,10 @@
     {
      "path": "human-figure/Human figure.json",
      "name": "Human figure",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.3.0/Human%20figure.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.4.0/Human%20figure.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.3.0/Human.figure.files.json",
-      "sha256": "75bfe158d1fbe838ef6868dac15183f74fe250d36882d9d7cecd815d1ff8ed30",
+      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.4.0/Human.figure.files.json",
+      "sha256": "f1ed904058807e8e64a8f759f2fea76d18b6ccf4b0ca9386f5dd54fb2ee8fdd1",
       "size": 32043
      },
      "ready_made": [
@@ -16663,8 +16663,8 @@
   },
   "windsor-chair": {
    "source": "github:StoryUniverseStudio/windsor-chair",
-   "version": "2.1.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.1.2/asset.json",
+   "version": "2.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.0/asset.json",
    "title": "Windsor chair",
    "description": "An adjustable bow-back Windsor chair for Blender, painted green, in the American style of about 1800.",
    "type": "assembly",
@@ -16678,7 +16678,7 @@
     "windsor",
     "wood"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.1.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -16690,10 +16690,10 @@
     {
      "path": "windsor-chair/Windsor chair.json",
      "name": "Windsor chair",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.1.2/Windsor%20chair.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.0/Windsor%20chair.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/windsor-chair/releases/download/v2.1.2/Windsor.chair.files.json",
-      "sha256": "c60ca8f9e64419f4e54fbece5432f98b5ee5a89b0773246d60c5106e1c63151d",
+      "url": "https://github.com/StoryUniverseStudio/windsor-chair/releases/download/v2.2.0/Windsor.chair.files.json",
+      "sha256": "5108c91c1bea7e76d724c87d9d2fee1b127399252e619533f3895960a684a91e",
       "size": 9891
      },
      "ready_made": [
@@ -17464,8 +17464,8 @@
   },
   "work-table": {
    "source": "github:StoryUniverseStudio/work-table",
-   "version": "2.1.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.1.1/asset.json",
+   "version": "2.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.0/asset.json",
    "title": "Work table",
    "description": "An adjustable pine work table for Blender, with tapered legs and a drawer that opens, in the plain American style of about 1800.",
    "type": "assembly",
@@ -17479,7 +17479,7 @@
     "table",
     "wood"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.1.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -17491,10 +17491,10 @@
     {
      "path": "work-table/Work table.json",
      "name": "Work table",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.1.1/Work%20table.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.0/Work%20table.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/work-table/releases/download/v2.1.1/Work.table.files.json",
-      "sha256": "f8a2fd8af100e99508258a54f8b23c07645e710636ad34313e65f83155b6d01c",
+      "url": "https://github.com/StoryUniverseStudio/work-table/releases/download/v2.2.0/Work.table.files.json",
+      "sha256": "c94b993c99dee86d9d50dfdbd175461eb39576e9b10c4bfee0326a6742e36583",
       "size": 20615
      },
      "ready_made": [
