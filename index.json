@@ -2686,8 +2686,8 @@
   },
   "clothes-fit": {
    "source": "github:StoryUniverseStudio/clothes-fit",
-   "version": "1.2.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.0/asset.json",
+   "version": "1.2.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.1/asset.json",
    "title": "Clothes fit",
    "description": "Blender effects that put clothes on children and adults of any build, in any pose, and let the cloth hang.",
    "type": "effect",
@@ -2701,7 +2701,7 @@
     "human",
     "layer"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -15395,8 +15395,8 @@
   },
   "t-shirt": {
    "source": "github:StoryUniverseStudio/t-shirt",
-   "version": "1.0.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.2/asset.json",
+   "version": "1.0.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.3/asset.json",
    "title": "T-shirt",
    "description": "A short-sleeved V-neck T-shirt for Blender that hangs on children and adults of any build, in any pose.",
    "type": "model",
@@ -15410,7 +15410,7 @@
     "t-shirt",
     "top"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -15427,7 +15427,7 @@
     {
      "path": "t-shirt/T-shirt",
      "name": "T-shirt",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.2/T-shirt.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.3/T-shirt.garment.json"
     }
    ]
   },
@@ -15990,8 +15990,8 @@
   },
   "trainers": {
    "source": "github:StoryUniverseStudio/trainers",
-   "version": "1.1.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.1/asset.json",
+   "version": "1.1.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.2/asset.json",
    "title": "Trainers",
    "description": "Low leather and suede trainers for Blender that fit children and adults, with laces, stitching and a patterned sole.",
    "type": "model",
@@ -16005,7 +16005,7 @@
     "suede",
     "trainer"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -16022,14 +16022,14 @@
     {
      "path": "trainers/Trainers",
      "name": "Trainers",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.1/Trainers.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.2/Trainers.garment.json"
     }
    ]
   },
   "trousers": {
    "source": "github:StoryUniverseStudio/trousers",
-   "version": "1.0.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.2/asset.json",
+   "version": "1.0.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.3/asset.json",
    "title": "Trousers",
    "description": "Straight-legged trousers for Blender that fit children and adults of any build, in any pose, with pockets, belt loops and stitching.",
    "type": "model",
@@ -16042,7 +16042,7 @@
     "pants",
     "trousers"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -16069,7 +16069,7 @@
     {
      "path": "trousers/Trousers",
      "name": "Trousers",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.2/Trousers.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.3/Trousers.garment.json"
     }
    ]
   },
