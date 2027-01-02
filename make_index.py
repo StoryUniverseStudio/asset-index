@@ -53,8 +53,10 @@ def entry(item):
     bad = [] if a['version'] == version else [f'{repo}: asset.json says {a["version"]}, but the tag is v{version}']
     e = {'source': f'github:{ORG}/{repo}', 'version': version, 'asset': raw(repo, version, 'asset.json'), **{k: a[k] for k in KEEP if k in a}}
     if a.get('thumbnail'): e['thumbnail'] = raw(repo, version, a['thumbnail'])
-    offers = [{k: o[k] for k in ('kind', 'name', 'file') if k in o} for o in a.get('interface', {}).get('offers', [])]
+    offers = [{k: o[k] for k in ('kind', 'name', 'file', 'animation') if k in o} for o in a.get('interface', {}).get('offers', [])]
     if offers: e['offers'] = offers
+    for f in sorted({p['file'] for p in a.get('provides', []) if 'file' in p}):   # the specifications this repository owns
+        b = get(raw(repo, version, f)); e.setdefault('specifications', []).append({'file': f, 'url': raw(repo, version, f), 'size': len(b), 'blob': hashlib.sha1(b'blob %d\0' % len(b) + b).hexdigest()})
     if a.get('recipes'):
         found = lists(repo, version, a['recipes']); e['recipes'] = []
         for r in a['recipes']:

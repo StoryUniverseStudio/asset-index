@@ -957,8 +957,8 @@
   },
   "bedding": {
    "source": "github:StoryUniverseStudio/bedding",
-   "version": "2.1.3",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/bedding/v2.1.3/asset.json",
+   "version": "2.1.4",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/bedding/v2.1.4/asset.json",
    "title": "Bedding",
    "description": "An adjustable set of dorm bedding for Blender: comforter, sheets and pillows, ready to lie on a bed.",
    "type": "assembly",
@@ -973,7 +973,7 @@
     "modern",
     "pillow"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/bedding/v2.1.3/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/bedding/v2.1.4/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -985,10 +985,10 @@
     {
      "path": "bedding/Bedding.json",
      "name": "Bedding",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/bedding/v2.1.3/Bedding.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/bedding/v2.1.4/Bedding.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/bedding/releases/download/v2.1.3/Bedding.files.json",
-      "sha256": "02864fae9562708c1443f2c0977568b2b05bc1faa575f98aba7dd63490fca44d",
+      "url": "https://github.com/StoryUniverseStudio/bedding/releases/download/v2.1.4/Bedding.files.json",
+      "sha256": "869af697e433c0232caba5b023c6540cb1f143ac16cbd5b55b3e97c31f4b0262",
       "size": 19349
      },
      "ready_made": [
@@ -2083,8 +2083,8 @@
   },
   "cash-box": {
    "source": "github:StoryUniverseStudio/cash-box",
-   "version": "2.1.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/cash-box/v2.1.2/asset.json",
+   "version": "2.1.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/cash-box/v2.1.3/asset.json",
    "title": "Cash box",
    "description": "A small nailed pine cash box for Blender, with a working lid, lock and key, bare or painted.",
    "type": "assembly",
@@ -2101,7 +2101,7 @@
     "storage",
     "wood"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/cash-box/v2.1.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/cash-box/v2.1.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -2118,10 +2118,10 @@
     {
      "path": "cash-box/Cash box.json",
      "name": "Cash box",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/cash-box/v2.1.2/Cash%20box.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/cash-box/v2.1.3/Cash%20box.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/cash-box/releases/download/v2.1.2/Cash.box.files.json",
-      "sha256": "11812cb105f812086f11ec299f6e80cd1ac7360252ce42fbbaf81d5ad7ed6ea1",
+      "url": "https://github.com/StoryUniverseStudio/cash-box/releases/download/v2.1.3/Cash.box.files.json",
+      "sha256": "5e5018e4dcab196b0ce3d4ad331fd9a7202b996ff578a1c8ad0879417805c31b",
       "size": 35443
      },
      "ready_made": [
@@ -2686,8 +2686,8 @@
   },
   "clothes-fit": {
    "source": "github:StoryUniverseStudio/clothes-fit",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.0.0/asset.json",
+   "version": "1.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.0/asset.json",
    "title": "Clothes fit",
    "description": "Blender effects that put clothes on children and adults of any build, in any pose, and let the cloth hang.",
    "type": "effect",
@@ -2701,7 +2701,7 @@
     "human",
     "layer"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -2711,6 +2711,11 @@
     {
      "kind": "node_group",
      "name": "Finish",
+     "file": "Clothes fit.blend"
+    },
+    {
+     "kind": "node_group",
+     "name": "Materials",
      "file": "Clothes fit.blend"
     },
     {
@@ -4429,8 +4434,8 @@
   },
   "dorm-bed": {
    "source": "github:StoryUniverseStudio/dorm-bed",
-   "version": "2.1.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-bed/v2.1.2/asset.json",
+   "version": "2.1.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-bed/v2.1.3/asset.json",
    "title": "Dorm bed",
    "description": "An adjustable university dorm bed for Blender, with oak ends and a steel spring deck, as a single, raised, bunk or loft bed.",
    "type": "assembly",
@@ -4447,7 +4452,7 @@
     "oak",
     "steel"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-bed/v2.1.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-bed/v2.1.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4459,10 +4464,10 @@
     {
      "path": "dorm-bed/Dorm bed.json",
      "name": "Dorm bed",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-bed/v2.1.2/Dorm%20bed.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-bed/v2.1.3/Dorm%20bed.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-bed/releases/download/v2.1.2/Dorm.bed.files.json",
-      "sha256": "2fa18237b82e86fabf35d06a6b6553f539c748747d9352ec20303d4781dec8b3",
+      "url": "https://github.com/StoryUniverseStudio/dorm-bed/releases/download/v2.1.3/Dorm.bed.files.json",
+      "sha256": "8a5d6f3bbc9f9aede5e3427ea1a847555417efdcfabec520877e640ed0faf02d",
       "size": 32720
      },
      "ready_made": [
@@ -4613,8 +4618,8 @@
   },
   "dorm-room": {
    "source": "github:StoryUniverseStudio/dorm-room",
-   "version": "2.10.3",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.3/asset.json",
+   "version": "2.10.4",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.4/asset.json",
    "title": "Dorm room",
    "description": "An adjustable, fully furnished college dorm room for Blender, as it might have looked in about 2005.",
    "type": "assembly",
@@ -4628,7 +4633,7 @@
     "room",
     "school"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.3/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.4/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -4640,10 +4645,10 @@
     {
      "path": "dorm-room/Dorm room.json",
      "name": "Dorm room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.3/Dorm%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/dorm-room/v2.10.4/Dorm%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.10.3/Dorm.room.files.json",
-      "sha256": "b6c355c023cb77189f2f79aed7ca240b02e7d618fa46391b50cff6f6088a227f",
+      "url": "https://github.com/StoryUniverseStudio/dorm-room/releases/download/v2.10.4/Dorm.room.files.json",
+      "sha256": "1a1934b5b0dc59c05255fe4faa0b8fa12800a6f625dd7238e9a3683ca2e05128",
       "size": 228519
      },
      "ready_made": [
@@ -6819,6 +6824,14 @@
      "name": "Human body",
      "file": "Human body.blend"
     }
+   ],
+   "specifications": [
+    {
+     "file": "specification/hm08-fit-1.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-body/v1.6.2/specification/hm08-fit-1.json",
+     "size": 43613,
+     "blob": "41f6f8a92c98751a2560de5dffdb91998b48b15e"
+    }
    ]
   },
   "human-eye": {
@@ -6918,8 +6931,8 @@
   },
   "human-figure": {
    "source": "github:StoryUniverseStudio/human-figure",
-   "version": "1.8.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.8.0/asset.json",
+   "version": "1.9.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.9.1/asset.json",
    "title": "Human figure",
    "description": "An adjustable, poseable person for Blender, from birth to 100. Age, height, build, ancestry, face, expression and pose can all be changed.",
    "type": "assembly",
@@ -6938,7 +6951,18 @@
     "rig",
     "skeleton"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.8.0/images/thumbnail.jpg",
+   "provides": [
+    {
+     "specification": "github:StoryUniverseStudio/human-figure/rig",
+     "version": 1,
+     "offer": {
+      "kind": "collection",
+      "name": "Human figure"
+     },
+     "file": "specification/rig-1.json"
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.9.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -6946,14 +6970,22 @@
      "file": "Human figure.blend"
     }
    ],
+   "specifications": [
+    {
+     "file": "specification/rig-1.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.9.1/specification/rig-1.json",
+     "size": 38893,
+     "blob": "1806afb96873122414ec0da482d4572156f96d9d"
+    }
+   ],
    "recipes": [
     {
      "path": "human-figure/Human figure.json",
      "name": "Human figure",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.8.0/Human%20figure.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.9.1/Human%20figure.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.8.0/Human.figure.files.json",
-      "sha256": "f967f9fcfddf5a0b56d523ad9cfb146fe650559b116b59c78534b82ebcec0808",
+      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.9.1/Human.figure.files.json",
+      "sha256": "0e89fe64ad3e7343d85fa4717563b973020551a53ca035f4d4b9e7d06a3ee1fa",
       "size": 32051
      },
      "ready_made": [
@@ -7009,8 +7041,8 @@
   },
   "human-rig": {
    "source": "github:StoryUniverseStudio/human-rig",
-   "version": "1.2.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-rig/v1.2.0/asset.json",
+   "version": "1.2.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-rig/v1.2.1/asset.json",
    "title": "Human rig",
    "description": "A skeleton for the Human body, with fingers, toes and joints that follow any age, height and build.",
    "type": "model",
@@ -7025,7 +7057,7 @@
     "rig",
     "skeleton"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-rig/v1.2.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-rig/v1.2.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -7076,6 +7108,72 @@
      "kind": "object",
      "name": "Human rig motion",
      "file": "Human rig.blend"
+    }
+   ]
+  },
+  "human-walk": {
+   "source": "github:StoryUniverseStudio/human-walk",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-walk/v1.0.1/asset.json",
+   "title": "Human walk",
+   "description": "A looping walk for Human figure, on the spot, as a native Blender Action.",
+   "type": "motion",
+   "tags": [
+    "animation",
+    "cycle",
+    "gait",
+    "human",
+    "loop",
+    "motion",
+    "person",
+    "walk"
+   ],
+   "provides": [
+    {
+     "specification": "github:StoryUniverseStudio/human-walk/walk",
+     "version": 1,
+     "offer": {
+      "kind": "action",
+      "name": "Human walk"
+     },
+     "file": "specification/walk-1.json"
+    }
+   ],
+   "needs": [
+    {
+     "specification": "github:StoryUniverseStudio/human-figure/rig",
+     "versions": [
+      1
+     ],
+     "offer": {
+      "kind": "action",
+      "name": "Human walk"
+     }
+    }
+   ],
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-walk/v1.0.1/images/thumbnail.jpg",
+   "offers": [
+    {
+     "kind": "action",
+     "name": "Human walk",
+     "file": "Human walk.blend",
+     "animation": {
+      "slots": [
+       "OBHuman figure, rig"
+      ],
+      "start": 1,
+      "end": 27,
+      "fps": 24.0,
+      "loops": true
+     }
+    }
+   ],
+   "specifications": [
+    {
+     "file": "specification/walk-1.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-walk/v1.0.1/specification/walk-1.json",
+     "size": 1753,
+     "blob": "86b4abab41eb7458b198b640271b00724f056a25"
     }
    ]
   },
@@ -8112,8 +8210,8 @@
   },
   "limewash": {
    "source": "github:StoryUniverseStudio/limewash",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/limewash/v1.0.1/asset.json",
+   "version": "1.0.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/limewash/v1.0.2/asset.json",
    "title": "Limewash",
    "description": "Old limewash, or whitewash, for Blender and Cycles: brushed on, yellowed and flaking off wood, stone and plaster.",
    "type": "material",
@@ -8127,7 +8225,7 @@
     "wall",
     "whitewash"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/limewash/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/limewash/v1.0.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -8495,8 +8593,8 @@
   },
   "map-table": {
    "source": "github:StoryUniverseStudio/map-table",
-   "version": "2.1.5",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.5/asset.json",
+   "version": "2.1.6",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.6/asset.json",
    "title": "Map table",
    "description": "A surveyor's table for Blender, laid out with maps, pens, ink and a candle, with two Windsor chairs, in the American style of about 1800.",
    "type": "assembly",
@@ -8511,7 +8609,7 @@
     "table",
     "writing"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.5/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.6/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -8523,10 +8621,10 @@
     {
      "path": "map-table/Map table.json",
      "name": "Map table",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.5/Map%20table.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/map-table/v2.1.6/Map%20table.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/map-table/releases/download/v2.1.5/Map.table.files.json",
-      "sha256": "ddc2c28a3d2487c46d23ab5d25b57c3618f07aafbc3cc955ea61b23052c004ce",
+      "url": "https://github.com/StoryUniverseStudio/map-table/releases/download/v2.1.6/Map.table.files.json",
+      "sha256": "9d6897ba3cca1edb52d1d581e0a7dec2d5746debe498e83c9a06e2eb8a2bd7c0",
       "size": 44438
      },
      "ready_made": [
@@ -8537,8 +8635,8 @@
   },
   "mattress": {
    "source": "github:StoryUniverseStudio/mattress",
-   "version": "1.1.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mattress/v1.1.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/mattress/v1.1.1/asset.json",
    "title": "Mattress",
    "description": "An adjustable mattress for Blender with a wipe-clean cover, piped edges and air vents, as found in dorms and hostels.",
    "type": "model",
@@ -8657,7 +8755,7 @@
      }
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mattress/v1.1.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/mattress/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -11508,8 +11606,8 @@
   },
   "paint-worn": {
    "source": "github:StoryUniverseStudio/paint-worn",
-   "version": "1.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/paint-worn/v1.0.1/asset.json",
+   "version": "1.0.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/paint-worn/v1.0.2/asset.json",
    "title": "Worn paint",
    "description": "Old paint on wood for Blender and Cycles, rubbed through to the bare wood where hands and backs have touched it.",
    "type": "material",
@@ -11523,7 +11621,7 @@
     "wood",
     "worn"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/paint-worn/v1.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/paint-worn/v1.0.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -12035,8 +12133,8 @@
   },
   "plank-door": {
    "source": "github:StoryUniverseStudio/plank-door",
-   "version": "2.1.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/plank-door/v2.1.2/asset.json",
+   "version": "2.1.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/plank-door/v2.1.3/asset.json",
    "title": "Plank door",
    "description": "An adjustable oak plank door for Blender, with its frame, strap hinges, thumb latch and lock plate, in the plain style of about 1800.",
    "type": "assembly",
@@ -12050,7 +12148,7 @@
     "oak",
     "wood"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/plank-door/v2.1.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/plank-door/v2.1.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -12062,10 +12160,10 @@
     {
      "path": "plank-door/Plank door.json",
      "name": "Plank door",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/plank-door/v2.1.2/Plank%20door.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/plank-door/v2.1.3/Plank%20door.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/plank-door/releases/download/v2.1.2/Plank.door.files.json",
-      "sha256": "70a7fd709a1ce740724cae1f5c39f436fb782f33b0368b7cfef3ee0c1a570414",
+      "url": "https://github.com/StoryUniverseStudio/plank-door/releases/download/v2.1.3/Plank.door.files.json",
+      "sha256": "a02bdf6d266119158d39c5ebb9750a98b027ddd069782e6c12d77bb1e4f7e462",
       "size": 24181
      },
      "ready_made": [
@@ -13483,8 +13581,8 @@
   },
   "sash-window": {
    "source": "github:StoryUniverseStudio/sash-window",
-   "version": "2.1.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/sash-window/v2.1.1/asset.json",
+   "version": "2.1.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/sash-window/v2.1.2/asset.json",
    "title": "Sash window",
    "description": "An adjustable sliding sash window for Blender, with its frame, trim and sill, in the plain style of about 1800.",
    "type": "assembly",
@@ -13496,7 +13594,7 @@
     "window",
     "wood"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/sash-window/v2.1.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/sash-window/v2.1.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -13508,10 +13606,10 @@
     {
      "path": "sash-window/Sash window.json",
      "name": "Sash window",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/sash-window/v2.1.1/Sash%20window.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/sash-window/v2.1.2/Sash%20window.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/sash-window/releases/download/v2.1.1/Sash.window.files.json",
-      "sha256": "2235b63cfd36e201cd77663b7fc9dbd264746268777201150db37f7a66dfd046",
+      "url": "https://github.com/StoryUniverseStudio/sash-window/releases/download/v2.1.2/Sash.window.files.json",
+      "sha256": "cb315bd68d0663dac27ec9cbfd9720cea6ad51ad05b9c58b7480e4d70bf9ee5d",
       "size": 14295
      },
      "ready_made": [
@@ -14374,8 +14472,8 @@
   },
   "spring-fabric": {
    "source": "github:StoryUniverseStudio/spring-fabric",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/spring-fabric/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/spring-fabric/v1.0.1/asset.json",
    "title": "Spring fabric",
    "description": "An adjustable wire bed base for Blender: long wires, hooked links and coil springs.",
    "type": "model",
@@ -14390,7 +14488,7 @@
     "steel",
     "wire"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/spring-fabric/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/spring-fabric/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -15018,8 +15116,8 @@
   },
   "striped-wool": {
    "source": "github:StoryUniverseStudio/striped-wool",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/striped-wool/v1.0.0/asset.json",
+   "version": "1.0.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/striped-wool/v1.0.1/asset.json",
    "title": "Striped wool",
    "description": "Cream wool with rust, tan and blue-grey stripes, for Blender and Cycles.",
    "type": "material",
@@ -15030,7 +15128,7 @@
     "stripes",
     "wool"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/striped-wool/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/striped-wool/v1.0.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -15297,8 +15395,8 @@
   },
   "t-shirt": {
    "source": "github:StoryUniverseStudio/t-shirt",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.0/asset.json",
+   "version": "1.0.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.2/asset.json",
    "title": "T-shirt",
    "description": "A short-sleeved V-neck T-shirt for Blender that hangs on children and adults of any build, in any pose.",
    "type": "model",
@@ -15312,7 +15410,7 @@
     "t-shirt",
     "top"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -15329,7 +15427,7 @@
     {
      "path": "t-shirt/T-shirt",
      "name": "T-shirt",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.0/T-shirt.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.2/T-shirt.garment.json"
     }
    ]
   },
@@ -15597,8 +15695,8 @@
   },
   "timber-room": {
    "source": "github:StoryUniverseStudio/timber-room",
-   "version": "2.1.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/timber-room/v2.1.2/asset.json",
+   "version": "2.1.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/timber-room/v2.1.3/asset.json",
    "title": "Timber room",
    "description": "An adjustable timber room for Blender, with limewashed board walls, a worn floor, oak beams, a door, two windows and a stone fireplace.",
    "type": "assembly",
@@ -15613,7 +15711,7 @@
     "timber",
     "wood"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/timber-room/v2.1.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/timber-room/v2.1.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -15625,10 +15723,10 @@
     {
      "path": "timber-room/Timber room.json",
      "name": "Timber room",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/timber-room/v2.1.2/Timber%20room.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/timber-room/v2.1.3/Timber%20room.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/timber-room/releases/download/v2.1.2/Timber.room.files.json",
-      "sha256": "5aa8580e4f9a49860847f9a4b6e3bf789bc0370aae4f69fdcbe77efd235afbcc",
+      "url": "https://github.com/StoryUniverseStudio/timber-room/releases/download/v2.1.3/Timber.room.files.json",
+      "sha256": "36f4d117485eabadad3a12422f1958f5618a9b8223f6a9b1b6c99c1246f00df4",
       "size": 36936
      },
      "ready_made": [
@@ -15892,8 +15990,8 @@
   },
   "trainers": {
    "source": "github:StoryUniverseStudio/trainers",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.0.0/asset.json",
+   "version": "1.1.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.1/asset.json",
    "title": "Trainers",
    "description": "Low leather and suede trainers for Blender that fit children and adults, with laces, stitching and a patterned sole.",
    "type": "model",
@@ -15907,7 +16005,7 @@
     "suede",
     "trainer"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -15924,14 +16022,14 @@
     {
      "path": "trainers/Trainers",
      "name": "Trainers",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.0.0/Trainers.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.1/Trainers.garment.json"
     }
    ]
   },
   "trousers": {
    "source": "github:StoryUniverseStudio/trousers",
-   "version": "1.0.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.0/asset.json",
+   "version": "1.0.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.2/asset.json",
    "title": "Trousers",
    "description": "Straight-legged trousers for Blender that fit children and adults of any build, in any pose, with pockets, belt loops and stitching.",
    "type": "model",
@@ -15944,7 +16042,7 @@
     "pants",
     "trousers"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -15971,7 +16069,7 @@
     {
      "path": "trousers/Trousers",
      "name": "Trousers",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.0/Trousers.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.2/Trousers.garment.json"
     }
    ]
   },
@@ -16890,8 +16988,8 @@
   },
   "windsor-chair": {
    "source": "github:StoryUniverseStudio/windsor-chair",
-   "version": "2.2.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.0/asset.json",
+   "version": "2.2.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.1/asset.json",
    "title": "Windsor chair",
    "description": "An adjustable bow-back Windsor chair for Blender, painted green, in the American style of about 1800.",
    "type": "assembly",
@@ -16905,7 +17003,7 @@
     "windsor",
     "wood"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -16917,10 +17015,10 @@
     {
      "path": "windsor-chair/Windsor chair.json",
      "name": "Windsor chair",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.0/Windsor%20chair.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/windsor-chair/v2.2.1/Windsor%20chair.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/windsor-chair/releases/download/v2.2.0/Windsor.chair.files.json",
-      "sha256": "5108c91c1bea7e76d724c87d9d2fee1b127399252e619533f3895960a684a91e",
+      "url": "https://github.com/StoryUniverseStudio/windsor-chair/releases/download/v2.2.1/Windsor.chair.files.json",
+      "sha256": "893cd06fcb85b6dfcfba5894f6e0c5263c392296195e86a359c88e648e0c2853",
       "size": 9891
      },
      "ready_made": [
@@ -17178,8 +17276,8 @@
   },
   "wood-pine-aged": {
    "source": "github:StoryUniverseStudio/wood-pine-aged",
-   "version": "1.0.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/wood-pine-aged/v1.0.2/asset.json",
+   "version": "1.0.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/wood-pine-aged/v1.0.3/asset.json",
    "title": "Aged pine",
    "description": "Old pine boards for Blender and Cycles: a worn floor, grey weathered siding, and wood that is grey outside and brown inside.",
    "type": "material",
@@ -17193,7 +17291,7 @@
     "wood",
     "worn"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/wood-pine-aged/v1.0.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/wood-pine-aged/v1.0.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "material",
@@ -17577,8 +17675,8 @@
   },
   "wool-blanket": {
    "source": "github:StoryUniverseStudio/wool-blanket",
-   "version": "2.0.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.1/asset.json",
+   "version": "2.0.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.2/asset.json",
    "title": "Wool blanket",
    "description": "Wool blankets for Blender: rolled and tied, folded, laid out, and two kinds of saddle blanket.",
    "type": "assembly",
@@ -17593,7 +17691,7 @@
     "striped",
     "wool"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -17625,10 +17723,10 @@
     {
      "path": "wool-blanket/Rolled blanket.json",
      "name": "Rolled blanket",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.1/Rolled%20blanket.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.2/Rolled%20blanket.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.1/Rolled.blanket.files.json",
-      "sha256": "6b228361837bd4fc3facad97d9f721024b037478e9fdfc6e2c183df212c0b8b7",
+      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.2/Rolled.blanket.files.json",
+      "sha256": "1580ba4963b430ac5d4afa1d443900dd0c58da25e887c37095f9ac65ca531476",
       "size": 8047
      },
      "ready_made": [
@@ -17638,10 +17736,10 @@
     {
      "path": "wool-blanket/Folded blanket.json",
      "name": "Folded blanket",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.1/Folded%20blanket.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.2/Folded%20blanket.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.1/Folded.blanket.files.json",
-      "sha256": "b5cf2809fb424237923024c334c6d0a417ae0214a2666238228c2e9a09bb96de",
+      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.2/Folded.blanket.files.json",
+      "sha256": "140f048d8b8799613417928612c7460d5e152da399440e1a82845c0a67880e74",
       "size": 6381
      },
      "ready_made": [
@@ -17651,10 +17749,10 @@
     {
      "path": "wool-blanket/Laid-out blanket.json",
      "name": "Laid-out blanket",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.1/Laid-out%20blanket.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.2/Laid-out%20blanket.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.1/Laid-out.blanket.files.json",
-      "sha256": "d48c2343c2c2c0c9b33d717e4a97a412b396a4991c302fb303fe9155e0cedd6f",
+      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.2/Laid-out.blanket.files.json",
+      "sha256": "59bdb6a82a0f436ace6f228eabac837986a8b03c707412d7aba159e4f66e6211",
       "size": 6373
      },
      "ready_made": [
@@ -17664,10 +17762,10 @@
     {
      "path": "wool-blanket/Saddle blanket.json",
      "name": "Saddle blanket",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.1/Saddle%20blanket.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.2/Saddle%20blanket.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.1/Saddle.blanket.files.json",
-      "sha256": "5e3641a61ff645699b4da475590d78a65c4e265faaa4e3bc80c555e45615452d",
+      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.2/Saddle.blanket.files.json",
+      "sha256": "6a5933217297ee0a1f65ed8091539c1b4fd41da31836e094d27f4f8c9198b04d",
       "size": 6381
      },
      "ready_made": [
@@ -17677,10 +17775,10 @@
     {
      "path": "wool-blanket/Striped saddle blanket.json",
      "name": "Striped saddle blanket",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.1/Striped%20saddle%20blanket.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/wool-blanket/v2.0.2/Striped%20saddle%20blanket.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.1/Striped.saddle.blanket.files.json",
-      "sha256": "91c21c301757eadd75460b6add56547a681be9cc9c31760ed10ec9ab36fc7818",
+      "url": "https://github.com/StoryUniverseStudio/wool-blanket/releases/download/v2.0.2/Striped.saddle.blanket.files.json",
+      "sha256": "1d80c56210350cb3c95c2c00bb45ba5ccfaad91d29a2fef7dbcf10ef84266962",
       "size": 7556
      },
      "ready_made": [
@@ -17691,8 +17789,8 @@
   },
   "work-table": {
    "source": "github:StoryUniverseStudio/work-table",
-   "version": "2.2.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.0/asset.json",
+   "version": "2.2.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.1/asset.json",
    "title": "Work table",
    "description": "An adjustable pine work table for Blender, with tapered legs and a drawer that opens, in the plain American style of about 1800.",
    "type": "assembly",
@@ -17706,7 +17804,7 @@
     "table",
     "wood"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -17718,10 +17816,10 @@
     {
      "path": "work-table/Work table.json",
      "name": "Work table",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.0/Work%20table.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/work-table/v2.2.1/Work%20table.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/work-table/releases/download/v2.2.0/Work.table.files.json",
-      "sha256": "c94b993c99dee86d9d50dfdbd175461eb39576e9b10c4bfee0326a6742e36583",
+      "url": "https://github.com/StoryUniverseStudio/work-table/releases/download/v2.2.1/Work.table.files.json",
+      "sha256": "6c7debcb455869fdcfefe58f3b400b80fd62e21f95bfbb5288598d8dc17c6d74",
       "size": 20615
      },
      "ready_made": [

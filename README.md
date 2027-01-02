@@ -16,10 +16,11 @@ Everything is under `assets`, by repository name.
 | `asset` | The address of its full `asset.json`, at that version |
 | `title`, `description`, `type`, `tags` | What it is |
 | `thumbnail` | The address of a square picture |
-| `offers` | What you can append or link, and from which file |
+| `offers` | What you can append or link, and from which file. An action also has its slots, frames and speed |
 | `presets` | Common sizes of a model, as settings |
 | `movement` | Which settings move something |
 | `provides`, `needs` | What it fits, for things that fit each other |
+| `specifications` | The specification files that `provides` names, each with its address, its size and its Git blob ID |
 | `recipes` | For assets put together from others. Each has a `path`, such as `saddlebags/Full saddlebags, on a horse.json`, the recipe's address, the versions it can make, and its `file_list` |
 | `file_list` | The address, size and SHA-256 checksum of the list that names every file the recipe needs |
 | `garments` | For clothes. Each has a `path`, such as `t-shirt/T-shirt`, which is what an outfit's `wears` calls it, its name and the address of its file |
