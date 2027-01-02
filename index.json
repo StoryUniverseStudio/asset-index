@@ -2686,8 +2686,8 @@
   },
   "clothes-fit": {
    "source": "github:StoryUniverseStudio/clothes-fit",
-   "version": "1.2.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.2/asset.json",
+   "version": "1.3.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.3.0/asset.json",
    "title": "Clothes fit",
    "description": "Blender effects that put clothes on children and adults of any build, in any pose, and let the cloth hang.",
    "type": "effect",
@@ -2701,7 +2701,7 @@
     "human",
     "layer"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.3.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -6931,8 +6931,8 @@
   },
   "human-figure": {
    "source": "github:StoryUniverseStudio/human-figure",
-   "version": "1.10.0",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/asset.json",
+   "version": "1.10.1",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.1/asset.json",
    "title": "Human figure",
    "description": "An adjustable, poseable person for Blender, from birth to 100. Age, height, build, ancestry, face, expression and pose can all be changed.",
    "type": "assembly",
@@ -6971,7 +6971,7 @@
      "file": "specification/skin-binding-1.json"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.1/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -6982,25 +6982,25 @@
    "specifications": [
     {
      "file": "specification/rig-1.json",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/specification/rig-1.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.1/specification/rig-1.json",
      "size": 38893,
      "blob": "1806afb96873122414ec0da482d4572156f96d9d"
     },
     {
      "file": "specification/skin-binding-1.json",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/specification/skin-binding-1.json",
-     "size": 6989,
-     "blob": "29921beb3ea422c0afcfcff3121e481d15abba62"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.1/specification/skin-binding-1.json",
+     "size": 7078,
+     "blob": "a9175dc399b2af00ac272ba64cc2fd58fe021c72"
     }
    ],
    "recipes": [
     {
      "path": "human-figure/Human figure.json",
      "name": "Human figure",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/Human%20figure.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.1/Human%20figure.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.10.0/Human.figure.files.json",
-      "sha256": "1fa3179ed809ca456b692b09e32aefb29f9c3004d7995fc8dccb793e7d49547c",
+      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.10.1/Human.figure.files.json",
+      "sha256": "3686396378d3301656cb779ea84d3d101f0b394c37e65ed9b6876764496b181c",
       "size": 32059
      },
      "ready_made": [
@@ -15410,8 +15410,8 @@
   },
   "t-shirt": {
    "source": "github:StoryUniverseStudio/t-shirt",
-   "version": "1.0.4",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.4/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.1.0/asset.json",
    "title": "T-shirt",
    "description": "A short-sleeved V-neck T-shirt for Blender that hangs on children and adults of any build, in any pose.",
    "type": "model",
@@ -15425,7 +15425,7 @@
     "t-shirt",
     "top"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.4/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -15442,7 +15442,7 @@
     {
      "path": "t-shirt/T-shirt",
      "name": "T-shirt",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.4/T-shirt.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.1.0/T-shirt.garment.json"
     }
    ]
   },
@@ -16005,8 +16005,8 @@
   },
   "trainers": {
    "source": "github:StoryUniverseStudio/trainers",
-   "version": "1.1.3",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.3/asset.json",
+   "version": "1.2.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.2.0/asset.json",
    "title": "Trainers",
    "description": "Low leather and suede trainers for Blender that fit children and adults, with laces, stitching and a patterned sole.",
    "type": "model",
@@ -16020,7 +16020,7 @@
     "suede",
     "trainer"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.3/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.2.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -16037,14 +16037,14 @@
     {
      "path": "trainers/Trainers",
      "name": "Trainers",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.3/Trainers.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.2.0/Trainers.garment.json"
     }
    ]
   },
   "trousers": {
    "source": "github:StoryUniverseStudio/trousers",
-   "version": "1.0.4",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.4/asset.json",
+   "version": "1.1.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.1.0/asset.json",
    "title": "Trousers",
    "description": "Straight-legged trousers for Blender that fit children and adults of any build, in any pose, with pockets, belt loops and stitching.",
    "type": "model",
@@ -16057,7 +16057,7 @@
     "pants",
     "trousers"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.4/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.1.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -16084,7 +16084,7 @@
     {
      "path": "trousers/Trousers",
      "name": "Trousers",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.4/Trousers.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.1.0/Trousers.garment.json"
     }
    ]
   },
@@ -18725,18 +18725,18 @@
    }
   },
   "clothes-fit": {
-   "1.2.2": {
-    "tree": "d39c6fe675db71f4958e366a034550843a088d90",
+   "1.3.0": {
+    "tree": "b8a92bbf884e77d447ab05f09d03f161fa998c13",
     "files": [
      {
       "path": "Clothes fit.blend",
-      "size": 427437,
-      "sha": "a4b5c12ec66a307f3323eeb12089b5a59d8411d0"
+      "size": 430570,
+      "sha": "7024713400afdb7b66cef6c06548264ef5e68ed6"
      },
      {
       "path": "asset.json",
-      "size": 10023,
-      "sha": "d50d1e439f3c53af2c546ce77c444bf72e50a42c"
+      "size": 10361,
+      "sha": "ba2272cd0263df986dada08477fa8555a1d735a2"
      }
     ]
    }
@@ -21830,8 +21830,8 @@
    }
   },
   "t-shirt": {
-   "1.0.4": {
-    "tree": "6a20a84720f193b2e9503133c7422f2ccb414801",
+   "1.1.0": {
+    "tree": "339dbb8b5f674949fd655119417064a79b466b6d",
     "files": [
      {
       "path": "T-shirt.blend",
@@ -21840,13 +21840,13 @@
      },
      {
       "path": "T-shirt.garment.json",
-      "size": 2569,
-      "sha": "4557b6ade10d3528a0f9c6f1033fce67f68bb8a9"
+      "size": 2898,
+      "sha": "1315d50de64614074d5afd4ccec776c4e182cf9a"
      },
      {
       "path": "asset.json",
       "size": 986,
-      "sha": "824d33d01b7dbf2acf21179cceaa0b613cadf010"
+      "sha": "deebf575c0fc6493fe5aeb7b814852183f4dc1db"
      }
     ]
    }
@@ -22063,8 +22063,8 @@
    }
   },
   "trainers": {
-   "1.1.3": {
-    "tree": "2b1c8d83df9922cff2ac1d9ca89c689a2d19d8ee",
+   "1.2.0": {
+    "tree": "d56309f8bfa73aaafdae95f45021bc6653993146",
     "files": [
      {
       "path": "Trainers.blend",
@@ -22073,20 +22073,20 @@
      },
      {
       "path": "Trainers.garment.json",
-      "size": 4776,
-      "sha": "dcf8fb0e73a9722f01f8656b4a9c205a08419e9d"
+      "size": 5173,
+      "sha": "2608e91e457edf905714867657990558b5a6024f"
      },
      {
       "path": "asset.json",
       "size": 1234,
-      "sha": "70f9bd4511085bd5e1ec278f82eb6ead31c64b5e"
+      "sha": "1949dc2b553bd4ab241cf94f265b2eb2e33ed02e"
      }
     ]
    }
   },
   "trousers": {
-   "1.0.4": {
-    "tree": "76ecd73a0b504f6a0382712b8426759ef030f803",
+   "1.1.0": {
+    "tree": "1feed27631d21f6bb1742d28dbbe383280f56bba",
     "files": [
      {
       "path": "Trousers.blend",
@@ -22095,13 +22095,13 @@
      },
      {
       "path": "Trousers.garment.json",
-      "size": 3369,
-      "sha": "74888748c2fdc8626f9c7b1323a0c374c4e4259b"
+      "size": 3698,
+      "sha": "dbc1cbe4642cc522c5f85535119bc9118341ece2"
      },
      {
       "path": "asset.json",
       "size": 1248,
-      "sha": "60c5429cc8f6dda7b25c23bbbd86a60b584a1f94"
+      "sha": "487c86ecc0bd79d3f7fa6b36609830a88d3367ea"
      }
     ]
    }
