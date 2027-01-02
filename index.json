@@ -2686,8 +2686,8 @@
   },
   "clothes-fit": {
    "source": "github:StoryUniverseStudio/clothes-fit",
-   "version": "1.2.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.1/asset.json",
+   "version": "1.2.2",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.2/asset.json",
    "title": "Clothes fit",
    "description": "Blender effects that put clothes on children and adults of any build, in any pose, and let the cloth hang.",
    "type": "effect",
@@ -2701,7 +2701,7 @@
     "human",
     "layer"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/v1.2.2/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "node_group",
@@ -15395,8 +15395,8 @@
   },
   "t-shirt": {
    "source": "github:StoryUniverseStudio/t-shirt",
-   "version": "1.0.3",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.3/asset.json",
+   "version": "1.0.4",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.4/asset.json",
    "title": "T-shirt",
    "description": "A short-sleeved V-neck T-shirt for Blender that hangs on children and adults of any build, in any pose.",
    "type": "model",
@@ -15410,7 +15410,7 @@
     "t-shirt",
     "top"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.3/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.4/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -15427,7 +15427,7 @@
     {
      "path": "t-shirt/T-shirt",
      "name": "T-shirt",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.3/T-shirt.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/t-shirt/v1.0.4/T-shirt.garment.json"
     }
    ]
   },
@@ -15990,8 +15990,8 @@
   },
   "trainers": {
    "source": "github:StoryUniverseStudio/trainers",
-   "version": "1.1.2",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.2/asset.json",
+   "version": "1.1.3",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.3/asset.json",
    "title": "Trainers",
    "description": "Low leather and suede trainers for Blender that fit children and adults, with laces, stitching and a patterned sole.",
    "type": "model",
@@ -16005,7 +16005,7 @@
     "suede",
     "trainer"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.2/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.3/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -16022,14 +16022,14 @@
     {
      "path": "trainers/Trainers",
      "name": "Trainers",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.2/Trainers.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trainers/v1.1.3/Trainers.garment.json"
     }
    ]
   },
   "trousers": {
    "source": "github:StoryUniverseStudio/trousers",
-   "version": "1.0.3",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.3/asset.json",
+   "version": "1.0.4",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.4/asset.json",
    "title": "Trousers",
    "description": "Straight-legged trousers for Blender that fit children and adults of any build, in any pose, with pockets, belt loops and stitching.",
    "type": "model",
@@ -16042,7 +16042,7 @@
     "pants",
     "trousers"
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.3/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.4/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "object",
@@ -16069,7 +16069,7 @@
     {
      "path": "trousers/Trousers",
      "name": "Trousers",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.3/Trousers.garment.json"
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/trousers/v1.0.4/Trousers.garment.json"
     }
    ]
   },
@@ -18710,18 +18710,18 @@
    }
   },
   "clothes-fit": {
-   "1.2.1": {
-    "tree": "8e20597e6915623f6a8aea0fa9228c322006c3a3",
+   "1.2.2": {
+    "tree": "d39c6fe675db71f4958e366a034550843a088d90",
     "files": [
      {
       "path": "Clothes fit.blend",
-      "size": 423771,
-      "sha": "2cd6f397c34d6d7d1dc81a6efdda104cd7706857"
+      "size": 427437,
+      "sha": "a4b5c12ec66a307f3323eeb12089b5a59d8411d0"
      },
      {
       "path": "asset.json",
       "size": 10023,
-      "sha": "dea025169db3afd3fced5fb6b1df8dde0fe84aa1"
+      "sha": "d50d1e439f3c53af2c546ce77c444bf72e50a42c"
      }
     ]
    }
@@ -21815,8 +21815,8 @@
    }
   },
   "t-shirt": {
-   "1.0.3": {
-    "tree": "151e242a258785b2e0d81967eed873f312e2b855",
+   "1.0.4": {
+    "tree": "6a20a84720f193b2e9503133c7422f2ccb414801",
     "files": [
      {
       "path": "T-shirt.blend",
@@ -21831,7 +21831,7 @@
      {
       "path": "asset.json",
       "size": 986,
-      "sha": "9286289d0ad7b562fed0e37a97d2c46c35b7deff"
+      "sha": "824d33d01b7dbf2acf21179cceaa0b613cadf010"
      }
     ]
    }
@@ -22048,8 +22048,8 @@
    }
   },
   "trainers": {
-   "1.1.2": {
-    "tree": "b49e11f109a74254b5209b1328f2ac9d8d5bab66",
+   "1.1.3": {
+    "tree": "2b1c8d83df9922cff2ac1d9ca89c689a2d19d8ee",
     "files": [
      {
       "path": "Trainers.blend",
@@ -22064,14 +22064,14 @@
      {
       "path": "asset.json",
       "size": 1234,
-      "sha": "fd9de4405be16fa59f1c49a355125b82e58e471e"
+      "sha": "70f9bd4511085bd5e1ec278f82eb6ead31c64b5e"
      }
     ]
    }
   },
   "trousers": {
-   "1.0.3": {
-    "tree": "70b1e25c688d3433dc49cd17e67f6059e1378e83",
+   "1.0.4": {
+    "tree": "76ecd73a0b504f6a0382712b8426759ef030f803",
     "files": [
      {
       "path": "Trousers.blend",
@@ -22086,7 +22086,7 @@
      {
       "path": "asset.json",
       "size": 1248,
-      "sha": "fa1b0ef1de5df6fc167d53556df2270bc0cfced1"
+      "sha": "60c5429cc8f6dda7b25c23bbbd86a60b584a1f94"
      }
     ]
    }
