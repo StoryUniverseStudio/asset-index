@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 ORG = 'StoryUniverseStudio'
 NOT_ASSETS = {'asset-format', 'asset-authoring', 'asset-index'}
+MAPS = '.png', '.jpg', '.jpeg', '.exr', '.tif', '.tiff', '.webp'
 KEEP = 'title', 'description', 'type', 'tags', 'presets', 'movement', 'provides', 'needs'
 
 
@@ -68,15 +69,47 @@ def entry(item):
     return repo, e, bad
 
 
+def files(item):   # the files someone needs to open a release, straight from its Git tree, and the releases it opens with
+    repo, version = item; inside = ''
+    for _ in range(3): inside = ' ... on Tree{entries{name mode type object{oid ... on Blob{byteSize}' + inside + '}}}'   # folders, three deep
+    d = ask('query($org:String!,$repo:String!,$tree:String!){repository(owner:$org,name:$repo){object(expression:$tree){oid' + inside + '}}}', org=ORG, repo=repo, tree=f'v{version}^{{tree}}')['repository']['object']
+    def walk(entries, folder=''):
+        for e in entries:
+            e['path'] = folder + e['name']
+            if e['type'] == 'tree':
+                if 'entries' not in e['object']: sys.exit(f'Not written: {repo} has folders too deep to list, in {e["path"]}')
+                yield from walk(e['object']['entries'], e['path'] + '/')
+            else: yield e
+    out = []
+    for e in walk(d['entries']):
+        f = e['path']
+        if not (f == 'asset.json' or f.endswith(('.blend', '.garment.json')) or f.startswith('maps/') and f.endswith(MAPS)): continue
+        if e['type'] != 'blob' or e['mode'] not in (0o100644, 0o100755): sys.exit(f'Not written: {repo}/{f} is not an ordinary file')
+        out.append({'path': f, 'size': e['object']['byteSize'], 'sha': e['object']['oid']})
+    opens = json.loads(get(raw(repo, version, 'asset.json'))).get('dependencies', {}).get('open', {})
+    return item, {'tree': d['oid'], 'files': sorted(out, key=lambda f: f['path'])}, [(n.split('/')[1], v) for n, v in opens.items()]
+
+
+def native_files(assets):   # for everything that isn't built from a recipe, whose file list is attached to its release
+    todo, seen, out = {(r, e['version']) for r, e in assets.items() if not e.get('recipes')}, set(), {}
+    while todo:
+        seen |= todo
+        with ThreadPoolExecutor(12) as p: got = list(p.map(files, sorted(todo)))
+        for (r, v), e, _ in got: out.setdefault(r, {})[v] = e
+        todo = {o for _, _, opens in got for o in opens} - seen
+    return {r: dict(sorted(out[r].items())) for r in sorted(out)}
+
+
 def make():
     with ThreadPoolExecutor(12) as p: got = list(p.map(entry, repositories().items()))
     bad = [b for _, _, x in got for b in x]
     if bad: sys.exit('Not written:\n' + '\n'.join('  - ' + b for b in bad))
-    return {'index': 1, 'assets': {r: e for r, e, _ in sorted(got, key=lambda g: g[0]) if e}}
+    assets = {r: e for r, e, _ in sorted(got, key=lambda g: g[0]) if e}; return {'index': 1, 'assets': assets, 'native_files': native_files(assets)}
 
 
 if __name__ == '__main__':
     new = make(); f = Path(__file__).with_name('index.json'); old = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {'assets': {}}
     changed = sorted(r for r in {*new['assets'], *old['assets']} if new['assets'].get(r) != old['assets'].get(r))
+    if new['native_files'] != old.get('native_files'): changed = changed or ['the file lists']
     if '--check' in sys.argv: sys.exit(f'Out of date: {", ".join(changed)}' if changed else 'Up to date')
     f.write_text(json.dumps(new, indent=1, ensure_ascii=False) + '\n', encoding='utf-8'); print(len(new['assets']), 'assets,', sum(len(e.get('recipes', ())) for e in new['assets'].values()), 'recipes,', sum(len(e.get('garments', ())) for e in new['assets'].values()), 'garments,', len(changed), 'changed')

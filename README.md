@@ -25,6 +25,8 @@ Everything is under `assets`, by repository name.
 | `file_list` | The address, size and SHA-256 checksum of the list that names every file the recipe needs |
 | `garments` | For clothes. Each has a `path`, such as `t-shirt/T-shirt`, which is what an outfit's `wears` calls it, its name and the address of its file |
 
+`native_files`, beside `assets`, lists the files that someone needs to open each asset that isn't built from a recipe. It goes by repository name, then version. Each version has its Git `tree` and its `files`, with `path`, `size` in bytes and `sha`, which is the file's Git blob ID. It covers `asset.json`, Blender files, garment files and maps, for the newest version and for every version it opens with.
+
 Fields are left out when an asset has nothing for them. The fields from `presets` to `needs` are explained in [Asset format](https://github.com/StoryUniverseStudio/asset-format), which also builds the recipes.
 
 **Use the addresses as they are.** GitHub changes some characters in the names of attached files, so an address made from a recipe's name can be wrong.
