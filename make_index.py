@@ -61,6 +61,8 @@ def entry(item):
             if r not in found: bad.append(f'{repo}: {r} has no file list in the release')
             data = json.loads(get(raw(repo, version, r)))
             e['recipes'].append({'path': f'{repo}/{r}', 'name': data['name'], 'url': raw(repo, version, r), **({'file_list': found[r]} if r in found else {}), 'ready_made': [m['name'] for m in data.get('ready_made', [])]})
+    for g in a.get('garments', []):   # path is written the way an outfit names it, without .garment.json
+        u = raw(repo, version, g); e.setdefault('garments', []).append({'path': f'{repo}/{g.removesuffix(".garment.json")}', 'name': json.loads(get(u))['name'], 'url': u})
     return repo, e, bad
 
 
@@ -75,4 +77,4 @@ if __name__ == '__main__':
     new = make(); f = Path(__file__).with_name('index.json'); old = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {'assets': {}}
     changed = sorted(r for r in {*new['assets'], *old['assets']} if new['assets'].get(r) != old['assets'].get(r))
     if '--check' in sys.argv: sys.exit(f'Out of date: {", ".join(changed)}' if changed else 'Up to date')
-    f.write_text(json.dumps(new, indent=1, ensure_ascii=False) + '\n', encoding='utf-8'); print(len(new['assets']), 'assets,', sum(len(e.get('recipes', ())) for e in new['assets'].values()), 'recipes,', len(changed), 'changed')
+    f.write_text(json.dumps(new, indent=1, ensure_ascii=False) + '\n', encoding='utf-8'); print(len(new['assets']), 'assets,', sum(len(e.get('recipes', ())) for e in new['assets'].values()), 'recipes,', sum(len(e.get('garments', ())) for e in new['assets'].values()), 'garments,', len(changed), 'changed')

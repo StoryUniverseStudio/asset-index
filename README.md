@@ -1,6 +1,6 @@
 # Asset index
 
-One file, [index.json](index.json), that lists every asset we publish: its newest version, thumbnail, tags, recipes, common sizes and what it fits. Programs can read it to browse everything without downloading any repositories.
+One file, [index.json](index.json), that lists every asset we publish: its newest version, thumbnail, tags, recipes, clothes, common sizes and what it fits. Programs can read it to browse everything without downloading any repositories.
 
 ```
 https://raw.githubusercontent.com/StoryUniverseStudio/asset-index/main/index.json
@@ -22,6 +22,7 @@ Everything is under `assets`, by repository name.
 | `provides`, `needs` | What it fits, for things that fit each other |
 | `recipes` | For assets put together from others. Each has a `path`, such as `saddlebags/Full saddlebags, on a horse.json`, the recipe's address, the versions it can make, and its `file_list` |
 | `file_list` | The address, size and SHA-256 checksum of the list that names every file the recipe needs |
+| `garments` | For clothes. Each has a `path`, such as `t-shirt/T-shirt`, which is what an outfit's `wears` calls it, its name and the address of its file |
 
 Fields are left out when an asset has nothing for them. The fields from `presets` to `needs` are explained in [Asset format](https://github.com/StoryUniverseStudio/asset-format), which also builds the recipes.
 
