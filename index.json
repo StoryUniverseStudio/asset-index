@@ -6931,8 +6931,8 @@
   },
   "human-figure": {
    "source": "github:StoryUniverseStudio/human-figure",
-   "version": "1.9.1",
-   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.9.1/asset.json",
+   "version": "1.10.0",
+   "asset": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/asset.json",
    "title": "Human figure",
    "description": "An adjustable, poseable person for Blender, from birth to 100. Age, height, build, ancestry, face, expression and pose can all be changed.",
    "type": "assembly",
@@ -6960,9 +6960,18 @@
       "name": "Human figure"
      },
      "file": "specification/rig-1.json"
+    },
+    {
+     "specification": "github:StoryUniverseStudio/human-figure/skin-binding",
+     "version": 1,
+     "offer": {
+      "kind": "collection",
+      "name": "Human figure"
+     },
+     "file": "specification/skin-binding-1.json"
     }
    ],
-   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.9.1/images/thumbnail.jpg",
+   "thumbnail": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/images/thumbnail.jpg",
    "offers": [
     {
      "kind": "collection",
@@ -6973,20 +6982,26 @@
    "specifications": [
     {
      "file": "specification/rig-1.json",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.9.1/specification/rig-1.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/specification/rig-1.json",
      "size": 38893,
      "blob": "1806afb96873122414ec0da482d4572156f96d9d"
+    },
+    {
+     "file": "specification/skin-binding-1.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/specification/skin-binding-1.json",
+     "size": 6989,
+     "blob": "29921beb3ea422c0afcfcff3121e481d15abba62"
     }
    ],
    "recipes": [
     {
      "path": "human-figure/Human figure.json",
      "name": "Human figure",
-     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.9.1/Human%20figure.json",
+     "url": "https://raw.githubusercontent.com/StoryUniverseStudio/human-figure/v1.10.0/Human%20figure.json",
      "file_list": {
-      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.9.1/Human.figure.files.json",
-      "sha256": "0e89fe64ad3e7343d85fa4717563b973020551a53ca035f4d4b9e7d06a3ee1fa",
-      "size": 32051
+      "url": "https://github.com/StoryUniverseStudio/human-figure/releases/download/v1.10.0/Human.figure.files.json",
+      "sha256": "1fa3179ed809ca456b692b09e32aefb29f9c3004d7995fc8dccb793e7d49547c",
+      "size": 32059
      },
      "ready_made": [
       "Human figure standing",
